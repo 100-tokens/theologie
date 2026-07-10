@@ -1,0 +1,38 @@
+# Liberalisme doctrinal et politique
+
+Module de travail pour l'evaluation des erreurs liberales condamnees par le magistere catholique preconciliaire.
+
+## Fichiers
+
+| Fichier | Objet |
+|---|---|
+| `01-magistere/base-normative-liberalisme.md` | Base normative : documents, theses condamnees, garde-fous |
+| `02-doctrine/00-AUDIT-MANQUES-STRUCTURE-SOURCES.md` | Audit des manques structurels et documentaires du module liberalisme |
+| `02-doctrine/01-systeme-liberalisme-catholique.md` | Amorce doctrinale : familles du liberalisme condamne et garde-fous |
+| `02-doctrine/02-droit-public-chretien-et-societes-parfaites.md` | Amorce doctrinale : Etat, Eglise, droits publics, separation |
+| `02-doctrine/03-liberte-religieuse-tolerance-droit-erreur.md` | Amorce doctrinale : liberte religieuse, tolerance, droit a l'erreur, DH |
+| `02-doctrine/04-democratie-droits-personne-garde-fous.md` | Amorce doctrinale : democratie, droits naturels, souverainete populaire |
+| `03-matrice/matrice-evaluation-liberalisme.md` | Matrice de cotation L1-L12 sur 90 points |
+| `03-matrice/methode-cotation-corpus-liberalisme.md` | Methode academique de cotation de corpus, avec double colonne A/B |
+| `03-matrice/fiche-analyse-modele-liberalisme.md` | Modele de fiche avec double colonne post-Vatican II |
+| `04-analyses/00-AVANCEMENT-FICHES-INDIVIDUELLES.md` | Suivi du chantier des fiches individuelles liberalisme |
+| `04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md` | Reanalyse V2 avec controle du corpus conciliaire latin pre-Vatican II ; version courante pour Vatican II |
+| `04-analyses/mgr-lefebvre-corpus/99A-SCORE-CORPUS-LIBERALISME-MGR-LEFEBVRE.md` | Score corpus des 4 ebooks publics de Mgr Lefebvre : corpus anti-liberal, renvoi a l'analyse doctrinale complete |
+| `04-analyses/vatican2/textes-individuels/` | Fiches individuelles Vatican II produites progressivement |
+| `04-analyses/post-v2-general/` | Fiches individuelles du lot general post-Vatican II hors encycliques de Francois deja regroupees |
+| `04-analyses/francois-encycliques/` | Fiches individuelles et fiche corpus des 4 encycliques de Francois |
+| `04-analyses/jean-paul-ii/` | Fiches individuelles des encycliques de Jean-Paul II selon la matrice liberalisme |
+| `04-analyses/magistere-base/` | Fiches individuelles des 5 textes du magistere antimoderniste de base |
+| `04-analyses/pie-x/` | Fiches individuelles du corpus Pie X selon la matrice liberalisme |
+| `04-analyses/pie-ix/` | Fiches individuelles du corpus Pie IX selon la matrice liberalisme, en cours |
+| `04-analyses/00-BACKLOG-CORPUS-MAGISTERE-LIBERALISME.md` | Backlog des corpus magisteriels locaux restant a arbitrer ou a coter |
+| `05-sources/00-MANIFEST-SOURCES-NORMATIVES-LIBERALISME.md` | Manifest des textes normatifs a rapatrier pour fonder les cotations |
+
+## Statut
+
+Version initiale : 2026-07-08.  
+Audit structure/sources ajoute : 2026-07-09.  
+Analyse codeur unique. La matrice existe, mais l'usage academique fort demande de completer `02-doctrine/` et `05-sources/`, surtout pour les textes P0 et la question `Dignitatis humanae`.
+# Entrees recentes
+
+- `04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md` - reanalyse V2 du corpus Vatican II selon la matrice liberalisme, avec double colonne A/B et controle du corpus conciliaire latin pre-Vatican II.

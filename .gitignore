@@ -1,0 +1,15 @@
+# Artefacts systeme
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Obsidian : etat de session local (la config partagee reste versionnee)
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Fichiers temporaires
+tmp/
+tmp-*.json

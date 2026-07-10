@@ -1,0 +1,162 @@
+[
+  {
+    "n": "01",
+    "code": "SC",
+    "title": "Sacrosanctum Concilium",
+    "type": "const",
+    "date": "19631204",
+    "slug": "sacrosanctum-concilium",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/01-sacrosanctum-concilium.md"
+  },
+  {
+    "n": "02",
+    "code": "IM",
+    "title": "Inter Mirifica",
+    "type": "decree",
+    "date": "19631204",
+    "slug": "inter-mirifica",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19631204_inter-mirifica_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/02-inter-mirifica.md"
+  },
+  {
+    "n": "03",
+    "code": "LG",
+    "title": "Lumen Gentium",
+    "type": "const",
+    "date": "19641121",
+    "slug": "lumen-gentium",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/03-lumen-gentium.md"
+  },
+  {
+    "n": "04",
+    "code": "OE",
+    "title": "Orientalium Ecclesiarum",
+    "type": "decree",
+    "date": "19641121",
+    "slug": "orientalium-ecclesiarum",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/04-orientalium-ecclesiarum.md"
+  },
+  {
+    "n": "05",
+    "code": "UR",
+    "title": "Unitatis Redintegratio",
+    "type": "decree",
+    "date": "19641121",
+    "slug": "unitatis-redintegratio",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/05-unitatis-redintegratio.md"
+  },
+  {
+    "n": "06",
+    "code": "CD",
+    "title": "Christus Dominus",
+    "type": "decree",
+    "date": "19651028",
+    "slug": "christus-dominus",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_christus-dominus_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/06-christus-dominus.md"
+  },
+  {
+    "n": "07",
+    "code": "PC",
+    "title": "Perfectae Caritatis",
+    "type": "decree",
+    "date": "19651028",
+    "slug": "perfectae-caritatis",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_perfectae-caritatis_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/07-perfectae-caritatis.md"
+  },
+  {
+    "n": "08",
+    "code": "OT",
+    "title": "Optatam Totius",
+    "type": "decree",
+    "date": "19651028",
+    "slug": "optatam-totius",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651028_optatam-totius_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/08-optatam-totius.md"
+  },
+  {
+    "n": "09",
+    "code": "GE",
+    "title": "Gravissimum Educationis",
+    "type": "decl",
+    "date": "19651028",
+    "slug": "gravissimum-educationis",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/09-gravissimum-educationis.md"
+  },
+  {
+    "n": "10",
+    "code": "NA",
+    "title": "Nostra Aetate",
+    "type": "decl",
+    "date": "19651028",
+    "slug": "nostra-aetate",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/10-nostra-aetate.md"
+  },
+  {
+    "n": "11",
+    "code": "DV",
+    "title": "Dei Verbum",
+    "type": "const",
+    "date": "19651118",
+    "slug": "dei-verbum",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/11-dei-verbum.md"
+  },
+  {
+    "n": "12",
+    "code": "AA",
+    "title": "Apostolicam Actuositatem",
+    "type": "decree",
+    "date": "19651118",
+    "slug": "apostolicam-actuositatem",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651118_apostolicam-actuositatem_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/12-apostolicam-actuositatem.md"
+  },
+  {
+    "n": "13",
+    "code": "DH",
+    "title": "Dignitatis Humanae",
+    "type": "decl",
+    "date": "19651207",
+    "slug": "dignitatis-humanae",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/13-dignitatis-humanae.md"
+  },
+  {
+    "n": "14",
+    "code": "AG",
+    "title": "Ad Gentes",
+    "type": "decree",
+    "date": "19651207",
+    "slug": "ad-gentes",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_ad-gentes_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/14-ad-gentes.md"
+  },
+  {
+    "n": "15",
+    "code": "PO",
+    "title": "Presbyterorum Ordinis",
+    "type": "decree",
+    "date": "19651207",
+    "slug": "presbyterorum-ordinis",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19651207_presbyterorum-ordinis_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/15-presbyterorum-ordinis.md"
+  },
+  {
+    "n": "16",
+    "code": "GS",
+    "title": "Gaudium et Spes",
+    "type": "const",
+    "date": "19651207",
+    "slug": "gaudium-et-spes",
+    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html",
+    "source": "modernisme/06-analyse-vatican2/textes-sources/textes-integraux/16-gaudium-et-spes.md"
+  }
+]

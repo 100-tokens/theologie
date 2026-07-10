@@ -1,0 +1,342 @@
+{
+  "pope": "Pie X",
+  "index": "https://www.vatican.va/content/pius-x/en/encyclicals.index.html",
+  "documents": [
+    {
+      "title": "Singulari quadam (September 24, 1912)",
+      "slug": "singulari-quadam",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_24091912_singulari-quadam.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_24091912_singulari-quadam.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_24091912_singulari-quadam.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_24091912_singulari-quadam.html"
+        ]
+      ]
+    },
+    {
+      "title": "Lacrimabili Statu (June 7, 1912)",
+      "slug": "lacrimabili-statu",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_07061912_lacrimabili-statu.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_07061912_lacrimabili-statu.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_07061912_lacrimabili-statu.html"
+        ]
+      ]
+    },
+    {
+      "title": "Iamdudum (May 24, 1911)",
+      "slug": "iamdudum",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_24051911_iamdudum.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_24051911_iamdudum.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_24051911_iamdudum.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_24051911_iamdudum.html"
+        ]
+      ]
+    },
+    {
+      "title": "Editae Saepe (May 26, 1910)",
+      "slug": "editae-saepe",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html"
+        ]
+      ]
+    },
+    {
+      "title": "Communium Rerum (April 21, 1909)",
+      "slug": "communium-rerum",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_21041909_communium-rerum.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_21041909_communium-rerum.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_21041909_communium-rerum.html"
+        ]
+      ]
+    },
+    {
+      "title": "Pascendi Dominici Gregis (September 8, 1907)",
+      "slug": "pascendi-dominici-gregis",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-x/es/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-x/pt/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Une Fois Encore (January 6, 1907)",
+      "slug": "une-fois-encore",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_06011907_une-fois-encore.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_06011907_une-fois-encore.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_06011907_une-fois-encore.html"
+        ]
+      ]
+    },
+    {
+      "title": "Gravissimo Officii Munere (August 10, 1906)",
+      "slug": "gravissimo-officii-munere",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html"
+        ]
+      ]
+    },
+    {
+      "title": "Pieni L'Animo (July 28, 1906)",
+      "slug": "pieni-l-animo",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_28071906_pieni-l-animo.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_28071906_pieni-l-animo.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_28071906_pieni-l-animo.html"
+        ]
+      ]
+    },
+    {
+      "title": "Tribus Circiter (April 5, 1906)",
+      "slug": "tribus-circiter",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_05041906_tribus-circiter.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_05041906_tribus-circiter.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_05041906_tribus-circiter.html"
+        ]
+      ]
+    },
+    {
+      "title": "Vehementer Nos (February 11, 1906)",
+      "slug": "vehementer-nos",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_11021906_vehementer-nos.html"
+        ]
+      ]
+    },
+    {
+      "title": "Il Fermo Proposito (June 11, 1905)",
+      "slug": "il-fermo-proposito",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_11061905_il-fermo-proposito.html"
+        ]
+      ]
+    },
+    {
+      "title": "Acerbo Nimis (April 15, 1905)",
+      "slug": "acerbo-nimis",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Iucunda Sane (March 12, 1904)",
+      "slug": "iucunda-sane",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html"
+        ]
+      ]
+    },
+    {
+      "title": "Ad Diem Illum Laetissimum (February 2, 1904)",
+      "slug": "ad-diem-illum-laetissimum",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html"
+        ]
+      ]
+    },
+    {
+      "title": "E Supremi (October 4, 1903)",
+      "slug": "e-supremi",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-x/it/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html"
+        ]
+      ]
+    }
+  ]
+}

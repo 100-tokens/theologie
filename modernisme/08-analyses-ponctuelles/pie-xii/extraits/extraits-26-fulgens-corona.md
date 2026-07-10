@@ -1,0 +1,7 @@
+# Extraits - Fulgens Corona
+
+Source : https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_08091953_fulgens-corona.html
+
+## passage representatif
+
+> ![zoomText](/etc/designs/vatican/library/images/icons/zoom-char.png "zoomText")

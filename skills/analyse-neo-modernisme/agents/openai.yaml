@@ -1,0 +1,3 @@
+display_name: Analyse néo-modernisme
+short_description: Coter le néo-modernisme pré-Vatican II.
+default_prompt: Analyse ce texte selon le skill analyse-neo-modernisme, avec le seul magistère antérieur à Vatican II comme norme.

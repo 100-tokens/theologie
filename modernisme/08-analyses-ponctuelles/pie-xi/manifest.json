@@ -1,0 +1,618 @@
+{
+  "pope": "Pie XI",
+  "index": "https://www.vatican.va/content/pius-xi/en/encyclicals.index.html",
+  "documents": [
+    {
+      "title": "Ingravescentibus Malis (September 29, 1937)",
+      "slug": "ingravescentibus-malis",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29091937_ingravescentibus-malis.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29091937_ingravescentibus-malis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Firmissimam Constantiam ( March 28, 1937)",
+      "slug": "firmissimam-constantiam",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html"
+        ]
+      ]
+    },
+    {
+      "title": "Pius XI, Nos es muy conocida (28/03/1937)",
+      "slug": "pius-xi-nos-es-muy-conocida",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28031937_nos-es-muy-conocida.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28031937_nos-es-muy-conocida.html"
+        ]
+      ]
+    },
+    {
+      "title": "Divini Redemptoris (March 19, 1937)",
+      "slug": "divini-redemptoris",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+        ]
+      ]
+    },
+    {
+      "title": "Mit Brennender Sorge (March 14, 1937)",
+      "slug": "mit-brennender-sorge",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html",
+      "links": [
+        [
+          "DE",
+          "https://www.vatican.va/content/pius-xi/de/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html"
+        ],
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html"
+        ]
+      ]
+    },
+    {
+      "title": "Vigilanti Cura (June 29, 1936)",
+      "slug": "vigilanti-cura",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html",
+      "links": [
+        [
+          "DE",
+          "https://www.vatican.va/content/pius-xi/de/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ],
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_29061936_vigilanti-cura.html"
+        ]
+      ]
+    },
+    {
+      "title": "Ad Catholici Sacerdotii (December 20, 1935)",
+      "slug": "ad-catholici-sacerdotii",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19351220_ad-catholici-sacerdotii.html"
+        ]
+      ]
+    },
+    {
+      "title": "Dilectissima Nobis (June 3, 1933)",
+      "slug": "dilectissima-nobis",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_03061933_dilectissima-nobis.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_03061933_dilectissima-nobis.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_03061933_dilectissima-nobis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Acerba Animi (September 29, 1932)",
+      "slug": "acerba-animi",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29091932_acerba-animi.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29091932_acerba-animi.html"
+        ]
+      ]
+    },
+    {
+      "title": "Caritate Christi Compulsi (May 3, 1932)",
+      "slug": "caritate-christi-compulsi",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_03051932_caritate-christi-compulsi.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_03051932_caritate-christi-compulsi.html"
+        ]
+      ]
+    },
+    {
+      "title": "Lux Veritatis (December 25, 1931)",
+      "slug": "lux-veritatis",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19311225_lux-veritatis.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19311225_lux-veritatis.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19311225_lux-veritatis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Nova Impendet (October 2, 1931)",
+      "slug": "nova-impendet",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_02101931_nova-impendet.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_02101931_nova-impendet.html"
+        ]
+      ]
+    },
+    {
+      "title": "Non Abbiamo Bisogno (June 29, 1931)",
+      "slug": "non-abbiamo-bisogno",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29061931_non-abbiamo-bisogno.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29061931_non-abbiamo-bisogno.html"
+        ]
+      ]
+    },
+    {
+      "title": "Quadragesimo Anno (May 15, 1931)",
+      "slug": "quadragesimo-anno",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+        ]
+      ]
+    },
+    {
+      "title": "Casti Connubii (December 31, 1930)",
+      "slug": "casti-connubii",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ],
+        [
+          "HU",
+          "https://www.vatican.va/content/pius-xi/hu/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+        ]
+      ]
+    },
+    {
+      "title": "Ad Salutem Humani (April 20, 1930)",
+      "slug": "ad-salutem-humani",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19300420_ad-salutem-humani.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19300420_ad-salutem-humani.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19300420_ad-salutem-humani.html"
+        ]
+      ]
+    },
+    {
+      "title": "Divini Illius Magistri (December 31, 1929)",
+      "slug": "divini-illius-magistri",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_31121929_divini-illius-magistri.html"
+        ]
+      ]
+    },
+    {
+      "title": "Quinquagesimo Ante Anno (December 23, 1929)",
+      "slug": "quinquagesimo-ante-anno",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19291223_quinquagesimo-ante-anno.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19291223_quinquagesimo-ante-anno.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19291223_quinquagesimo-ante-anno.html"
+        ]
+      ]
+    },
+    {
+      "title": "Mens Nostra (December 20, 1929)",
+      "slug": "mens-nostra",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19291220_mens-nostra.html"
+        ]
+      ]
+    },
+    {
+      "title": "Rerum Orientalium (September 8, 1928)",
+      "slug": "rerum-orientalium",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280908_rerum-orientalium.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19280908_rerum-orientalium.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280908_rerum-orientalium.html"
+        ]
+      ]
+    },
+    {
+      "title": "Miserentissimus Redemptor (May 8, 1928)",
+      "slug": "miserentissimus-redemptor",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html"
+        ]
+      ]
+    },
+    {
+      "title": "Mortalium Animos (January 6, 1928)",
+      "slug": "mortalium-animos",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html"
+        ],
+        [
+          "PT",
+          "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html"
+        ]
+      ]
+    },
+    {
+      "title": "Iniquis Afflictisque (November 18, 1926)",
+      "slug": "iniquis-afflictisque",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18111926_iniquis-afflictisque.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18111926_iniquis-afflictisque.html"
+        ]
+      ]
+    },
+    {
+      "title": "Rite Expiatis (April 30, 1926)",
+      "slug": "rite-expiatis",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_30041926_rite-expiatis.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_30041926_rite-expiatis.html"
+        ]
+      ]
+    },
+    {
+      "title": "Rerum Ecclesiae (February 28, 1926)",
+      "slug": "rerum-ecclesiae",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28021926_rerum-ecclesiae.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28021926_rerum-ecclesiae.html"
+        ]
+      ]
+    },
+    {
+      "title": "Quas Primas (December 11, 1925)",
+      "slug": "quas-primas",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+        ],
+        [
+          "ES",
+          "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html"
+        ]
+      ]
+    },
+    {
+      "title": "Maximam Gravissimamque (January 18, 1924)",
+      "slug": "maximam-gravissimamque",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18011924_maximam-gravissimamque.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18011924_maximam-gravissimamque.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_18011924_maximam-gravissimamque.html"
+        ]
+      ]
+    },
+    {
+      "title": "Ecclesiam Dei (November 12, 1923)",
+      "slug": "ecclesiam-dei",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19231112_ecclesiam-dei.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19231112_ecclesiam-dei.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19231112_ecclesiam-dei.html"
+        ]
+      ]
+    },
+    {
+      "title": "Studiorum Ducem (June 29, 1923)",
+      "slug": "studiorum-ducem",
+      "lang": "LA",
+      "url": "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19230629_studiorum-ducem.html",
+      "links": [
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19230629_studiorum-ducem.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19230629_studiorum-ducem.html"
+        ]
+      ]
+    },
+    {
+      "title": "Rerum Omnium Perturbationem (January 26, 1923)",
+      "slug": "rerum-omnium-perturbationem",
+      "lang": "EN",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html"
+        ]
+      ]
+    },
+    {
+      "title": "Ubi Arcano Dei Consilio (23 December 1922)",
+      "slug": "ubi-arcano-dei-consilio",
+      "lang": "FR",
+      "url": "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html",
+      "links": [
+        [
+          "EN",
+          "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html"
+        ],
+        [
+          "FR",
+          "https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html"
+        ],
+        [
+          "IT",
+          "https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html"
+        ],
+        [
+          "LA",
+          "https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html"
+        ]
+      ]
+    }
+  ]
+}

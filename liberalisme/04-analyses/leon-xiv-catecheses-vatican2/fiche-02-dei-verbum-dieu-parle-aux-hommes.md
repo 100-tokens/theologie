@@ -1,0 +1,51 @@
+# Fiche liberalisme - Leon XIV, catechese Vatican II 02
+
+## 1. Identification
+
+- Texte : Audience generale du 14 janvier 2026, *Dei Verbum* 1, Dieu parle aux hommes comme a des amis
+- Auteur : Leon XIV
+- Date : 14 janvier 2026
+- Genre : audience generale, catechese pontificale
+- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-02-20260114-audience-generale-du-14-janvier-2026-catechese-les-documents-du-concile-vatican-ii-i-la-co.md`
+- Statut : post-Vatican II ; double colonne A/B obligatoire.
+
+## 2. Cadrage
+
+La catechese expose la Revelation comme dialogue d'alliance et amitie avec Dieu dans le Christ. Elle touche le vocabulaire du dialogue, mais dans un cadre surnaturel explicite.
+
+## 3. Grille L1-L12
+
+| Critere | Note A | Note B | Coef. | Points A | Points B | Justification |
+|---|---:|---:|---:|---:|---:|---|
+| L1 Autonomie conscience/raison contre Dieu | 0 | 0 | 3 | 0 | 0 | Contraire : Dieu parle, revele et appelle ; la priere est ecoute de la Parole recue par l'Eglise. |
+| L2 Positivisme moral/juridique | 0 | 0 | 3 | 0 | 0 | Hors champ. |
+| L3 Indifferentisme religieux | 0 | 0 | 3 | 0 | 0 | Aucun pluralisme des religions ; le salut est l'amitie avec le Seigneur. |
+| L4 Droit illimite de l'erreur | 0 | 0 | 3 | 0 | 0 | Aucun droit a l'erreur ; le texte parle de "paroles vraies". |
+| L5 Neutralite religieuse de l'Etat | 0 | 0 | 3 | 0 | 0 | Hors champ. |
+| L6 Separation Eglise-Etat | 0 | 0 | 2 | 0 | 0 | Hors champ. |
+| L7 Subordination de l'Eglise au civil | 0 | 0 | 3 | 0 | 0 | Hors champ ; aucune competence civile sur l'Eglise. |
+| L8 Eglise reduite au prive | 0 | 0 | 2 | 0 | 0 | Contraire indirect : Dieu parle "a travers l'Eglise" dans la priere liturgique et communautaire. |
+| L9 Souverainete populaire absolue | 0 | 0 | 2 | 0 | 0 | Hors champ. |
+| L10 Education secularisee | 0 | 0 | 2 | 0 | 0 | Hors champ. |
+| L11 Mariage secularise | 0 | 0 | 2 | 0 | 0 | Hors champ. |
+| L12 Conciliation doctrinale avec liberalisme moderne | 0 | 0 | 2 | 0 | 0 | Aucune conciliation avec le liberalisme ; la catechese est strictement revelatrice et spirituelle. |
+
+Score A : **0 / 90**.  
+Score B : **0 / 90**.
+
+## 4. Drapeaux rouges
+
+Aucun drapeau rouge.
+
+## 5. Test de continuite
+
+Continuite demontree : revelation objective, initiative divine, priere liturgique et mediation ecclesiale excluent autonomie religieuse ou subjectivisme liberal.
+
+## 6. Verdict
+
+Classification A : **aucun indice liberal serieux**.  
+Classification B : **aucun indice liberal serieux**.
+
+La catechese est une decharge contre L1 et L12 : l'homme ne se donne pas sa propre religion, il recoit la Parole de Dieu et repond par la priere.
+
+Limites : texte principalement spirituel, sans developpement politique.
