@@ -1,16 +1,16 @@
 # Protocole de cotation critère par critère
 
-À lire intégralement avant la cotation. Pour chaque critère : les marqueurs à chercher (Grep sur le texte, français ET langue de référence), les questions à répondre par écrit, les garde-fous, et un précédent tiré des cycles 1–2 qui fixe le niveau d'exigence.
+À lire intégralement avant la cotation. Pour chaque critère : les marqueurs à chercher (rg sur le texte, français ET langue de référence), les questions à répondre par écrit, les garde-fous, et un précédent tiré des cycles 1–2 qui fixe le niveau d'exigence.
 
 ## Méthode en deux passes (obligatoire)
 
 **Passe 1 — Lecture intégrale et liste d'examen.** Lire 100 % du texte dans l'ordre. En lisant, constituer une **liste d'examen** : pour chaque passage candidat, noter le n° d'article/paragraphe, le(s) critère(s) potentiellement engagé(s), et si le passage joue à charge ou à décharge. Relever aussi systématiquement les éléments à décharge (affirmations reçues, citations du magistère antérieur, verrous). Ne rien coter pendant cette passe.
 
-**Passe 2 — Instruction de chaque candidat.** Revenir sur chaque entrée de la liste : relire le paragraphe entier en contexte ; vérifier le mot décisif dans la langue de référence (Grep ciblé sur la version latine/originale) ; rédiger les deux lectures si une ambiguïté subsiste ; décider la note en appliquant la règle 5.2 (charité d'abord ; note 2 = présupposé nécessaire seulement). Un critère sans candidat sérieux se cote 0 avec la mention « sujet absent » ou, mieux, avec la citation du passage qui affirme le contraire.
+**Passe 2 — Instruction de chaque candidat.** Revenir sur chaque entrée de la liste : relire le paragraphe entier en contexte ; vérifier le mot décisif dans la langue de référence (rg ciblé sur la version latine/originale) ; rédiger les deux lectures si une ambiguïté subsiste ; décider la note en appliquant la règle 5.2 (charité d'abord ; note 2 = présupposé nécessaire seulement). Un critère sans candidat sérieux se cote 0 avec la mention « sujet absent » ou, mieux, avec la citation du passage qui affirme le contraire.
 
 ## Règle anti-biais et audit probatoire
 
-1. Ne pas importer un jugement préalable issu de la mémoire du modèle, de la réception historique ou de commentaires externes. L'agnosticisme critique vaut aussi contre les réflexes apologétiques et contre les réflexes accusatoires.
+1. Ne pas importer un jugement préalable issu de la mémoire du modèle, de la réception historique ou de commentaires externes. La neutralité probatoire stricte vaut aussi contre les réflexes apologétiques et contre les réflexes accusatoires.
 2. Pour chaque note ≥ 1 et pour chaque borne de sévérité, rendre traçable :
    - `constat textuel` : affirmation exacte du texte ;
    - `ce que le texte n'affirme pas` : limites qui empêchent la surcotation ;
@@ -18,13 +18,13 @@
    - `réception possible` : risque de lecture, sans le confondre avec le texte ;
    - `jugement de cotation` : raison de la note retenue.
 3. Quand deux lectures restent défendables, donner une note minimale et une note maximale, puis la condition qui ferait retenir chaque borne.
-4. Les connaissances générales servent à chercher, jamais à prouver. La preuve est le texte avec sa langue de référence et le corpus normatif clos.
+4. Les connaissances générales servent à chercher, jamais à prouver : la mémoire du modèle peut orienter le repérage d'un passage, mais toute preuve est un extrait vérifiable du texte local, avec sa langue de référence, confronté au corpus normatif clos.
 
 ## Règle source/langue
 
 1. La langue de référence prime : latin promulgué, original vernaculaire, ou édition typique selon le document.
 2. Une traduction officielle peut servir de lecture de travail, mais ne tranche pas un point de cotation si la langue de référence est disponible.
-3. Si seule une traduction est consultée, la fiche doit le déclarer dans l'identification et dans les limites : `Analyse sur traduction ; langue de référence non vérifiée`.
+3. Si seule une traduction est consultée, la fiche doit le déclarer dans l'identification et dans les limites par la formule complète : `Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires.`
 4. Si une note C1-C14 dépend d'une traduction non vérifiée, la justification doit porter la mention `note provisoire sur traduction`.
 5. Les notes, préambules, annexes et correctifs officiels font partie du texte lu quand ils existent.
 
@@ -40,7 +40,7 @@
 
 - Marqueurs : « connaître Dieu », « raison », « démontrer », « phénomène », « mystère inaccessible » ; lat. *cognosci*, *ratione*, *phaenomena*.
 - Questions : le texte affirme-t-il, nie-t-il ou tait-il la connaissance naturelle certaine de Dieu (DF canon II,1) ? Là où le sujet l'exigeait (traitement de l'athéisme, apologétique), le canon est-il mobilisé ?
-- Garde-fou : un silence ne se cote 1 que si le sujet du passage exigeait l'affirmation.
+- Garde-fou : un silence ne se cote 1 que s'il est qualifié — le sujet du passage exigeait le verrou — et la note doit s'appuyer sur un contrôle lexical chiffré (termes cherchés, occurrences comptées, langue), reporté dans la fiche.
 - Précédent : Gaudium et Spes — C1=0 car le texte affirme le contraire (GS 15 §1), mais le silence de DF canon II,1 au lieu propre (GS 19–21, athéisme) est consigné en tension.
 
 ## C2 — Immanence vitale / foi-sentiment (coef. 3)

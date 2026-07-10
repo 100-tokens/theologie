@@ -51,12 +51,36 @@
 - [ ] 45–90 : système moderniste
 - [ ] Reclassement par drapeau rouge : ……
 
+Double lecture (matrice § 4) :
+
+- Score plancher charitable : … / 90
+- Score borne de sévérité : … / 90 (détail des montées défendables : quels critères monteraient et pourquoi)
+- Classification stable / non stable dans l'intervalle plancher–borne : ……
+
 ## 5. Jugement motivé (rédigé)
 
 Résumer : (a) les thèses relevées avec citations exactes du texte ; (b) les sources magistérielles qui les condamnent, citées par rang d'autorité (canon dogmatique → Lamentabili → Pascendi → serment) ; (c) les éléments à décharge (contexte, genre, passages orthodoxes, soumission exprimée au magistère) ; (d) la conclusion nuancée.
 
 …
 
-## 6. Réserves et limites
+## 6. Tensions avec le magistère antérieur, signalées non tranchées
+
+Items numérotés : citer les deux textes en présence, la ou les voies de conciliation disponibles, et clore chaque item par « signalé, non tranché ».
+
+…
+
+## 7. Glossaire minimal
+
+Obligatoire si la fiche emploie plus de trois termes spécialisés ou si un terme technique décide une note. Une ou deux phrases par entrée.
+
+…
+
+## 8. Réserves et limites
+
+> Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
 
 Le présent jugement porte sur des thèses objectivement présentes dans le texte, non sur les intentions de l'auteur ni sur sa culpabilité formelle ; il ne se substitue pas au jugement de l'autorité ecclésiastique.
+
+Rappeler ici le plancher charitable et la borne de sévérité chiffrés (section 4) et conclure sur la stabilité de la classification. Si l'analyse repose sur une traduction, ajouter verbatim :
+
+> Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires.

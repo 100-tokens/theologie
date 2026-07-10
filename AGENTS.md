@@ -6,6 +6,7 @@ Ce projet est un dossier academique d'analyse doctrinale catholique. Il ne sert 
 
 - `modernisme/03-matrice/matrice-evaluation.md`
 - `liberalisme/03-matrice/matrice-evaluation-liberalisme.md`
+- `neo-modernisme/03-matrice/matrice-evaluation-neo-modernisme.md`
 
 La question a poser n'est jamais : "Ce texte me parait-il bon ou mauvais ?" La question est : "Quelles propositions textuelles, dans leur langue de reference, correspondent ou non aux criteres definis par la matrice applicable ?"
 
@@ -13,22 +14,25 @@ La question a poser n'est jamais : "Ce texte me parait-il bon ou mauvais ?" La q
 
 L'objectif est une neutralite probatoire maximale. Le zero biais absolu n'est pas verifiable ; il doit donc etre remplace par des procedures controlables.
 
+Le regime commun aux protocoles de cotation se nomme `neutralite probatoire stricte`. Ne pas employer `agnosticisme critique` pour designer ce regime : le terme est homonyme de l'agnosticisme doctrinal mesure par le critere C1 de la matrice modernisme.
+
 Regles obligatoires :
 
-1. Ne jamais utiliser la memoire du modele comme preuve.
+1. Ne jamais utiliser la memoire du modele comme preuve. Elle peut orienter le reperage d'un passage ; toute preuve est un extrait verifiable du texte local.
 2. Ne jamais transformer la formulation de la question utilisateur en conclusion.
 3. Ne jamais supposer qu'un auteur, un concile, un pape, un mouvement ou une ecole est coupable ou innocent avant lecture.
 4. Ne jamais utiliser une source secondaire, une polemique, une reputation historique ou une reception connue pour coter un texte.
 5. Coter uniquement a partir du texte analyse, de sa langue de reference, des matrices locales et des sources normatives declarees.
-6. Distinguer explicitement : constat textuel, inference, hypothese, reception possible, jugement de cotation.
+6. Distinguer explicitement, selon la taxonomie canonique a cinq categories : constat textuel, ce que le texte n'affirme pas, inference, reception possible, jugement de cotation (ou jugement de continuite pour la colonne B liberalisme).
 7. Produire les arguments a charge et a decharge avec la meme precision.
 8. Ne pas chercher un score. Les notes 0 sont normales et attendues si les criteres ne sont pas engages.
 9. Toute note >= 1 doit etre justifiee par une citation, son contexte, la lecture catholique possible et la lecture suspecte si elle existe.
 10. Une conclusion doit dire ce que la matrice mesure et ce qu'elle ne mesure pas.
+11. Pendant une analyse de cotation, ne pas consulter la reception, les commentaires ou les polemiques sur le texte cote ; la recherche web sert uniquement a trouver ou verifier des sources primaires (voir la section Recherche web). Exception : le protocole `developper-tension-theologique`, ou la recherche academique est constitutive, tracee, et jamais utilisee comme preuve de cotation.
 
-Formulation obligatoire dans les analyses sensibles :
+Formulation obligatoire dans les analyses sensibles, verbatim et accentuee dans tous les protocoles :
 
-> Analyse reconstruite depuis les sources primaires, la langue de reference et la matrice locale ; les connaissances generales du modele ne sont pas utilisees comme preuve.
+> Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
 
 ## Langues de reference
 
@@ -42,9 +46,9 @@ Pour tout texte magisteriel, conciliaire, pontifical, episcopal ou doctrinal :
 4. Toute citation latine doit etre traduite en francais a cote. Si la traduction est faite par l'analyste, ecrire `traduction de travail`.
 5. Toute cote qui depend d'un terme technique doit verifier le terme dans la langue de reference ou rester provisoire.
 
-Formule obligatoire si la langue de reference n'a pas ete verifiee :
+Formule obligatoire si la langue de reference n'a pas ete verifiee, verbatim et accentuee dans tous les protocoles (les trois segments sont obligatoires) :
 
-> Analyse sur traduction ; langue de reference non verifiee ; les notes dependant d'un mot decisif restent provisoires.
+> Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires.
 
 ## Conciles
 
@@ -84,11 +88,23 @@ Utiliser le skill ou le protocole local `analyse-modernisme` pour toute demande 
 
 Regles propres :
 
-1. Le corpus normatif est clos a 1950, sauf usage deja prevu de `Divino Afflante Spiritu`.
+1. Le corpus normatif est clos a 1950 (Syllabus 1864 -> Humani Generis 1950). `Divino Afflante Spiritu` (1943) appartient a ce corpus ; son role particulier est de suspendre la regle 5.4 de la matrice (methode exegetique), non d'etendre la cloture.
 2. Vatican II et le magistere postconciliaire ne servent ni de norme a decharge ni de grief a charge ; ils peuvent etre des faits de texte.
 3. La matrice mesure le modernisme, pas le liberalisme, pas la validite canonique, pas la prudence pastorale, pas l'intention subjective.
 4. Les fiches doivent conserver la double lecture plancher charitable / borne severe.
 5. Une repetition d'ambiguites ne suffit pas a prouver une these condamnee de niveau 2.
+
+## Neo-modernisme
+
+Utiliser le skill ou le protocole local `analyse-neo-modernisme` pour toute demande d'analyse, score, audit ou cotation touchant au neo-modernisme, a la nouvelle theologie, au relativisme des formules dogmatiques, au faux historicisme, a l'irenisme doctrinal ou a la depreciation de la scolastique.
+
+Regles propres :
+
+1. Le corpus normatif est clos au 11 octobre 1962 (ouverture de Vatican II) ; `Humani Generis` (1950) en est la norme pivot.
+2. La matrice locale est `neo-modernisme/03-matrice/matrice-evaluation-neo-modernisme.md`.
+3. Vatican II et le magistere postconciliaire ne servent ni de norme a decharge ni de grief a charge ; ils peuvent etre des faits de texte.
+4. Regle de priorite entre matrices : le systeme condamne par Pascendi (agnosticisme doctrinal, immanence vitale, evolution des dogmes, crise exegetique 1893-1914) releve de la matrice modernisme ; la nouvelle theologie visee par Humani Generis (relativisme des formules dogmatiques, faux historicisme, retour aux sources contre la scolastique) releve de la matrice neo-modernisme. En cas de chevauchement, la demande explicite prime ; l'autre matrice est signalee en complement, sans double comptage, selon la table de correspondance C-N annexee a la matrice neo-modernisme.
+5. La matrice neo-modernisme ne mesure ni le modernisme au sens strict ni le liberalisme.
 
 ## Liberalisme
 
@@ -103,6 +119,7 @@ Regles propres :
 3. Ne jamais monter une note A par simple soupcon polemique.
 4. Distinguer tolerance civile, immunite de coercition, approbation morale, droit a l'erreur et indifferentisme.
 5. La matrice liberalisme ne mesure pas le modernisme.
+6. Le corpus normatif est clos au 11 octobre 1962 (ouverture de Vatican II) : il inclut tout Pie XII (radio-message de Noel 1944, `Ci riesce` 1953). `Pacem in terris` (11 avril 1963) est exclue de la norme ; elle ne peut etre qu'un fait de texte ou un objet d'analyse.
 
 ## Methode de cotation
 

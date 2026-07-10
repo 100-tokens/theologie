@@ -100,6 +100,7 @@ Regles :
 4. La recurrence se note separement ; elle ne remplace pas la preuve doctrinale.
 5. Les textes centraux pesent davantage que les textes marginaux, mais ils ne dispensent jamais de citer les passages.
 6. Le genre des textes reste decisif : homelies, discours diplomatiques, decrets disciplinaires et constitutions doctrinales ne portent pas le meme niveau de precision attendu.
+7. Non-double comptage : un meme fait lexical ou rhetorique deja cote sous C1-C13 ne se recompte pas sous C14 (miroir de la regle N14 de la matrice neo-modernisme).
 
 ## 6. Indices non pondérés
 
@@ -194,7 +195,7 @@ Les drapeaux rouges de la matrice s'appliquent aussi au corpus :
 2. C4 = 3 dans au moins un texte ou a l'echelle du corpus ;
 3. combinaison C1 ou C2 >= 2 avec C4 >= 2 a l'echelle du corpus.
 
-Un drapeau rouge local suffit a imposer la classification minimale prevue par la matrice. Une simple recurrence de notes 1 ne suffit pas.
+Fonction contraignante : un drapeau declenche impose la classification minimale prevue par la matrice, quel que soit le score. Le declenchement se fait a la note 3 sur le critere porteur, ou par une combinaison explicitement documentee (drapeau 3). Un drapeau rouge local suffit. Une simple recurrence de notes 1 ne suffit pas. Le nombre de drapeaux (trois) est un choix voulu, propre a la matiere moderniste (voir la matrice, section 4).
 
 ## 10. Format obligatoire de fiche corpus
 

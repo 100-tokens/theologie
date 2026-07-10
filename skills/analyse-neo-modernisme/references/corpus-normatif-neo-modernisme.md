@@ -94,7 +94,7 @@ Source : vérifier dans `vatican.va`, Acta Apostolicae Sedis ou édition critiqu
 
 Texte latin local : `neo-modernisme/05-sources/langue-reference-latin/sempiternus-rex-christus-1951-la.md`. Contrôle AAS local : `neo-modernisme/05-sources/pdf-aas-officiel/AAS-43-1951-ocr.pdf`.
 
-### 8. Textes pré-1958 connexes de Pie XII
+### 8. Textes connexes avant le 11 octobre 1962
 
 Inclure seulement si le sujet l'exige et après vérification du texte primaire :
 - allocutions ou documents sur la théologie, la morale, la liturgie, la médecine, l'évolution, l'autorité du magistère ;

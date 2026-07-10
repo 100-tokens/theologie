@@ -9,18 +9,18 @@ Toute fiche doit comporter un appareil critique en notes de bas de page. Les not
 ## Structure texte isolé
 
 1. **Identification** : titre, auteur, date, genre, source, langue de référence, langue effectivement lue, traduction de travail éventuelle, texte lu intégralement, notes/annexes incluses, statut pré/post-Vatican II. L'identification doit comporter une note de bas de page indiquant les chemins locaux et, si possible, les URL officielles des sources.
-2. **Cadrage** : ce que la matrice mesure et ne mesure pas.
+2. **Cadrage** : ce que la matrice mesure et ne mesure pas, avec la formule obligatoire, verbatim : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. »
 3. **Grille des douze critères** : note A, note B si applicable, coefficient, points, citations, sources normatives. Les codes `L1` à `L12` restent permis dans le tableau, mais la prose doit développer le nom du critère.
 4. **Scores** : score A `/90`, score B `/90`, calcul détaillé.
-5. **Drapeaux rouges** : vérifier les 5 drapeaux de la matrice.
+5. **Drapeaux rouges** : vérifier les 5 drapeaux de la matrice — nombre voulu, propre à la matière libérale. Leur fonction est contraignante : un drapeau déclenché impose une classification minimale quel que soit le score ; le déclenchement se fait à la note 3 sur le critère porteur, ou par une combinaison explicitement documentée dans la matrice.
 6. **Test de continuité** si post-Vatican II : verrous présents/manquants, statut par critère.
 7. **Jugement motivé** :
    - thèses ou ambiguïtés relevées ;
    - sources normatives par rang ;
    - décharges et verrous ;
    - conclusion nuancée.
-8. **Glossaire minimal** si nécessaire : définir en une phrase les termes techniques indispensables.
-9. **Tensions signalées non tranchées** : pour ce qui dépasse la note stricte ou relève d'une herméneutique magistérielle.
+8. **Tensions signalées non tranchées** : pour ce qui dépasse la note stricte ou relève d'une herméneutique magistérielle.
+9. **Glossaire minimal** si nécessaire : définir en une phrase les termes techniques indispensables.
 10. **Limites** : codeur unique, corpus/source, langue de référence vérifiée ou non, traduction, absence de jugement sur intentions/personnes.
 11. **Notes de bas de page et références** : notes Markdown `[^1]: ...` permettant de contrôler les citations, paraphrases doctrinales, sources normatives, contrôles lexicaux et décisions de cotation sensibles.
 
@@ -46,7 +46,7 @@ Toute fiche doit comporter un appareil critique en notes de bas de page. Les not
 Exigences :
 - annoncer la question de recherche et le périmètre ;
 - distinguer clairement fait de texte, inférence, tension, contradiction et limite ;
-- distinguer aussi `constat textuel`, `ce que le texte n'affirme pas`, `réception possible` et `jugement de continuité` lorsque la note dépend de verrous ;
+- distinguer aussi `constat textuel`, `ce que le texte n'affirme pas`, `inférence`, `réception possible` et `jugement de cotation` (ou de continuité) lorsque la note dépend de verrous ;
 - citer les textes avec numéro de paragraphe ou section ;
 - expliquer tout terme technique rare à sa première occurrence ou dans un glossaire ;
 - préférer des phrases directes et des paragraphes courts, sans perdre la précision doctrinale ;
@@ -89,7 +89,7 @@ Statuts possibles :
 3. Chaque note 2 démontre le présupposé nécessaire.
 4. Chaque note 3 cite une affirmation explicite.
 5. Les baisses A→B sont fondées sur des verrous textuels.
-6. Les mots décisifs ont été vérifiés dans la langue de référence ; à défaut, la fiche indique `Analyse sur traduction ; langue de référence non vérifiée` et marque les notes concernées comme provisoires.
+6. Les mots décisifs ont été vérifiés dans la langue de référence ; à défaut, la fiche porte, verbatim : « Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires. »
 7. Toute citation latine a une traduction française immédiatement adjacente.
 8. Les termes techniques rares sont expliqués à la première occurrence ou dans un glossaire minimal.
 9. Les drapeaux rouges sont vérifiés.
@@ -101,3 +101,4 @@ Statuts possibles :
 15. Les notes instables donnent une fourchette minimale/maximale et la condition qui ferait retenir chaque borne.
 16. Le style a été relu : les sigles ne dominent pas la prose, les titres sont développés au premier emploi, les termes techniques sont expliqués, et les conclusions peuvent être comprises sans déchiffrer le tableau.
 17. Les notes de bas de page existent et permettent de contrôler les sources des assertions importantes : textes analysés, sources normatives, matrices, contrôles lexicaux, éditions ou URL officielles.
+18. La fiche porte la formule anti-biais obligatoire, verbatim et accentuée : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. »

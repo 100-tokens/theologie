@@ -8,38 +8,6 @@
 
 ---
 
-Pascendi dominici gregis (die 8 Septembris anno 1907)
-Sancta Sedes
-Latin
-Français
-English
-Italiano
-Português
-Español
-Deutsch
-Polski
-العربيّة
-中文
-Latine
-×
-Sancta Sedes
-Magisterium
-Calendar
-Liturgical Celebrations
-Tickets for Papal Audiences and Celebrations
-Supreme Pontiffs
-College of Cardinals
-Roman Curia and Other Organizations
-Synod
-Press Office
-Vatican News - Radio Vaticana
-L'Osservatore Romano
-Pius PP X Litterae Encyclicae
-A
-A
-A
-Generatio PDF in progressu.....
-EN - ES - FR - IT - LA - PT
 LITTERAE ENCYCLICAE
 PASCENDI DOMINICI GREGIS*
 SUMMI PONTIFICIS
@@ -109,10 +77,3 @@ Haec vobis, Venerabiles Fratres, scribenda duximus ad salutem omni credenti. Adv
 Datum Romae, apud Sanctum Petrum, die VIII Septembris MCMVII., Pontificatus Nostri Anno quinto.
 PIVS PP. X
 * AAS , vol. XL (1907), pp. 593-650.
-Copyright © Dicasterium pro Communicatione
-Sancta Sedes
-Sancta Sedes
-FAQ
-Legal Notes
-Cookie Policy
-Privacy Policy

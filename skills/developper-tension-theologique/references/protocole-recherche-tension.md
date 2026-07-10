@@ -4,6 +4,8 @@
 
 Le but de la recherche est de réunir les sources nécessaires pour instruire une tension doctrinale. La recherche académique ne tranche pas à elle seule. Elle sert à identifier les arguments, les distinctions, les écoles, les lectures concurrentes, les silences et les limites.
 
+Ce protocole constitue l'exception documentée au régime commun de neutralité probatoire stricte du dossier : la recherche académique y est constitutive et tracée (bases, requêtes, langues, dates, critères, limites), mais elle n'est jamais utilisée comme preuve de cotation ; la mémoire du modèle peut orienter le repérage d'une source, jamais servir de preuve.
+
 ## 2. Hiérarchie des sources
 
 1. **Sources primaires magistérielles** : textes conciliaires, pontificaux, dicastériels, Acta Apostolicae Sedis, éditions typiques, latin ou langue officielle.

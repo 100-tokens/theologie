@@ -8,7 +8,8 @@
    - texte lu en intégralité : oui/non, périmètre, notes, annexes et préambules inclus ou exclus ;
    - statut : fiche définitive ou exploratoire ;
    - remarque de genre appliquée à charge et à décharge ;
-   - formule anti-biais obligatoire.
+   - formule anti-biais obligatoire, verbatim : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. » ;
+   - si la langue de référence n'a pas été vérifiée, formule obligatoire, verbatim, les trois segments compris : « Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires. »
 
 2. **Corpus normatif appliqué**
    - sources antérieures au 11 octobre 1962 mobilisées ;
@@ -22,7 +23,7 @@
    - résultat des contrôles lexicaux chiffrés quand un silence ou une substitution de vocabulaire est allégué.
 
 4. **Tableau de cotation**
-   - quatorze critères N1-N14 ;
+   - quatorze critères N1-N14 selon `../../../neo-modernisme/03-matrice/matrice-evaluation-neo-modernisme.md` ;
    - note 0-3, coefficient, points ;
    - citation courte ;
    - source normative ;
@@ -31,15 +32,16 @@
    - les 0 se justifient positivement quand le texte affirme le contraire ; `sujet absent` est réservé aux matières réellement étrangères au document.
 
 5. **Drapeaux rouges**
-   - quatre vérifications du protocole ;
-   - décision motivée pour chacune.
+   - les quatre drapeaux de la matrice, à fonction contraignante ;
+   - décision motivée pour chacun ;
+   - si un drapeau est déclenché, indiquer la classification minimale imposée, quel que soit le score.
 
 6. **Jugement motivé**
    - instruction complète des notes >= 1 ;
    - points examinés mais cotés 0 ;
    - sources normatives par rang ;
    - décharges complètes et loyales ;
-   - distinction explicite entre `constat textuel`, `ce que le texte n'affirme pas`, `inférence`, `réception possible` et `jugement de cotation` quand une note dépend d'une interprétation ;
+   - distinction explicite selon la taxonomie canonique à cinq catégories — `constat textuel`, `ce que le texte n'affirme pas`, `inférence`, `réception possible`, `jugement de cotation` — quand une note dépend d'une interprétation ; la `lecture catholique possible` et la `lecture suspecte` demeurent des rubriques de la fiche, hors taxonomie ;
    - conclusion nuancée.
 
 7. **Tensions signalées, non tranchées**
@@ -65,7 +67,11 @@
 
 ## Extraits
 
-Créer un fichier `textes-sources/extraits-<slug>.md` pour tout texte long ou disputé.
+Règle hybride unique :
+
+- fichier `textes-sources/extraits-<slug>.md` **obligatoire** pour toute fiche individuelle de texte magistériel, conciliaire ou doctrinal ;
+- fichier **conditionnel** (texte long ou disputé) pour les fiches de corpus de masse : homélies, catéchèses, articles de presse ou de blog ;
+- dans tous les cas, toute note >= 1 cite son passage dans la fiche.
 
 Chaque extrait contient :
 - numéro de paragraphe ou section ;
@@ -74,7 +80,7 @@ Chaque extrait contient :
 - traduction française de travail si nécessaire ;
 - indication du critère concerné.
 
-Avant livraison, vérifier par `rg` que chaque citation de la fiche se retrouve dans ce fichier d'extraits.
+Avant livraison, quand le fichier d'extraits existe, vérifier par `rg` que chaque citation de la fiche se retrouve dans ce fichier.
 
 ## Style
 
@@ -100,11 +106,11 @@ Règles pratiques :
 7. Les mots décisifs ont été vérifiés dans la langue de référence ; à défaut, les notes concernées sont provisoires.
 8. Les contrôles lexicaux chiffrés figurent dans la fiche quand ils sont invoqués.
 9. Le score brut sur 108 est recalculé manuellement ; le score normalisé sur 90 est obligatoire et calculé par `score brut × 90 / 108`.
-10. Les drapeaux rouges sont traités.
+10. Les drapeaux rouges sont traités avec leur fonction contraignante : toute classification minimale imposée est appliquée.
 11. Les textes latins sont traduits.
 12. Les notes instables donnent une fourchette minimale/maximale et la condition d'arbitrage.
 13. Le non-double comptage avec N14 est vérifié.
 14. Les limites disent ce que le score ne mesure pas.
 15. Les notes de bas de page permettent de contrôler les sources.
-16. Les extraits cités existent en contexte et ont été contrôlés par `rg`.
+16. La règle hybride des extraits est appliquée ; les extraits cités existent en contexte et ont été contrôlés par `rg`.
 17. La fiche ne s'appuie pas sur la réception connue du texte ni sur la mémoire du modèle.

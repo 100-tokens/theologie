@@ -115,6 +115,7 @@ Regles :
 6. Le genre des textes reste decisif : homelies, discours diplomatiques, documents pastoraux, encycliques et constitutions doctrinales ne portent pas le meme niveau de precision attendu.
 7. Pour L4-L6, il faut distinguer tolerance civile et approbation doctrinale ; la tolerance ne suffit pas a faire monter la note.
 8. Pour L9, il faut distinguer regime democratique legitime et souverainete populaire absolue.
+9. Toute note corpus qui depend d'un silence qualifie exige un controle lexical chiffre a l'echelle du corpus : occurrences comptees, termes cherches, langue de la recherche.
 
 ## 6. Double colonne au niveau corpus
 
@@ -275,7 +276,7 @@ Les drapeaux rouges de la matrice s'appliquent aussi au corpus :
 4. L5 = 3 ou L6 = 3 dans un texte doctrinal central : laicisme ou separation comme norme universelle, sauf continuite demontree par distinction de sens.
 5. L12 = 3 avec negation explicite de la valeur doctrinale des condamnations anterieures.
 
-Un drapeau rouge local suffit a imposer la classification minimale prevue par la matrice. Une simple recurrence de notes 1 ne suffit pas.
+Un drapeau rouge a une fonction contraignante : un drapeau local suffit a imposer la classification minimale prevue par la matrice, quel que soit le score. Declenchement : note 3 sur le critere porteur, ou combinaison explicitement documentee. Une simple recurrence de notes 1 ne suffit pas.
 
 ## 11. Format obligatoire de fiche corpus
 

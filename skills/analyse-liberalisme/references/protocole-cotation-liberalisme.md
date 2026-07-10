@@ -8,16 +8,16 @@ Lire ce fichier avant toute cotation. Pour chaque critère, citer les passages �
 
 **Passe 2 — instruction.** Relire chaque passage en contexte, vérifier la langue de référence avant de trancher tout mot décisif, rédiger la lecture catholique possible et la lecture libérale suspecte, puis noter.
 
-## Règle anti-biais et audit probatoire
+## Neutralité probatoire stricte et audit probatoire
 
 1. La cotation doit être reconstruite depuis les textes, non depuis la réputation du document, la réception historique, la position supposée de l'analyste ou la mémoire générale du modèle.
-2. Les connaissances générales servent seulement à formuler des hypothèses de recherche ou à localiser des passages ; elles ne valent jamais preuve.
+2. Pendant la cotation, ne consulter ni la réception, ni les commentaires, ni les polémiques sur le texte coté. La recherche web sert uniquement à trouver ou vérifier des sources primaires (dates, langues, éditions). La mémoire du modèle peut orienter le repérage d'un passage, mais toute preuve est un extrait vérifiable du texte local. Exception documentée : le skill `developper-tension-theologique`, où la recherche académique est constitutive, tracée, et jamais utilisée comme preuve de cotation. La fiche porte la formule obligatoire, verbatim : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. »
 3. Pour chaque critère noté ≥ 1, écrire ou rendre traçable :
    - `constat textuel` : ce que le passage affirme explicitement ;
    - `ce que le texte n'affirme pas` : limites importantes pour éviter la surinterprétation ;
    - `inférence` : ce qui est déduit du passage, avec degré de nécessité ;
    - `réception possible` : risque de lecture ou d'usage, sans le confondre avec le texte ;
-   - `jugement de continuité` : seulement si un verrou textuel positif le permet.
+   - `jugement de cotation` (ou de continuité : seulement si un verrou textuel positif le permet).
 4. Un verrou n'est pas une présomption favorable : c'est un passage, une clause, une note ou une distinction textuelle identifiable. S'il manque, écrire `verrou non trouvé` ou `verrou partiel`.
 5. Quand deux lectures restent défendables, donner une fourchette de note : `note minimale`, `note maximale`, et la condition textuelle ou herméneutique qui justifie chaque borne.
 6. Ne jamais compenser un passage problématique par une intention supposée de l'auteur ; ne jamais aggraver une note par une réception polémique extérieure si le texte ne la porte pas.
@@ -26,7 +26,7 @@ Lire ce fichier avant toute cotation. Pour chaque critère, citer les passages �
 
 1. La langue de référence prime : latin promulgué, original vernaculaire, ou édition typique selon le document.
 2. La traduction française ou anglaise peut servir de lecture de travail, mais ne tranche pas un point de cotation si le mot latin/original est disponible.
-3. Si seule une traduction a été consultée, la fiche doit le déclarer dans l'identification et dans les limites : `Analyse sur traduction ; langue de référence non vérifiée`.
+3. Si seule une traduction a été consultée, la fiche doit le déclarer dans l'identification et dans les limites, verbatim : « Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires. »
 4. Si une note L1-L12 dépend d'une traduction non vérifiée, la justification doit porter la mention `note provisoire sur traduction`.
 5. Pour les textes conciliaires, inclure les notes officielles, préambules, annexes et correctifs éventuels dans le périmètre lu.
 
@@ -135,7 +135,7 @@ Verrous B : purification par l'Évangile, rejet de la fausse autonomie, limites 
 ## Décision par note
 
 - 0 : absent ou contraire affirmé.
-- 1 : ambiguïté ou silence notable sur un verrou requis.
+- 1 : ambiguïté, silence qualifié là où le sujet exigeait un verrou, ou vocabulaire flottant doctrinalement significatif. Toute note qui dépend d'un silence exige un contrôle lexical chiffré : occurrences comptées, termes cherchés, langue de la recherche.
 - 2 : thèse condamnée présupposée nécessairement.
 - 3 : thèse condamnée explicitement affirmée.
 

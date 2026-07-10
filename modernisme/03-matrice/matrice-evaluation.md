@@ -9,11 +9,11 @@ Outil de cotation fondé exclusivement sur les textes du magistère du dossier. 
 | Note | Définition |
 |---|---|
 | **0** | Absent, ou le texte affirme explicitement le contraire (position catholique) |
-| **1** | Ambiguïté : formulation imprécise pouvant être lue dans les deux sens ; silence suspect sur un point que le sujet traité exigeait d'affirmer |
+| **1** | Ambiguïté : formulation imprécise pouvant être lue dans les deux sens ; silence qualifié là où le sujet exigeait un verrou, ou vocabulaire flottant doctrinalement significatif |
 | **2** | Affirmation implicite : la thèse condamnée est un présupposé nécessaire du propos, sans être énoncée |
 | **3** | Affirmation explicite de la thèse condamnée |
 
-Toute note 2 ou 3 doit être justifiée par une **citation du texte analysé**. Une note 1 doit indiquer la phrase ambiguë et les deux lectures possibles.
+Toute note 2 ou 3 doit être justifiée par une **citation du texte analysé**. Une note 1 doit indiquer la phrase ambiguë et les deux lectures possibles. Toute note qui dépend d'un silence exige un contrôle lexical chiffré : occurrences comptées, termes cherchés, langue de la recherche (recherche avec `rg`).
 
 ## 2. Les 14 critères
 
@@ -72,6 +72,7 @@ Sources : P § 58–59 (« il n'est pas d'indice plus sûr ») ; Sy 13 ; HG.
 **C14. Rhétorique de l'adaptation et de la nouveauté.** L'adaptation au monde moderne, à la « conscience contemporaine », au « progrès », présentée comme norme de la doctrine ; « nouveauté des mots » substituant au vocabulaire reçu des termes flous à contenu glissant.
 Sources : Sy 80 ; L 59, 63–65 ; P § 52, 73 ; HG (« expressions flottantes et vagues »).
 Garde-fou : ne cote que la nouveauté érigée en norme doctrinale, pas la pastorale ou la pédagogie.
+Non-double comptage : un même fait lexical ou rhétorique déjà coté sous C1–C13 ne se recompte pas sous C14 (miroir de la règle N14 de la matrice néo-modernisme).
 
 ## 3. Calcul du score
 
@@ -96,23 +97,33 @@ Score pondéré = Σ (note × coefficient).
 | 25–44 | **Orientation moderniste caractérisée** — plusieurs thèses condamnées présentes en substance |
 | 45–90 | **Système moderniste** — au sens plein de Pascendi : les principes philosophiques et leurs conséquences |
 
-### Drapeaux rouges (priment sur le score)
+### Double lecture : plancher charitable / borne de sévérité
+
+Toute fiche donne deux scores : le **plancher charitable** (note minimale défendable par critère, en retenant la lecture catholique naturelle quand elle existe) et la **borne de sévérité** (note maximale défendable, en retenant la lecture suspecte argumentable). La borne est chiffrée et motivée : dire quels critères monteraient et pourquoi. La classification est déclarée **stable** si les deux scores tombent dans la même classe, **non stable** sinon. Détail d'exécution : standards du skill `analyse-modernisme` (`../../skills/analyse-modernisme/references/standards-redaction.md`, sections 4 et 8, et `../../skills/analyse-modernisme/references/protocole-cotation.md`).
+
+### Drapeaux rouges (fonction contraignante)
+
+Un drapeau déclenché **impose la classification minimale indiquée, quel que soit le score total**. Le déclenchement se fait à la note 3 sur le critère porteur, ou par une combinaison explicitement documentée (drapeau 3). Le nombre de drapeaux — trois — est un choix voulu, propre à la matière moderniste ; les matrices libéralisme (cinq) et néo-modernisme (quatre) en retiennent un nombre différent, adapté à leur matière.
 
 1. **Affirmation explicite (note 3) d'une proposition de Lamentabili en substance** → classification minimale « orientation moderniste caractérisée », même si le score total est bas.
 2. **Note 3 sur C4 (évolution du sens des dogmes)** → contradiction avec un canon dogmatique infaillible (DH 3043) : le point le plus grave possible ; à signaler comme tel.
-3. **Note ≥ 2 sur C1 ou C2 ET sur C4** → présomption de système (les principes + leur conséquence) ; examiner l'ensemble avec priorité.
+3. **Note ≥ 2 sur C1 ou C2 ET sur C4** (combinaison documentée) → présomption de système (les principes + leur conséquence) ; examiner l'ensemble avec priorité.
 
 ## 5. Règles d'interprétation (obligatoires avant cotation)
 
 1. **Lire le texte entier** ; ne jamais coter sur extraits choisis par un tiers.
 2. **Interprétation charitable d'abord** : si une phrase admet un sens catholique naturel dans son contexte, coter 0 ou 1, pas 2. La note 2 exige que le sens condamné soit le présupposé *nécessaire* du propos.
 3. **Tenir compte du genre** : un texte pastoral ou poétique n'a pas la précision d'un traité ; l'imprécision n'y équivaut pas à la négation. Inversement, chez un théologien de métier, l'ambiguïté persistante sur un point central pèse davantage.
-4. **Dater le texte** : après 1943 (*Divino Afflante Spiritu*) et 1965 (*Dei Verbum*), l'usage des genres littéraires et de la critique est légitimé par le magistère lui-même dans un cadre précis ; ne pas coter comme moderniste ce que le magistère postérieur autorise expressément. En cas de tension apparente entre documents magistériels, le signaler dans le jugement au lieu de trancher soi-même.
+4. **Dater le texte** : ne pas coter comme moderniste ce que le magistère du corpus normatif clos (1864–1950) autorise expressément — par exemple *Divino Afflante Spiritu* (1943) pour la méthode exégétique, ou *Providentissimus Deus* (1893). Vatican II et le magistère postérieur ne servent ni de norme à décharge ni de grief à charge ; ils peuvent être des faits de texte. En cas de tension apparente entre documents magistériels du corpus, le signaler dans le jugement au lieu de trancher soi-même.
 5. **Distinguer rapporter et soutenir** : exposer une thèse moderniste pour l'étudier ou la réfuter ne se cote pas.
 6. **Citer ses sources** dans l'ordre du rang d'autorité (`../02-doctrine/03-hierarchie-autorite-magistere.md`).
 7. **Le verdict est motivé, pas mécanique** : le score sert à objectiver et comparer ; le jugement final est la partie rédigée, qui peut nuancer le chiffre en expliquant pourquoi.
 
-## 6. Limites de l'outil (à garder en tête)
+## 6. Articulation avec la matrice néo-modernisme
+
+Le système condamné par *Pascendi* (agnosticisme doctrinal, immanence vitale, évolution des dogmes, crise exégétique 1893–1914) relève de la présente matrice ; la nouvelle théologie visée par *Humani Generis* (relativisme des formules dogmatiques, faux historicisme, retour aux sources contre la scolastique) relève de la matrice néo-modernisme. En cas de chevauchement, la demande explicite prime ; l'autre matrice est signalée en complément, sans double comptage (règle de priorité : voir `AGENTS.md` § Néo-modernisme). Table de correspondance C-N : annexe de `../../neo-modernisme/03-matrice/matrice-evaluation-neo-modernisme.md`.
+
+## 7. Limites de l'outil (à garder en tête)
 
 - La matrice mesure la conformité d'un texte aux condamnations magistérielles de 1864–1950 ; elle ne juge ni les intentions ni les personnes, et ne remplace pas le jugement de l'autorité ecclésiastique, seule habilitée à qualifier canoniquement.
 - Un score élevé signale des thèses objectivement condamnées ; la culpabilité formelle de l'auteur (connaissance, obstination) est une autre question.

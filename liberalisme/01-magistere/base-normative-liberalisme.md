@@ -1,4 +1,4 @@
-tu verr# Base normative - Liberalisme doctrinal et politique
+# Base normative - Liberalisme doctrinal et politique
 
 Objet : construire une base de cotation des erreurs liberales condamnees par le magistere catholique avant Vatican II, distincte de la matrice du modernisme.
 

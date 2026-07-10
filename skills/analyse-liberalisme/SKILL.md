@@ -4,9 +4,12 @@ description: >-
   Analyse un texte ou un corpus religieux, théologique, magistériel, conciliaire,
   pontifical, épiscopal, politique ou institutionnel selon la matrice du libéralisme
   doctrinal et politique du dossier « theologie » : 12 critères pondérés sur /90,
-  fondés sur le magistère préconciliaire contre le libéralisme (Mirari Vos, Quanta Cura,
-  Syllabus, Diuturnum illud, Immortale Dei, Libertas, Sapientiae christianae,
-  Vehementer nos, Notre charge apostolique, Quas primas, Mortalium animos), avec
+  fondés sur le magistère préconciliaire contre le libéralisme, corpus normatif clos
+  au 11 octobre 1962, ouverture de Vatican II — de Mirari Vos 1832 au 11 octobre 1962,
+  Ci riesce 1953 incluse, Pacem in terris 11 avril 1963 hors norme — (Mirari Vos,
+  Quanta Cura, Syllabus, Diuturnum illud, Immortale Dei, Libertas, Sapientiae christianae,
+  Vehementer nos, Notre charge apostolique, Quas primas, Mortalium animos,
+  radio-message de Noël 1944, Ci riesce), avec
   distinction entre libéralisme philosophique, doctrinal, politique, juridico-institutionnel
   et catholicisme libéral. Utiliser ce skill dès que l'utilisateur demande d'analyser,
   coter, noter, scorer, passer à la matrice, faire une fiche, vérifier ou double-checker
@@ -28,7 +31,7 @@ description: >-
 
 ## Ce que fait ce skill
 
-Il applique la matrice locale `liberalisme/03-matrice/matrice-evaluation-liberalisme.md` à un texte isolé ou à un corpus. L'étalon est distinct de la matrice moderniste : il mesure les thèses libérales condamnées dans le magistère préconciliaire, notamment liberté illimitée de l'erreur, indifférentisme, neutralité religieuse de l'État, séparation Église-État érigée en principe, subordination de l'Église au pouvoir civil, souveraineté populaire absolutisée, sécularisation de l'éducation ou du mariage, et conciliation doctrinale avec le libéralisme moderne.
+Il applique la matrice locale `liberalisme/03-matrice/matrice-evaluation-liberalisme.md` à un texte isolé ou à un corpus. L'étalon est distinct de la matrice moderniste : il mesure les thèses libérales condamnées dans le magistère préconciliaire, notamment liberté illimitée de l'erreur, indifférentisme, neutralité religieuse de l'État, séparation Église-État érigée en principe, subordination de l'Église au pouvoir civil, souveraineté populaire absolutisée, sécularisation de l'éducation ou du mariage, et conciliation doctrinale avec le libéralisme moderne. Le corpus normatif est clos au 11 octobre 1962 (ouverture de Vatican II) : il inclut tout Pie XII, dont le radio-message de Noël 1944 et Ci riesce (1953) ; Pacem in terris (11 avril 1963) est hors norme et ne peut être qu'un fait de texte ou un objet d'analyse.
 
 Pour tout texte postérieur à Vatican II qui touche à liberté religieuse, pluralisme, droits de l'homme, laïcité, démocratie, œcuménisme civil ou rapports Église-État, la méthode impose une **double colonne** :
 - **A — norme préconciliaire stricte** : confrontation directe aux condamnations préconciliaires, sans présumer l'harmonisation.
@@ -74,16 +77,18 @@ Lire intégralement, dans cet ordre :
 9. **Mots décisifs vérifiés.** Toute note qui dépend d'un terme technique, d'une modalité juridique, d'une restriction, d'une note ou d'une clause de continuité doit être vérifiée dans la langue de référence ou signalée comme fondée seulement sur traduction.
 10. **Niveau universitaire accessible.** L'analyse doit être défendable académiquement : méthode explicite, sources identifiables, citations contrôlées, raisonnement pas à pas, objections et décharges. Mais le vocabulaire doit rester lisible : expliquer brièvement tout terme technique rare à sa première occurrence ou dans un mini-glossaire.
 11. **Latin toujours traduit.** Toute citation latine doit être suivie immédiatement d'une traduction française, entre parenthèses ou dans une ligne `Traduction : ...`. Si la traduction est de l'analyste, le signaler par `traduction de travail`.
-12. **Neutralité probatoire stricte.** Ne pas importer un jugement préalable issu de la mémoire du modèle, d'une réception théologique connue, d'une polémique ou d'une lecture apologétique. La note se reconstruit depuis le texte lu, la matrice locale et les sources normatives locales. Les connaissances générales peuvent aider à repérer un passage, jamais à trancher sans preuve textuelle.
-13. **Verrous comme preuves, non comme présomptions.** Un verrou de continuité n'est valide que s'il est présent dans le texte analysé ou dans une note officielle du texte. Ne pas écrire "à lire en continuité" comme argument autonome. Pour chaque verrou invoqué, distinguer : `constat textuel`, `inférence`, `réception possible`, `jugement de continuité`.
+12. **Neutralité probatoire stricte.** Ne pas importer un jugement préalable issu de la mémoire du modèle, d'une réception théologique connue, d'une polémique ou d'une lecture apologétique. Pendant la cotation, ne consulter ni la réception, ni les commentaires, ni les polémiques sur le texte coté ; la recherche web sert uniquement à trouver ou vérifier des sources primaires (dates, langues, éditions). La mémoire du modèle peut orienter le repérage d'un passage, mais toute preuve est un extrait vérifiable du texte local. La note se reconstruit depuis le texte lu, la matrice locale et les sources normatives locales. Exception documentée : le skill `developper-tension-theologique`, où la recherche académique est constitutive, tracée, et jamais utilisée comme preuve de cotation. Toute fiche porte la formule obligatoire, verbatim : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. »
+13. **Verrous comme preuves, non comme présomptions.** Un verrou de continuité n'est valide que s'il est présent dans le texte analysé ou dans une note officielle du texte. Ne pas écrire "à lire en continuité" comme argument autonome. Pour chaque verrou invoqué, distinguer : `constat textuel`, `ce que le texte n'affirme pas`, `inférence`, `réception possible`, `jugement de continuité`.
 14. **Amplitude interprétative.** Quand une cotation reste ouverte, indiquer la note minimale et la note maximale défendables, avec la condition qui ferait monter ou baisser la note. Ne pas masquer l'incertitude par un score unique trop assuré.
 15. **Nouveauté conciliaire : corpus pré-Vatican II requis.** Pour Vatican II, ne jamais écrire qu'un terme, une formule, une thèse juridico-doctrinale ou une structure est "nouvelle", "sans précédent conciliaire" ou "en rupture avec les conciles antérieurs" sans vérifier les conciles pré-Vatican II dans leur langue officielle ou dans une édition critique de référence. Si ce corpus n'est pas présent localement, produire un audit de sources et formuler seulement : `hypothèse de nouveauté à vérifier`. L'absence de précédent local ne suffit jamais à coter du libéralisme.
 16. **Style académique lisible.** Rédiger dans une prose fluide, ferme et ordonnée, inspirée de la clarté argumentative de saint Pie X sans pastiche. Les abréviations et sigles ne doivent jamais rendre la lecture pénible : développer les titres de documents et les noms de critères dans la prose, réserver les codes courts aux tableaux et aux calculs.
 17. **Notes de bas de page obligatoires.** Toute assertion importante doit pouvoir être contrôlée. Ajouter des notes de bas de page pour les citations, paraphrases doctrinales, références normatives, contrôles lexicaux, décisions de cotation sensibles et affirmations historiques. La note doit indiquer la source précise, le paragraphe ou la section quand ils existent, le chemin local ou l'URL officielle, et le statut de la traduction.
+18. **Corpus normatif clos au 11 octobre 1962.** La norme de cotation va de Mirari Vos (1832) à l'ouverture de Vatican II (11 octobre 1962) ; elle inclut tout Pie XII, dont le radio-message de Noël 1944 et Ci riesce (1953). Pacem in terris (11 avril 1963) est hors norme : elle ne sert ni de norme à décharge ni de grief à charge ; elle ne peut être qu'un fait de texte ou un objet d'analyse.
+19. **Drapeaux rouges contraignants.** Un drapeau déclenché impose une classification minimale quel que soit le score. Le déclenchement se fait à la note 3 sur le critère porteur, ou par une combinaison explicitement documentée dans la matrice. Le nombre de cinq drapeaux est un choix voulu, propre à la matière libérale ; il diffère légitimement des autres matrices du dossier.
 
 ## Étape 3 — Cotation
 
-1. Lire le texte entier. Pour les textes magistériels, inclure notes, préambules, annexes et langue de référence. Si l'analyse se fait à défaut sur traduction, inscrire : `Analyse sur traduction ; langue de référence non vérifiée` et ne pas présenter les notes dépendant d'un mot décisif comme définitivement stabilisées.
+1. Lire le texte entier. Pour les textes magistériels, inclure notes, préambules, annexes et langue de référence. Si l'analyse se fait à défaut sur traduction, inscrire, verbatim : « Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires. »
 2. Constituer les passages candidats pour les douze critères, à charge et à décharge.
 3. Pour chaque critère, appliquer `references/protocole-cotation-liberalisme.md`. Pour toute note ≥ 1, documenter la chaîne probatoire : passage exact, traduction, ce que le texte affirme, ce qu'il n'affirme pas, lecture catholique possible, lecture libérale suspecte, raison de la note retenue.
 4. Produire :
@@ -101,7 +106,7 @@ Lire intégralement, dans cet ordre :
 
 Pour un texte isolé :
 - fiche `fiche-<slug>.md` ;
-- si le texte est long ou disputé, fichier d'extraits `textes-sources/extraits-<slug>.md` avec les passages cités en contexte.
+- fichier d'extraits `textes-sources/extraits-<slug>.md` avec les passages cités en contexte : obligatoire pour toute fiche individuelle de texte magistériel, conciliaire ou doctrinal ; conditionnel (texte long ou disputé) pour les fiches issues d'un corpus de masse (homélies, catéchèses, articles de presse ou de blog). Dans tous les cas, toute note ≥ 1 cite son passage dans la fiche ;
 - notes de bas de page dans la fiche pour contrôler les citations, sources normatives et assertions sensibles.
 
 Pour un corpus :
@@ -117,4 +122,4 @@ Avant de répondre :
 4. Vérifier les drapeaux rouges.
 5. Dire explicitement ce que le score ne mesure pas : intention, culpabilité, qualification canonique, validité globale du texte.
 
-Résumé final à l'utilisateur : score A, score B, stabilité, drapeaux rouges, 3-5 constats majeurs avec chemins de fichiers.
+Résumé final à l'utilisateur : score A, score B, stabilité, drapeaux rouges, 3 à 5 constats majeurs avec chemins de fichiers, plus la liste des fichiers créés ou modifiés.

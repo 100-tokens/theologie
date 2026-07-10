@@ -9,13 +9,14 @@ Cette matrice mesure des theses liberales condamnees. Elle ne mesure pas le mode
 | Note | Definition |
 |---:|---|
 | 0 | Absent, ou le texte affirme explicitement la position catholique contraire |
-| 1 | Ambiguite : formule pouvant etre lue dans un sens catholique ou liberal ; silence notable sur un verrou requis par le sujet |
+| 1 | Ambiguite : formule pouvant etre lue dans un sens catholique ou liberal ; silence qualifie la ou le sujet exigeait un verrou, ou vocabulaire flottant doctrinalement significatif |
 | 2 | Affirmation implicite : la these condamnee est le presuppose necessaire du propos, sans etre enoncee frontalement |
 | 3 | Affirmation explicite de la these condamnee |
 
 Regle probatoire :
 
 - note 1 : citer la phrase ambiguë et expliciter les deux lectures ;
+- toute note qui depend d'un silence exige un controle lexical chiffre : occurrences comptees, termes cherches, langue de la recherche ;
 - note 2 ou 3 : citer le passage qui rend la these condamnee necessaire ou explicite ;
 - ne jamais coter une simple prudence politique comme liberalisme doctrinal.
 
@@ -103,6 +104,8 @@ Sources : *Syllabus* 80 ; *Libertas* ; *Notre charge apostolique*.
 
 Garde-fou : distinguer le vrai progres, user d'institutions modernes ou dialoguer avec le monde contemporain n'est pas cote si les principes condamnes sont rejetes ou encadres.
 
+Regle de non-double comptage : L12 est le critere global de la matrice ; il recouvre par sa matiere les points condamnes deja mesures par les criteres particuliers L1-L11. Un meme passage n'est pas compte a la fois sous L12 et sous un critere particulier : L12 ne se cote que sur les marqueurs propres de conciliation, de disqualification des condamnations ou d'adaptation erigee en norme, qui subsistent independamment des theses deja cotees ailleurs. Si un passage contient distinctement une these particuliere et la revendication de conciliation, chaque element est cite pour son critere propre, sans reutiliser le meme fait textuel deux fois.
+
 ## 3. Calcul du score
 
 Score pondere = somme(note x coefficient).
@@ -127,7 +130,7 @@ Score pondere = somme(note x coefficient).
 
 ## 5. Drapeaux rouges
 
-Un drapeau rouge impose une qualification minimale, meme si le score total est bas.
+Un drapeau rouge a une fonction contraignante : il impose une classification minimale, quel que soit le score total. Declenchement : note 3 sur le critere porteur, ou combinaison explicitement documentee ci-dessous. Le nombre de cinq drapeaux est un choix voulu, propre a la matiere liberale ; il n'a pas a etre aligne sur les autres matrices (trois pour le modernisme, quatre pour le neo-modernisme).
 
 1. **L3 = 3** : affirmation explicite que toutes les religions sont voies egalement vraies ou equivalentes de salut -> minimum "orientation liberale caracterisee".
 2. **L4 = 3 + L5 >= 2** : droit illimite de l'erreur + Etat religieusement neutre par principe -> minimum "orientation liberale caracterisee".
@@ -145,6 +148,7 @@ Un drapeau rouge impose une qualification minimale, meme si le score total est b
 6. Distinguer democratie et souverainete populaire absolue : une forme democratique peut etre legitime ; l'erreur consiste a faire de la majorite la source ultime du droit.
 7. Pour les textes post-Vatican II, utiliser obligatoirement une double colonne : norme preconciliaire stricte et continuite justifiee.
 8. Ne pas utiliser cette matrice pour juger la culpabilite subjective d'une personne.
+9. Borne du corpus normatif : le corpus normatif de cette matrice est clos au 11 octobre 1962 (ouverture de Vatican II). Il inclut tout Pie XII, dont le radio-message de Noel 1944 et *Ci riesce* (1953). *Pacem in terris* (11 avril 1963) est hors norme : elle ne sert ni de norme a charge ni de norme a decharge ; elle ne peut etre qu'un fait de texte ou un objet d'analyse.
 
 ## 6 bis. Double colonne post-Vatican II
 
@@ -219,12 +223,16 @@ Une fiche doit contenir :
 
 1. identification du texte ou corpus ;
 2. source, date, langue, genre ;
-3. statut methodologique : texte entier lu, corpus complet ou echantillon ;
+3. statut methodologique : texte entier lu, corpus complet ou echantillon, avec la formule anti-biais canonique verbatim : « Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve. » ;
 4. tableau L1-L12 avec notes, coefficients, points et citations ;
 5. drapeaux rouges ;
 6. decharges ;
 7. verdict ;
-8. limites, surtout pour les textes postconciliaires.
+8. tensions signalees non tranchees ;
+9. glossaire des termes techniques rares, si la fiche en emploie ;
+10. limites, surtout pour les textes postconciliaires.
+
+L'ordre des sections de fin de fiche est fixe : tensions, puis glossaire, puis limites.
 
 ## 9. Limites
 

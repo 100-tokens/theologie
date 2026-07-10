@@ -97,6 +97,8 @@ Statut : corpus de travail latin. Pour les premiers conciles, le grec demeure so
 | 1962-1965- Concilium Vaticanum II | 15-presbyterorum-ordinis_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/15-presbyterorum-ordinis_lt.md |  | b346df64b299e247 | ok |
 | 1962-1965- Concilium Vaticanum II | 16-gaudium-et-spes_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md |  | f43aa8ddb319668a | ok |
 
+Note (2026-07-10) - 1215-1215- Concilium Lateranum IIII : les entrees `Documenta` et `Documenta (Altera Lectio)` portent le meme SHA256 (`00238a9b259f8058`). Controle local par `shasum -a 256` : les deux fichiers bruts PDF sont identiques octet a octet, ainsi que leurs deux textes extraits (`latin-text`). L'`Altera Lectio` de DCO est donc un doublon de contenu, conserve pour fidelite a l'index DCO. Le troisieme document (`1215-1215_Concilium_Lateranum_IIII_Documenta_LT.doc`, SHA256 `68846bc379b8aa5f`) est distinct.
+
 ## Vatican II officiel deja local
 
 - `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`

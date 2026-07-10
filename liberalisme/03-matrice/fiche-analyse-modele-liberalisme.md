@@ -10,6 +10,10 @@
 - Source :
 - Texte entier lu : oui / non
 
+Formule anti-biais canonique, a reproduire verbatim :
+
+> Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
+
 ## 2. Question de recherche
 
 Ce texte affirme-t-il, suppose-t-il ou rend-il ambigues des theses liberales condamnees par le magistere preconciliaire ?
@@ -87,6 +91,18 @@ Conclusion redigee :
 
 - Ce que la colonne A etablit :
 - Ce que la colonne B demontre ou ne demontre pas :
-- Tensions residuelles :
+
+## 8. Tensions
+
+Tensions residuelles ou signalees non tranchees :
+
+## 9. Glossaire
+
+Termes techniques rares employes dans la fiche, avec explication breve :
+
+## 10. Limites
+
+- Langue de reference ou traduction :
+- Statut codeur unique :
 - Ce que la matrice ne mesure pas :
 

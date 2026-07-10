@@ -2,7 +2,7 @@
 name: developper-tension-theologique
 description: >-
   Développe un point de tension doctrinale ou théologique déjà repéré dans un texte,
-  un concile, une encyclique, une matrice modernisme/libéralisme ou une analyse du dossier
+  un concile, une encyclique, une matrice modernisme, libéralisme ou néo-modernisme, ou une analyse du dossier
   « theologie ». Utiliser ce skill quand l'utilisateur demande d'approfondir, développer,
   démontrer, instruire, documenter, faire une fiche, expliquer pourquoi une tension ne se
   résout pas, comparer pré-Vatican II / Vatican II / post-Vatican II, ou mener une deep
@@ -10,8 +10,15 @@ description: >-
   académique fluide, sans biais, avec sources primaires en langue de référence, position
   préconciliaire analysée par le magistère et les sources théologiques, magistère postérieur
   examiné comme tentative éventuelle de résolution, recherche bibliographique académique
-  contrôlée, notes de bas de page et conclusion distinguant tension résolue, partiellement
-  résolue ou non résolue.
+  contrôlée, notes de bas de page et conclusion graduée en cinq catégories : tension
+  résolue, partiellement résolue, non résolue, contradiction établie ou dossier
+  insuffisant. L'analyse doit porter d'abord sur la langue de référence ; si une
+  traduction est utilisée à défaut, ce statut doit être noté explicitement dans la fiche
+  et dans les limites. Les livrables doivent être de niveau universitaire mais
+  compréhensibles, dans un style académique strict et fluide : abréviations évitées dans
+  la prose, termes techniques brièvement expliqués, citations latines toujours traduites
+  en français à côté, clarté argumentative inspirée des textes de saint Pie X sans
+  pastiche.
 ---
 
 # Développer une tension théologique
@@ -61,7 +68,28 @@ Lire et citer d'abord les sources primaires :
 
 Règle : le magistère postérieur à Vatican II n'est pas présumé résoudre la tension. Il est analysé comme une tentative de résolution à tester.
 
-## Étape 2 — Deep Research académique
+## Étape 2 — Règles absolues
+
+Ce skill est l'exception documentée au régime commun de neutralité probatoire stricte : la recherche académique y est constitutive et tracée (bases consultées, requêtes, langues, dates, critères d'inclusion et d'exclusion, limites), mais elle n'est jamais utilisée comme preuve de cotation ; la mémoire du modèle peut orienter le repérage d'un passage, jamais servir de preuve. Toute fiche de tension porte la formule obligatoire, verbatim :
+
+> Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
+
+Si la langue de référence d'un texte décisif n'a pas été vérifiée, l'indiquer dans l'identification, dans les passages concernés et dans les limites par la formule obligatoire, verbatim (les trois segments sont obligatoires) :
+
+> Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires.
+
+1. Ne jamais transformer la question de l'utilisateur en conclusion.
+2. Ne jamais utiliser la mémoire du modèle comme preuve.
+3. Ne jamais faire résoudre une tension par simple citation d'une herméneutique générale.
+4. Ne jamais conclure à la rupture sans établir même sujet, même objet, même limite et incompatibilité réelle.
+5. Ne jamais conclure à la continuité sans verrous textuels précis.
+6. Analyser la position préconciliaire avec le magistère et les sources théologiques, pas seulement avec une formule isolée.
+7. Les sources théologiques postérieures, même nombreuses, ne remplacent pas une démonstration doctrinale.
+8. Tout latin cité doit être traduit en français immédiatement.
+9. Toute assertion importante doit être contrôlable par note de bas de page.
+10. Le style doit être académique, fluide, ferme, sans abréviations pénibles et sans polémique.
+
+## Étape 3 — Deep Research académique
 
 Appliquer `references/protocole-recherche-tension.md`.
 
@@ -77,7 +105,7 @@ Sources à privilégier :
 
 Les sources secondaires servent à cartographier les arguments, non à trancher à la place du texte magistériel.
 
-## Étape 3 — Tester la résolution
+## Étape 4 — Tester la résolution
 
 Pour chaque proposition de résolution, appliquer le test suivant :
 
@@ -89,14 +117,15 @@ Pour chaque proposition de résolution, appliquer le test suivant :
 6. verrou explicite : le texte postérieur donne-t-il une distinction qui exclut réellement la contradiction ?
 7. reste doctrinal : que demeure-t-il non expliqué, silencieux ou seulement présupposé ?
 
-Conclusion possible :
+Conclusion possible (une seule des cinq catégories, les mêmes que dans `references/standards-fiche-tension.md`) :
 
 - **tension résolue** : les distinctions textuelles suffisent.
 - **tension partiellement résolue** : une lecture continue est possible, mais certains verrous restent implicites ou incomplets.
 - **tension non résolue** : le magistère postérieur ne répond pas au point précis, répond par déplacement de sujet, ou laisse coexister deux formulations dont l'articulation n'est pas démontrée.
 - **contradiction établie** : seulement si le même sujet, le même objet et les mêmes limites sont établis et que les affirmations sont incompatibles.
+- **dossier insuffisant** : les sources nécessaires (langue de référence, textes primaires, corpus antérieur, accès aux études décisives) ne sont pas réunies ; la fiche dit ce qui manque et l'analyse reste exploratoire.
 
-## Étape 4 — Livrable
+## Étape 5 — Livrable
 
 Produire une fiche dans un dossier adapté, par défaut :
 
@@ -118,16 +147,3 @@ La fiche doit suivre `references/standards-fiche-tension.md` :
 - conclusion graduée ;
 - notes de bas de page ;
 - bibliographie sélective et audit de recherche.
-
-## Règles absolues
-
-1. Ne jamais transformer la question de l'utilisateur en conclusion.
-2. Ne jamais utiliser la mémoire du modèle comme preuve.
-3. Ne jamais faire résoudre une tension par simple citation d'une herméneutique générale.
-4. Ne jamais conclure à la rupture sans établir même sujet, même objet, même limite et incompatibilité réelle.
-5. Ne jamais conclure à la continuité sans verrous textuels précis.
-6. Analyser la position préconciliaire avec le magistère et les sources théologiques, pas seulement avec une formule isolée.
-7. Les sources théologiques postérieures, même nombreuses, ne remplacent pas une démonstration doctrinale.
-8. Tout latin cité doit être traduit en français immédiatement.
-9. Toute assertion importante doit être contrôlable par note de bas de page.
-10. Le style doit être académique, fluide, ferme, sans abréviations pénibles et sans polémique.

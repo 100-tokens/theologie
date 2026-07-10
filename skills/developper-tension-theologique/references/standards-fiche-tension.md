@@ -20,6 +20,10 @@ Indiquer :
 - date ;
 - codeur unique ou multi-codeurs.
 
+L'identification porte la formule obligatoire, verbatim :
+
+> Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
+
 ### 2. Thèse de tension
 
 Formuler en une phrase :
@@ -51,7 +55,11 @@ Ne jamais réduire la position préconciliaire à une seule formule si le dossie
 
 ### 5. Texte ou corpus en tension
 
-Lire le passage dans sa langue de référence. Décrire :
+Lire le passage dans sa langue de référence. Si la langue de référence n'a pas été vérifiée, l'indiquer dans l'identification, dans la section concernée et dans les limites par la formule obligatoire, verbatim (les trois segments sont obligatoires) :
+
+> Analyse sur traduction ; langue de référence non vérifiée ; les notes dépendant d'un mot décisif restent provisoires.
+
+Décrire :
 
 - ce qu'il affirme ;
 - ce qu'il n'affirme pas ;
