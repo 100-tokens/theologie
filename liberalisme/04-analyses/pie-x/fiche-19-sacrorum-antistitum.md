@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, motu proprio *Sacrorum Antistitum*, 1er septembre 1910.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-19-sacrorum-antistitum.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-19-sacrorum-antistitum.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-19-sacrorum-antistitum.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-19-sacrorum-antistitum.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-19-sacrorum-antistitum.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-19-sacrorum-antistitum.md`.
 
 ## 1. Diagnostic synthetique
 

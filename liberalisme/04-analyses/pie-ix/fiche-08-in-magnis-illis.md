@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-in-magnis-illis-27-dicembre-1873.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-08-encyclical-in-magnis-illis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-08-encyclical-in-magnis-illis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-08-encyclical-in-magnis-illis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-08-encyclical-in-magnis-illis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

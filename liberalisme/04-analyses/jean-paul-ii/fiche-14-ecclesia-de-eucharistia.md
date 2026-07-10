@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Ecclesia de Eucharistia*, 17 avril 2003.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-14-ecclesia-de-eucharistia.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-ecclesia-de-eucharistia.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-20030417_eccl-de-euch.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-14-ecclesia-de-eucharistia.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-ecclesia-de-eucharistia.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-20030417_eccl-de-euch.md`.
 
 ## 1. Diagnostic synthetique
 

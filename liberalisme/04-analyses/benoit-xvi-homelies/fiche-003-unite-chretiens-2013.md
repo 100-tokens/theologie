@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Vêpres en conclusion de la Semaine de prière pour l'unité des chrétiens.
 - Date : 25 janvier 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-003-25-janvier-2013-fete-de-la-conversion-de-saint-paul-apotre-celebration-des-vepres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-003-25-janvier-2013-fete-de-la-conversion-de-saint-paul-apotre-celebration-des-vepres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie œcuménique sur foi commune, dialogue théologique, unité visible, justice, réconciliation et conversion intérieure.
 

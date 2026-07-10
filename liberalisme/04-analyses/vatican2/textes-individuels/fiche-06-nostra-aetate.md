@@ -6,9 +6,9 @@
 - Institution : Concile Vatican II, promulgue par Paul VI
 - Date : 28 octobre 1965
 - Genre : declaration sur les relations de l'Eglise avec les religions non chretiennes
-- Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/10-nostra-aetate.md`
-- Extraits : `modernisme/06-analyse-vatican2/textes-sources/extraits-nostra-aetate.md`
-- Fiche modernisme locale : `modernisme/06-analyse-vatican2/fiche-06-nostra-aetate.md`
+- Source locale : `sources/magistere/vatican2/traduction-travail-fr/10-nostra-aetate_fr.md`
+- Extraits : `modernisme/04-analyses/vatican2/textes-sources/extraits-nostra-aetate.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican2/fiche-06-nostra-aetate.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Grille L1-L12

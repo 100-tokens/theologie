@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19311225_lux-veritatis.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-11-lux-veritatis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-11-lux-veritatis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-11-lux-veritatis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-11-lux-veritatis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

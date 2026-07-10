@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Angola, Messe sur l'esplanade de Saurimo.
 - Date : 20 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-18-voyage-apostolique-en-angola-messe-sur-l-esplanade-de-saurimo.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-18-voyage-apostolique-en-angola-messe-sur-l-esplanade-de-saurimo.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique, sociale et missionnaire sur justice, oppression, liberté, synodalité et paix.
 

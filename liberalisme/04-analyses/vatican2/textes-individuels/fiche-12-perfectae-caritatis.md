@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Perfectae caritatis* sur la renovation et l'adaptation de la vie religieuse, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/07-perfectae-caritatis.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/07-perfectae-caritatis_fr.md`.
 
 ## 1. Diagnostic synthetique
 

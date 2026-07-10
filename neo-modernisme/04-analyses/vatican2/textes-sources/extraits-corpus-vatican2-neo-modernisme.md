@@ -4,7 +4,7 @@ Date : 2026-07-09
 
 Statut : extraits de contrôle pour `99B-SCORE-CORPUS-NEO-MODERNISME-VATICAN-II.md`.
 
-Langue de référence : latin des 16 textes promulgués de Vatican II, fichiers locaux listés dans `modernisme/06-analyse-vatican2/textes-sources/LANGUES-REFERENCE-VATICAN2.md`.
+Langue de référence : latin des 16 textes promulgués de Vatican II, fichiers locaux listés dans `sources/magistere/vatican2/LANGUES-REFERENCE-VATICAN2.md`.
 
 Les traductions françaises sont des traductions de travail.
 
@@ -12,7 +12,7 @@ Les traductions françaises sont des traductions de travail.
 
 ### Dei Verbum 8 - Tradition et croissance de la perception
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`, lignes 133-158.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`, lignes 133-158.
 
 > Haec quae est ab Apostolis Traditio sub assistentia Spiritus Sancti in Ecclesia proficit (12): crescit enim tam rerum quam verborum traditorum perceptio, tum ex contemplatione et studio credentium, qui ea conferunt in corde suo (cf. Lc 2,19 et 51), tum ex intima spiritualium rerum quam experiuntur intelligentia, tum ex praeconio eorum qui cum episcopatus successione charisma veritatis certum acceperunt. Ecclesia scilicet, volventibus saeculis, ad plenitudinem divinae veritatis iugiter tendit, donec in ipsa consummentur verba Dei.
 
@@ -22,7 +22,7 @@ Critères : N1, N2.
 
 ### Dei Verbum 10 - Magistère et dépôt
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`, lignes 183-199.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`, lignes 183-199.
 
 > Munus autem authentice interpretandi verbum Dei scriptum vel traditum (15) soli vivo Ecclesiae Magisterio concreditum est (16), cuius auctoritas in nomine Iesu Christi exercetur. Quod quidem Magisterium non supra verbum Dei est, sed eidem ministrat, docens nonnisi quod traditum est, quatenus illud, ex divino mandato et Spiritu Sancto assistente, pie audit, sancte custodit et fideliter exponit, ac ea omnia ex hoc uno fidei deposito haurit quae tamquam divinitus revelata credenda proponit.
 
@@ -32,7 +32,7 @@ Critères : N1, N5, N6.
 
 ### Dei Verbum 11 - Inspiration et inerrance
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`, lignes 205-222.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`, lignes 205-222.
 
 > Libros enim integros tam Veteris quam Novi Testamenti, cum omnibus eorum partibus, sancta Mater Ecclesia ex apostolica fide pro sacris et canonicis habet, propterea quod, Spiritu Sancto inspirante conscripti [...], Deum habent auctorem, atque ut tales ipsi Ecclesiae traditi sunt. [...] Cum ergo omne id, quod auctores inspirati seu hagiographi asserunt, retineri debeat assertum a Spiritu Sancto, inde Scripturae libri veritatem, quam Deus nostrae salutis causa Litteris Sacris consignari voluit, firmiter, fideliter et sine errore docere profitendi sunt.
 
@@ -42,7 +42,7 @@ Critères : N6.
 
 ### Dei Verbum 19 - Historicité des Évangiles
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`, lignes 338-347.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`, lignes 338-347.
 
 > Sancta Mater Ecclesia firmiter et constantissime tenuit ac tenet quattuor recensita Evangelia, quorum historicitatem incunctanter affirmat, fideliter tradere quae Iesus Dei Filius, vitam inter homines degens, ad aeternam eorum salutem reapse fecit et docuit [...]
 
@@ -54,7 +54,7 @@ Critères : N6, N7.
 
 ### Lumen Gentium 8 - Église visible et `subsistit in`
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 241-261.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 241-261.
 
 > Societas autem organis hierarchicis instructa et mysticum Christi Corpus, coetus adspectabilis et communitas spiritualis, Ecclesia terrestris et Ecclesia coelestibus bonis ditata, non ut duae res considerandae sunt, sed unam realitatem complexam efformant, quae humano et divino coalescit elemento. [...] Haec Ecclesia, in hoc mundo ut societas constituta et ordinata, subsistit in Ecclesia catholica, a successore Petri et Episcopis in eius communione gubernata, licet extra eius compaginem elementa plura sanctificationis et veritatis inveniantur [...]
 
@@ -64,7 +64,7 @@ Critères : N11.
 
 ### Lumen Gentium 14 - Incorporation visible
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 518-525.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 518-525.
 
 > Illi plene Ecclesiae societati incorporantur, qui Spiritum Christi habentes, integram eius ordinationem omniaque media salutis in ea instituta accipiunt, et in eiusdem compage visibili cum Christo, eam per Summum Pontificem atque Episcopos regente, iunguntur, vinculis nempe professionis fidei, sacramentorum et ecclesiastici regiminis ac communionis.
 
@@ -74,7 +74,7 @@ Critères : N11.
 
 ### Lumen Gentium 25 - Magistère ordinaire
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 850-906.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 850-906.
 
 > Hoc vero religiosum voluntatis et intellectus obsequium singulari ratione praestandum est Romani Pontificis authentico magisterio etiam cum non ex cathedra loquitur [...]
 
@@ -84,7 +84,7 @@ Critères : N5.
 
 ### Nota explicativa praevia - communion hiérarchique
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 2317-2384.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 2317-2384.
 
 > Quapropter signanter dicitur, requiri hierarchicam communionem cum Ecclesiae Capite atque membris. Communio est notio quae in antiqua Ecclesia [...] in magno honore habetur. Non intelligitur autem de vago quodam affectu, sed de realitate organica, quae iuridicam formam exigit et simul caritate animatur.
 
@@ -96,7 +96,7 @@ Critères : N11.
 
 ### Unitatis Redintegratio 3 - éléments hors des frontières visibles
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 145-174.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 145-174.
 
 > Hi enim qui in Christum credunt et baptismum rite receperunt, in quadam cum Ecclesia catholica communione, etsi non perfecta, constituuntur. [...] Insuper ex elementis seu bonis, quibus simul sumptis ipsa Ecclesia aedificatur et vivificatur, quaedam immo plurima et eximia exstare possunt extra visibilia Ecclesiae catholicae saepta [...]
 
@@ -106,7 +106,7 @@ Critères : N3, N11.
 
 ### Unitatis Redintegratio 11 - faux irénisme
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 399-414.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 399-414.
 
 > Integra doctrina lucide exponatur omnino oportet. Nil ab oecumenismo tam alienum est quam ille falsus irenismus, quo puritas doctrinae catholicae detrimentum patitur et eius sensus genuinus et certus obscuratur. [...] In comparandis doctrinis meminerint existere ordinem seu «hierarchiam» veritatum doctrinae catholicae, cum diversus sit earum nexus cum fundamento fidei christianae.
 
@@ -116,7 +116,7 @@ Critères : N3.
 
 ### Unitatis Redintegratio 17 - formules théologiques orientales et occidentales
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 558-565.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 558-565.
 
 > Quae supra de legitima diversitate dicta sunt, eadem placet etiam de diversa theologica doctrinarum enuntiatione declarare. [...] variae illae theologicae formulae non raro potius inter se compleri dicendae sint quam opponi.
 
@@ -128,7 +128,7 @@ Critères : N1, N3.
 
 ### Sacrosanctum Concilium 22-23 - autorité liturgique et innovations
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 300-315.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 300-315.
 
 > Quapropter nemo omnino alius, etiamsi sit sacerdos, quidquam proprio marte in Liturgia addat, demat, aut mutet. [...] Innovationes, demum, ne fiant nisi vera et certa utilitas Ecclesiae id exigat, et adhibita cautela ut novae formae ex formis iam exstantibus organice quodammodo crescant.
 
@@ -138,7 +138,7 @@ Critères : N12.
 
 ### Sacrosanctum Concilium 47-49 - sacrifice eucharistique et participation
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 551-569.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 551-569.
 
 > Sacrificium Eucharisticum Corporis et Sanguinis sui instituit, quo Sacrificium Crucis in saecula [...] perpetuaret [...] ne christifideles huic fidei mysterio tamquam extranei vel muti spectatores intersint, sed per ritus et preces id bene intellegentes, sacram actionem conscie, pie et actuose participent [...]
 
@@ -148,7 +148,7 @@ Critères : N10, N12.
 
 ### Sacrosanctum Concilium 62-63 - adaptation des rites sacramentels
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 688-704.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 688-704.
 
 > Cum autem, successu temporum, quaedam in Sacramentorum et Sacramentalium ritus irrepserint, quibus eorum natura et finis nostris temporibus minus eluceant, atque adeo opus sit quaedam in eis ad nostrae aetatis necessitates accommodare [...]
 
@@ -160,7 +160,7 @@ Critères : N12.
 
 ### Optatam Totius 16 - méthode théologique, Écriture, Thomas, adaptation
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/08-optatam-totius_lt.md`, lignes 377-407.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/08-optatam-totius_lt.md`, lignes 377-407.
 
 > Disciplinae theologicae, in lumine fidei, sub Ecclesiae Magisterii ductu ita tradantur ut alumni doctrinam catholicam ex divina Revelatione accurate hauriant [...] deinde ad mysteria salutis integre quantum fieri potest illustranda, ea ope speculationis, S. Thoma magistro, intimius penetrare [...] atque humanorum problematum solutiones sub Revelationis luce quaerere, eius aeternas veritates mutabili rerum humanarum condicioni applicare easque modo coaevis hominibus accommodato communicare discant.
 
@@ -172,7 +172,7 @@ Critères : N1, N4, N5.
 
 ### Nostra Aetate 2 - religions non chrétiennes
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/10-nostra-aetate_lt.md`, lignes 52-72.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/10-nostra-aetate_lt.md`, lignes 52-72.
 
 > Ecclesia catholica nihil eorum, quae in his religionibus vera et sancta sunt, reicit. [...] Annuntiat vero et annuntiare tenetur indesinenter Christum, qui est "via et veritas et vita" (Io 14,6), in quo homines plenitudinem vitae religiosae inveniunt [...]
 
@@ -184,7 +184,7 @@ Critères : N3.
 
 ### Dignitatis Humanae 1-2 - liberté religieuse et doctrine traditionnelle
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`, lignes 44-61.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`, lignes 44-61.
 
 > Homines vero cuncti tenentur veritatem [...] quaerere eamque cognitam amplecti ac servare. [...] libertas religiosa [...] immunitatem a coercitione in societate civili respiciat, integram relinquit traditionalem doctrinam catholicam de morali hominum ac societatum officio erga veram religionem et unicam Christi Ecclesiam. Insuper [...] recentiorum Summorum Pontificum doctrinam [...] evolvere intendit.
 
@@ -196,7 +196,7 @@ Critères : N13, hors périmètre libéralisme.
 
 ### Gaudium et Spes 4 - signes des temps
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 84-90.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 84-90.
 
 > Ecclesiae officium incumbit signa temporum perscrutandi et sub Evangelii luce interpretandi [...]
 
@@ -206,7 +206,7 @@ Critères : N2, N14.
 
 ### Gaudium et Spes 44 - aide reçue du monde
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 1441-1470.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 1441-1470.
 
 > Ecclesia non ignorat, quantum ex humani generis historia et evolutione acceperit. [...] nuntium Christi, ope conceptuum et linguarum diversorum populorum exprimere didicit [...] varias loquelas nostri temporis auscultare, discernere et interpretari easque sub lumine verbi divini diiudicare, ut revelata Veritas semper penitius percipi, melius intelligi aptiusque proponi possit.
 
@@ -216,7 +216,7 @@ Critères : N1, N2, N14.
 
 ### Gaudium et Spes 62 - recherche théologique et liberté d'enquête
 
-Fichier : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 2168-2182.
+Fichier : `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 2168-2182.
 
 > Theologica inquisitio insimul profundam veritatis revelatae cognitionem prosequatur et coniunctionem cum proprio tempore ne negligat [...] agnoscatur fidelibus, sive clericis sive laicis, iusta libertas inquirendi, cogitandi necnon mentem suam in humilitate et fortitudine aperiendi in iis in quibus peritia gaudent.
 

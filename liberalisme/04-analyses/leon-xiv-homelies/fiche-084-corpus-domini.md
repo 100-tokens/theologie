@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Solennité du Corps et du Sang du Christ, Messe, procession et bénédiction eucharistique.
 - Date : 22 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-84-solennite-du-corps-et-sang-du-christ-messe-procession-et-benediction-eucharistiq.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-84-solennite-du-corps-et-sang-du-christ-messe-procession-et-benediction-eucharistiq.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique sur faim des peuples, justice, partage, Royaume de Dieu, présence réelle, procession publique et salut.
 

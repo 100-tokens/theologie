@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : saint Pie X, motu proprio *Sacrorum Antistitum* et serment antimoderniste, 1er septembre 1910.  
-Source locale : `modernisme/01-magistere/03-serment-antimoderniste-1910.md`, avec renvoi a `modernisme/05-sources/sacrorum-antistitum-1910-texte-integral.md`.
+Source locale : `modernisme/01-magistere/03-serment-antimoderniste-1910.md`, avec renvoi a `sources/magistere/preconciliaire/traduction-travail-fr/sacrorum-antistitum-1910-texte-integral.md`.
 
 ## 1. Diagnostic synthetique
 

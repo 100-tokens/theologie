@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-vix-dum-a-nobis-7-marzo-1874.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-07-encyclical-vix-dum-a-nobis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-07-encyclical-vix-dum-a-nobis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-07-encyclical-vix-dum-a-nobis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-07-encyclical-vix-dum-a-nobis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

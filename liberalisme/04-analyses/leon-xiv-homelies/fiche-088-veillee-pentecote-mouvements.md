@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Veillée de Pentecôte avec les mouvements, associations et communautés nouvelles.
 - Date : 7 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-88-jubile-des-mouvements-veillee-de-pentecote.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-88-jubile-des-mouvements-veillee-de-pentecote.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pneumatologique sur Royaume, synodalité, création, développement humain intégral, fraternité, liberté, évangélisation et Église.
 

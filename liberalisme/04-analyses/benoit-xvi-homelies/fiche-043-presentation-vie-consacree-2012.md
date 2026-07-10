@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, vêpres en la fête de la Présentation du Seigneur.
 - Date : 2 février 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-043-2-fevrier-2012-celebration-des-vepres-en-la-fete-de-la-presentation-du-seigneur-a-l-occasi.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-043-2-fevrier-2012-celebration-des-vepres-en-la-fete-de-la-presentation-du-seigneur-a-l-occasi.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Christ lumière, vie consacrée, conseils évangéliques, Année de la foi, Magistère et nouvelle évangélisation.
 

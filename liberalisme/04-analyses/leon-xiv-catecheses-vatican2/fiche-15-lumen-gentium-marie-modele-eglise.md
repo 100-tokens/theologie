@@ -6,7 +6,7 @@
 - Auteur : Leon XIV
 - Date : 13 mai 2026
 - Genre : audience generale, catechese pontificale
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-15-20260513-audience-generale-du-13-mai-2026-catechese-les-documents-du-concile-vatican-ii-ii-la-const.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-15-20260513-audience-generale-du-13-mai-2026-catechese-les-documents-du-concile-vatican-ii-ii-la-const.md`
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 
 ## 2. Cadrage

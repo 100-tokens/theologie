@@ -6,7 +6,7 @@
 - Auteur : Leon XIV
 - Date : 14 janvier 2026
 - Genre : audience generale, catechese pontificale
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-02-20260114-audience-generale-du-14-janvier-2026-catechese-les-documents-du-concile-vatican-ii-i-la-co.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-02-20260114-audience-generale-du-14-janvier-2026-catechese-les-documents-du-concile-vatican-ii-i-la-co.md`
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 
 ## 2. Cadrage

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie pour les obsèques du cardinal Camillo Ruini.
 - Date : 18 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-05-chapelle-papale-pour-les-obseques-du-card-camillo-ruini.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-05-chapelle-papale-pour-les-obseques-du-card-camillo-ruini.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie funèbre, ecclésiale et biographique.
 

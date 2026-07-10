@@ -10,7 +10,7 @@ from pathlib import Path
 BASE = "https://www.vatican.va"
 AUTHOR = "François"
 AUTHOR_ASCII = "Francois"
-ROOT = Path("modernisme/08-analyses-ponctuelles/francois-homelies")
+ROOT = Path("modernisme/04-analyses/ponctuelles/francois-homelies")
 INDEXES = [
     (str(year), f"https://www.vatican.va/content/francesco/fr/homilies/{year}.index.html")
     for year in range(2025, 2012, -1)

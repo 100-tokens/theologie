@@ -11,10 +11,10 @@ Inventaire provisoire depuis les dossiers actuellement presents :
 | Ensemble | Dossier source | Textes reperes | Fiches liberalisme individuelles | Statut |
 |---|---|---:|---:|---|
 | Magistere modernisme de base | `modernisme/01-magistere/` | 5 | 5 | Lot termine |
-| Vatican II | `modernisme/06-analyse-vatican2/` | 16 | 16 | Corpus fait, fiches individuelles terminees |
-| Magistere post-Vatican II, lot general | `modernisme/07-analyse-magistere-post-V2/` | 9 | 9 | Lot termine |
-| Jean-Paul II | `modernisme/08-analyses-ponctuelles/jean-paul-ii/` | 14 | 14 | Lot termine |
-| Pie X | `modernisme/08-analyses-ponctuelles/pie-x/` | 19 | 19 | Termine |
+| Vatican II | `modernisme/04-analyses/vatican2/` | 16 | 16 | Corpus fait, fiches individuelles terminees |
+| Magistere post-Vatican II, lot general | `modernisme/04-analyses/magistere-post-vatican2/` | 9 | 9 | Lot termine |
+| Jean-Paul II | `modernisme/04-analyses/ponctuelles/jean-paul-ii/` | 14 | 14 | Lot termine |
+| Pie X | `modernisme/04-analyses/ponctuelles/pie-x/` | 19 | 19 | Termine |
 
 Total du perimetre initial : **63 textes** reperes dans ces ensembles.  
 Fiches individuelles liberalisme terminees sur ce perimetre initial : **63/63**.
@@ -145,7 +145,7 @@ Fiche corpus associee :
 
 ## 4. Prochain lot recommande
 
-Le perimetre initial est termine. Dernier lot strictement magisteriel termine : **Concile de Trente**, 25 sessions conciliaires dans `modernisme/09-analyse-concile-trente/`.
+Le perimetre initial est termine. Dernier lot strictement magisteriel termine : **Concile de Trente**, 25 sessions conciliaires dans `modernisme/04-analyses/trente/`.
 
 Les lots strictement magisteriels locaux reperes dans le backlog sont termines : Pie IX, Pie XI, Vatican I et Concile de Trente. Les corpus homiletiques, catechetiques ou episcopaux restent a arbitrer separement.
 

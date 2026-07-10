@@ -7,8 +7,8 @@
 - Date : 8 avril 1862
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-43-encyclical-amantissimus-humani.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-43-encyclical-amantissimus-humani.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-43-encyclical-amantissimus-humani.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-43-encyclical-amantissimus-humani.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

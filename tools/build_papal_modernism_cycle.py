@@ -281,7 +281,7 @@ def main():
         print("usage: build_papal_modernism_cycle.py pie-ix|pie-x|pie-xi", file=sys.stderr)
         sys.exit(2)
     pope_key = sys.argv[1]
-    root = Path("modernisme/08-analyses-ponctuelles") / pope_key
+    root = Path("modernisme/04-analyses/ponctuelles") / pope_key
     html_dir = root / "sources-html"
     src_dir = root / "textes-sources"
     ext_dir = root / "extraits"

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, procession pénitentielle, messe, bénédiction et imposition des cendres.
 - Date : 22 février 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-040-22-fevrier-2012-procession-penitentielle-messe-benediction-et-imposition-des-cendres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-040-22-fevrier-2012-procession-penitentielle-messe-benediction-et-imposition-des-cendres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie liturgique sur création, péché, liberté, pénitence, grâce du Christ et résurrection.
 

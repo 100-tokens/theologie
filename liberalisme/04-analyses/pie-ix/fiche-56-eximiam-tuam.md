@@ -7,8 +7,8 @@
 - Date : 15 juin 1857
 - Genre : lettre apostolique
 - Langue analysee : latin
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-56-apostolic-letter-eximiam-tuam.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-56-apostolic-letter-eximiam-tuam.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-56-apostolic-letter-eximiam-tuam.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-56-apostolic-letter-eximiam-tuam.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

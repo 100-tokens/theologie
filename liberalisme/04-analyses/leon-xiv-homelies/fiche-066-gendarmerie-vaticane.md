@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe pour le Corps de la Gendarmerie de l'État de la Cité du Vatican.
 - Date : 5 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-66-messe-pour-le-corps-de-la-gendarmerie-vaticane.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-66-messe-pour-le-corps-de-la-gendarmerie-vaticane.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie en anglais sur service public vatican, loi, autorité, liberté, fidélité au pape, mission de l'Église et témoignage évangélique.
 

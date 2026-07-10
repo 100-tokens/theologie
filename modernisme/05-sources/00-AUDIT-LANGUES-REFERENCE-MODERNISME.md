@@ -50,3 +50,8 @@ Chaque source normative locale doit indiquer :
 ## 5. Note methodologique
 
 Les traductions francaises restent utiles pour l'analyse courante, mais les propositions decisives, les censures et les formules techniques doivent etre verifiees dans la langue de reference. Cela vaut particulierement pour les termes comme `immanentia`, `agnosticismus`, `evolutio dogmatis`, `religiosus sensus`, `experientia`, `magisterium`, et pour la formule `omnium haereseon conlectum`.
+
+
+## Cloture de l'audit (2026-07-10)
+
+Les compagnons en langue de reference demandes par cet audit existent : les textes latins (Pascendi, Lamentabili, Sacrorum Antistitum, Dei Filius, Providentissimus Deus, Humani Generis, etc.) sont dans le corpus central `sources/magistere/preconciliaire/langue-reference-latin/`, avec provenances dans `neo-modernisme/05-sources/00-MANIFEST-SOURCES-LATINES-NEO-MODERNISME.md`. Les traductions de travail francaises de ce module ont demenage vers `sources/magistere/preconciliaire/traduction-travail-fr/` (migration ADR-0003). Table de renvoi : `00-RENVOI-SOURCES-CENTRALES.md`. Les actions restantes de cet audit sont closes.

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, fête du Baptême du Seigneur et baptême de nouveau-nés.
 - Date : 8 janvier 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-045-8-janvier-2012-fete-du-bapteme-du-seigneur.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-045-8-janvier-2012-fete-du-bapteme-du-seigneur.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie baptismale sur grâce, éducation chrétienne, vérité, parents, prière et sacrements.
 

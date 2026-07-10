@@ -8,8 +8,8 @@
 - Genre : constitution dogmatique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-pastor-aeternus-18-iulii-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-19-dogmatic-constitution-pastor-aeternus.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-19-dogmatic-constitution-pastor-aeternus.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-19-dogmatic-constitution-pastor-aeternus.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-19-dogmatic-constitution-pastor-aeternus.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

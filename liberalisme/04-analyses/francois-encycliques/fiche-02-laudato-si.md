@@ -7,8 +7,8 @@
 - Date : 24 mai 2015
 - Genre : encyclique sociale et ecologique
 - Source officielle : https://www.vatican.va/content/francesco/fr/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
-- Source locale modernisme : `modernisme/07-analyse-magistere-post-V2/fiche-06-laudato-si.md`
-- Extraits locaux : `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-laudato-si.md`
+- Source locale modernisme : `modernisme/04-analyses/magistere-post-vatican2/fiche-06-laudato-si.md`
+- Extraits locaux : `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-laudato-si.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Cadrage

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe de conclusion du Synode des évêques.
 - Date : 28 octobre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-014-28-octobre-2012-messe-pour-la-conclusion-du-synode-des-eveques.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-014-28-octobre-2012-messe-pour-la-conclusion-du-synode-des-eveques.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Bartimée, foi, nouvelle évangélisation, mission ad gentes, méthodes pastorales, dialogue et cultures.
 

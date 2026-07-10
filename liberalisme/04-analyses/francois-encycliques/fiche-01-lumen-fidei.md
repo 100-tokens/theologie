@@ -7,8 +7,8 @@
 - Date : 29 juin 2013
 - Genre : encyclique doctrinale sur la foi
 - Source officielle : https://www.vatican.va/content/francesco/fr/encyclicals/documents/papa-francesco_20130629_enciclica-lumen-fidei.html
-- Source locale modernisme : `modernisme/07-analyse-magistere-post-V2/fiche-05-lumen-fidei.md`
-- Extraits locaux : `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-lumen-fidei.md`
+- Source locale modernisme : `modernisme/04-analyses/magistere-post-vatican2/fiche-05-lumen-fidei.md`
+- Extraits locaux : `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-lumen-fidei.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Cadrage

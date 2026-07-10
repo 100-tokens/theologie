@@ -66,8 +66,8 @@ Lire intégralement, dans cet ordre :
    - `modernisme/05-sources/bibliographie-sources.md`;
    - `modernisme/05-sources/00-AUDIT-LANGUES-REFERENCE-MODERNISME.md`.
 7. Pour calibrage de forme seulement, lire deux fiches existantes :
-   - `modernisme/06-analyse-vatican2/fiche-03-dei-verbum.md`;
-   - `modernisme/07-analyse-magistere-post-V2/fiche-07-amoris-laetitia.md`.
+   - `modernisme/04-analyses/vatican2/fiche-03-dei-verbum.md`;
+   - `modernisme/04-analyses/magistere-post-vatican2/fiche-07-amoris-laetitia.md`.
 
 Les fiches de calibrage ne donnent aucune norme postérieure ; elles servent seulement à reproduire la granularité, la loyauté des décharges et le style d'audit.
 

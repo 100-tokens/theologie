@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à la paroisse Santa Maria Regina Pacis d'Ostie Lido.
 - Date : 15 février 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-37-visite-pastorale-a-la-paroisse-santa-maria-regina-pacis-d-ostie-lido.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-37-visite-pastorale-a-la-paroisse-santa-maria-regina-pacis-d-ostie-lido.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur loi nouvelle, liberté, violence, éducation, paix, Évangile et Marie Reine de la paix.
 

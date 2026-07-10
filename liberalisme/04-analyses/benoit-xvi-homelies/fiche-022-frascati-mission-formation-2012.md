@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe lors de la visite pastorale à Frascati.
 - Date : 15 juillet 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-022-15-juillet-2012-visite-pastorale-a-frascati.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-022-15-juillet-2012-visite-pastorale-a-frascati.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pastorale sur mission apostolique, vérité, justice, formation, vocations, nouvelle évangélisation et engagement social.
 

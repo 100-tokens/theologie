@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Christus Dominus* sur la charge pastorale des eveques, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/06-christus-dominus.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/06-christus-dominus_fr.md`.
 
 ## 1. Diagnostic synthetique
 

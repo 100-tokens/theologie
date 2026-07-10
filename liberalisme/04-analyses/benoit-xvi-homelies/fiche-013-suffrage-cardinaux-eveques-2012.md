@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Chapelle papale en suffrage des cardinaux et évêques décédés dans l'année.
 - Date : 3 novembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-013-3-novembre-2012-messe-en-suffrage-des-cardinaux-et-eveques-decedes-dans-l-annee.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-013-3-novembre-2012-messe-en-suffrage-des-cardinaux-et-eveques-decedes-dans-l-annee.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie funéraire sur mort, résurrection, communion des saints, espérance, Eucharistie et service épiscopal.
 

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe du Corpus Domini.
 - Date : 7 juin 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-024-7-juin-2012-solennite-du-corpus-domini.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-024-7-juin-2012-solennite-du-corpus-domini.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique sur adoration, sacré, interprétation de Vatican II, procession publique et formation des enfants.
 

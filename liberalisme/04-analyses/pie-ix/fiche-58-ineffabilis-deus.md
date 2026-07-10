@@ -7,8 +7,8 @@
 - Date : 8 decembre 1854
 - Genre : constitution apostolique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-58-apostolic-constitution-ineffabilis-deus.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-58-apostolic-constitution-ineffabilis-deus.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-58-apostolic-constitution-ineffabilis-deus.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-58-apostolic-constitution-ineffabilis-deus.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

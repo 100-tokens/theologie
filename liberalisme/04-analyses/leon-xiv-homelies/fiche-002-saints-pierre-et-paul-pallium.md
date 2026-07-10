@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie pour les saints Pierre et Paul, Messe et imposition du Pallium aux nouveaux archevêques métropolitains.
 - Date : 29 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-02-saints-pierre-et-paul-apotres-messe-et-imposition-du-pallium-aux-nouveaux-archev.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-02-saints-pierre-et-paul-apotres-messe-et-imposition-du-pallium-aux-nouveaux-archev.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique et pastorale.
 

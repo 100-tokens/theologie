@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Commémoration de tous les fidèles défunts.
 - Date : 2 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-56-commemoration-de-tous-les-fideles-defunts-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-56-commemoration-de-tous-les-fideles-defunts-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie funéraire et eschatologique sur mémoire, résurrection, charité, espérance future et vie éternelle.
 

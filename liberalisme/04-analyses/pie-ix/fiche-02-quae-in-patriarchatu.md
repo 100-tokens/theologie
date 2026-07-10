@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-quae-in-patriarchatu-1-settembre-1876.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-02-encyclical-quae-in-patriarchatu.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-02-encyclical-quae-in-patriarchatu.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-02-encyclical-quae-in-patriarchatu.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-02-encyclical-quae-in-patriarchatu.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

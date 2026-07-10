@@ -6,7 +6,7 @@
 - Auteur : Leon XIV
 - Date : 20 mai 2026
 - Genre : audience generale, catechese pontificale avec salutation oecumenique
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-16-20260520-audience-generale-du-20-mai-2026-catechese-les-documents-du-concile-vatican-ii-iii-la-cons.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-16-20260520-audience-generale-du-20-mai-2026-catechese-les-documents-du-concile-vatican-ii-iii-la-cons.md`
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 
 ## 2. Cadrage

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, fête du Baptême du Seigneur, messe et baptême de quelques enfants.
 - Date : 11 janvier 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-40-bapteme-du-seigneur-messe-et-bapteme-de-quelques-enfants.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-40-bapteme-du-seigneur-messe-et-bapteme-de-quelques-enfants.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie baptismale sur justice de Dieu, foi, famille, enfants, sacrement et salut.
 

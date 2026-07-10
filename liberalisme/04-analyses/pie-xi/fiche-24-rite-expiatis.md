@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : anglais
 - Source officielle : https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_30041926_rite-expiatis.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-24-rite-expiatis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-24-rite-expiatis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-24-rite-expiatis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-24-rite-expiatis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

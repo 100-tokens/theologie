@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 BASE = "https://www.vatican.va"
 INDEX = f"{BASE}/content/leo-xiv/fr/audiences/2026.index.html"
-OUT = Path("modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2")
+OUT = Path("modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2")
 
 
 def fetch(url: str) -> str:

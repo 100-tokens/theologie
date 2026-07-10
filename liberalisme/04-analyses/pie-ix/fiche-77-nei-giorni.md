@@ -8,8 +8,8 @@
 - Genre : edit d'amnistie
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/editto-nei-giorni-16-luglio-1846.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-77-edict-nei-giorni.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-77-edict-nei-giorni.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-77-edict-nei-giorni.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-77-edict-nei-giorni.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

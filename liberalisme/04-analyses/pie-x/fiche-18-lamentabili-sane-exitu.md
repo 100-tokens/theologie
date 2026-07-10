@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Saint-Office, decret *Lamentabili sane exitu*, approuve par Pie X, 3-4 juillet 1907.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-18-lamentabili-sane-exitu.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-18-lamentabili-sane-exitu.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-18-lamentabili-sane-exitu.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-18-lamentabili-sane-exitu.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-18-lamentabili-sane-exitu.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-18-lamentabili-sane-exitu.md`.
 
 ## 1. Diagnostic synthetique
 

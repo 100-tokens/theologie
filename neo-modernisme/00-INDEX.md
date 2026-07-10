@@ -22,7 +22,7 @@ Date : 2026-07-09. Mise à jour : 2026-07-10 (création de `01-magistere/` et `0
 ## Sources normatives latines
 
 - Manifest : `neo-modernisme/05-sources/00-MANIFEST-SOURCES-LATINES-NEO-MODERNISME.md`
-- Textes latins : `neo-modernisme/05-sources/langue-reference-latin/`
+- Textes latins : `sources/magistere/preconciliaire/langue-reference-latin/`
 
 ## Analyses
 

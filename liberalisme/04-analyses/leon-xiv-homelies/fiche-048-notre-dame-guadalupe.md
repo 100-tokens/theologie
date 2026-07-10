@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à l'occasion de la fête de Notre-Dame de Guadalupe.
 - Date : 12 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-48-messe-a-l-occasion-de-la-fete-de-notre-dame-de-guadalupe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-48-messe-a-l-occasion-de-la-fete-de-notre-dame-de-guadalupe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale sur Sagesse, Guadalupe, nations, autorité, dignité, familles, vérité, Église et Successeur de Pierre.
 

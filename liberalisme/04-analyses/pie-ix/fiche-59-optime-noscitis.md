@@ -7,8 +7,8 @@
 - Date : 20 mars 1854
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-59-enyiclical-optime-noscitis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-59-enyiclical-optime-noscitis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-59-enyiclical-optime-noscitis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-59-enyiclical-optime-noscitis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe en conclusion de la rencontre avec le Ratzinger Schülerkreis.
 - Date : 2 septembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-020-2-septembre-2012-messe-en-conclusion-de-la-rencontre-avec-le-ratzinger-schulerkreis-a-cast.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-020-2-septembre-2012-messe-en-conclusion-de-la-rencontre-avec-le-ratzinger-schulerkreis-a-cast.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie théologique sur loi, vérité, liberté, Église, intellectualisation de la foi et Eucharistie.
 

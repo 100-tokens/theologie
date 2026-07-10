@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-029-16-avril-2012-messe-a-l-occasion-du-85e-anniversaire-du-pape.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-029-16-avril-2012-messe-a-l-occasion-du-85e-anniversaire-du-pape.md`
 - Occasion : messe a l'occasion du 85e anniversaire de Benoit XVI
 - Date : 16 avril 2012
 - Statut : homelie pontificale

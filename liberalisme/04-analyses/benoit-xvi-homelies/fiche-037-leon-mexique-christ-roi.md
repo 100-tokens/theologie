@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe au parc des expositions du Bicentenaire de León.
 - Date : 25 mars 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-037-25-mars-2012-messe-au-parc-des-expositions-du-bicentenaire-leon-mexique.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-037-25-mars-2012-messe-au-parc-des-expositions-du-bicentenaire-leon-mexique.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de voyage apostolique sur conversion, Christ-Roi, vérité, mission continentale et paix sociale.
 

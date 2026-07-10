@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19300420_ad-salutem-humani.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-16-ad-salutem-humani.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-16-ad-salutem-humani.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-16-ad-salutem-humani.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-16-ad-salutem-humani.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

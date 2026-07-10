@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Gravissimo officii munere*, 10 aout 1906.  
 Source officielle : https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-08-gravissimo-officii-munere.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-08-gravissimo-officii-munere.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-08-gravissimo-officii-munere.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-08-gravissimo-officii-munere.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-08-gravissimo-officii-munere.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-08-gravissimo-officii-munere.md`.
 
 ## 1. Diagnostic synthetique
 

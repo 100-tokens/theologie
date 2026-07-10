@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Redemptoris missio*, 7 decembre 1990.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-08-redemptoris-missio.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-redemptoris-missio.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-07121990_redemptoris-missio.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-08-redemptoris-missio.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-redemptoris-missio.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-07121990_redemptoris-missio.md`.
 
 ## 1. Diagnostic synthetique
 

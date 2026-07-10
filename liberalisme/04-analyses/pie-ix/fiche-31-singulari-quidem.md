@@ -8,8 +8,8 @@
 - Genre : allocution
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/allocutio-singulari-quidem-26-iunii-1867.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-31-address-singulari-quidem.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-31-address-singulari-quidem.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-31-address-singulari-quidem.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-31-address-singulari-quidem.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

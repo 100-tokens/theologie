@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, solennité du Noël du Seigneur, Messe du jour.
 - Date : 25 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-45-nativite-du-seigneur-messe-du-jour.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-45-nativite-du-seigneur-messe-du-jour.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Noël sur Verbe incarné, paix, chair souffrante, Gaza, réfugiés, mission, conversation et humanité.
 

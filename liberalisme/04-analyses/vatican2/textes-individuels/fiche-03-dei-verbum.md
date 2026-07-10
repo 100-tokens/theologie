@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : constitution dogmatique *Dei verbum* sur la Revelation divine, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/11-dei-verbum.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/11-dei-verbum_fr.md`.
 
 ## 1. Diagnostic synthetique
 

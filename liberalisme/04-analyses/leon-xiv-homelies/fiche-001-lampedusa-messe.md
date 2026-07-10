@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à Lampedusa, Sainte Messe.
 - Date : 4 juillet 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-01-visite-pastorale-a-lampedusa-sainte-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-01-visite-pastorale-a-lampedusa-sainte-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 - Genre : homélie pastorale et sociale sur migration, hospitalité, charité, Europe, institutions publiques.
 

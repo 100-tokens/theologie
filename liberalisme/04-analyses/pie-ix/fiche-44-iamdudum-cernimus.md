@@ -7,8 +7,8 @@
 - Date : 18 mars 1861
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-44-address-iamdudum-cernimus.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-44-address-iamdudum-cernimus.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-44-address-iamdudum-cernimus.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-44-address-iamdudum-cernimus.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

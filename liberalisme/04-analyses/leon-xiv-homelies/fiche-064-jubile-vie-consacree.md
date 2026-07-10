@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe du Jubilé de la Vie Consacrée.
 - Date : 9 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-64-sainte-messe-jubile-de-la-vie-consacree.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-64-sainte-messe-jubile-de-la-vie-consacree.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur conseils évangéliques, vocation, primauté de Dieu, monde, horizon eschatologique et paix de Dieu.
 

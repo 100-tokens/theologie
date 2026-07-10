@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe du Jubilé de la spiritualité mariale.
 - Date : 12 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-63-messe-jubile-de-la-spiritualite-mariale.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-63-messe-jubile-de-la-spiritualite-mariale.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale sur Jésus centre, Naaman, Samaritain, Évangile, Magnificat, justice, paix, transformation du monde et salut.
 

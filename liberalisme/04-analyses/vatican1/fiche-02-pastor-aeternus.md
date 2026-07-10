@@ -7,9 +7,9 @@
 - Date : 18 juillet 1870
 - Genre : constitution dogmatique sur l'Eglise du Christ
 - Langue analysee : latin et traduction anglaise locale
-- Source principale locale : `modernisme/10-analyse-vatican1/textes-sources/vatican-i-documenta-omnia-en-dco.txt`
-- Extraits locaux : `modernisme/10-analyse-vatican1/textes-sources/extraits-vatican-i.md`
-- Fiche modernisme locale : `modernisme/10-analyse-vatican1/fiche-vatican-i.md`
+- Source principale locale : `modernisme/04-analyses/vatican1/textes-sources/vatican-i-documenta-omnia-en-dco.txt`
+- Extraits locaux : `modernisme/04-analyses/vatican1/textes-sources/extraits-vatican-i.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican1/fiche-vatican-i.md`
 - Fiche liberalisme deja produite en lot Pie IX : `liberalisme/04-analyses/pie-ix/fiche-19-pastor-aeternus.md`
 - Statut : pre-Vatican II ; colonne unique ; texte promulgue de Vatican I.
 

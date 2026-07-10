@@ -7,8 +7,8 @@
 - Date : 24 octobre 2024
 - Genre : encyclique spirituelle et devotionnelle sur l'amour humain et divin du Coeur de Jesus-Christ
 - Source officielle : https://www.vatican.va/content/francesco/fr/encyclicals/documents/20241024-enciclica-dilexit-nos.html
-- Source locale modernisme : `modernisme/07-analyse-magistere-post-V2/fiche-09-dilexit-nos.md`
-- Extraits locaux : `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-dilexit-nos.md`
+- Source locale modernisme : `modernisme/04-analyses/magistere-post-vatican2/fiche-09-dilexit-nos.md`
+- Extraits locaux : `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-dilexit-nos.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Cadrage

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Guinée équatoriale, Messe au stade de Malabo.
 - Date : 23 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-16-voyage-apostolique-en-guinee-equatoriale-messe-au-stade-de-malabo.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-16-voyage-apostolique-en-guinee-equatoriale-messe-au-stade-de-malabo.md`.
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 - Genre : homélie biblique, eucharistique, missionnaire et sociale.
 

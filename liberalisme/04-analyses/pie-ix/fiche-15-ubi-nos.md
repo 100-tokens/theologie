@@ -8,8 +8,8 @@
 - Genre : lettre encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/epistola-encyclica-ubi-nos-15-maii-1871.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-15-encyclical-letterubi-nos.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-15-encyclical-letterubi-nos.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-15-encyclical-letterubi-nos.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-15-encyclical-letterubi-nos.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

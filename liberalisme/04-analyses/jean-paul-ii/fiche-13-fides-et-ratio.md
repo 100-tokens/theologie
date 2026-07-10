@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Fides et ratio*, 14 septembre 1998.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-13-fides-et-ratio.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-fides-et-ratio.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-14091998_fides-et-ratio.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-13-fides-et-ratio.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-fides-et-ratio.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-14091998_fides-et-ratio.md`.
 
 ## 1. Diagnostic synthetique
 

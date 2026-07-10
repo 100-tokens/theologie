@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Centesimus annus*, 1er mai 1991.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-09-centesimus-annus.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-centesimus-annus.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-01051991_centesimus-annus.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-09-centesimus-annus.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-centesimus-annus.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-01051991_centesimus-annus.md`.
 
 ## 1. Diagnostic synthetique
 

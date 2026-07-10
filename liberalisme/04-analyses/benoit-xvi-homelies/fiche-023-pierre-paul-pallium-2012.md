@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, solennité des saints Pierre et Paul, Messe et imposition du pallium aux nouveaux archevêques métropolitains.
 - Date : 29 juin 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-023-29-juin-2012-solennite-des-saints-pierre-et-paul.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-023-29-juin-2012-solennite-des-saints-pierre-et-paul.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique sur Pierre, Paul, papauté, œcuménisme, autorité doctrinale, péché, pardon et communion.
 

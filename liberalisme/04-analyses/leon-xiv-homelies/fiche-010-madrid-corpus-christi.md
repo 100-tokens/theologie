@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe, procession et bénédiction eucharistique en la solennité du Corps et du Sang du Christ, Plaza de Cibeles, Madrid.
 - Date : 7 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-10-voyage-apostolique-en-espagne-messe-sur-la-plaza-de-cibeles.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-10-voyage-apostolique-en-espagne-messe-sur-la-plaza-de-cibeles.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique et publique sur foi, procession, société et bien commun.
 

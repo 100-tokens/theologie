@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Francois, exhortation apostolique post-synodale *Amoris laetitia*, 19 mars 2016.  
-Source locale : `modernisme/07-analyse-magistere-post-V2/fiche-07-amoris-laetitia.md` et `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-amoris-laetitia.md`.
+Source locale : `modernisme/04-analyses/magistere-post-vatican2/fiche-07-amoris-laetitia.md` et `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-amoris-laetitia.md`.
 
 ## 1. Diagnostic synthetique
 

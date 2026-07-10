@@ -44,7 +44,7 @@ Cinq fichiers de référence accompagnent ce skill et font partie de la méthode
 3. Poser à l'utilisateur (AskUserQuestion), en une seule salve seulement si le périmètre ne peut pas être inféré :
    - **Texte à analyser** : URL (vatican.va de préférence pour les actes pontificaux), fichier local, ou texte collé ? Titre, auteur, date, genre si connus.
    - **Corpus à analyser** : périmètre, dates, genres, langues, source officielle, corpus complet ou échantillon.
-   - **Emplacement de la fiche** : proposer par défaut `modernisme/08-analyses-ponctuelles/` (le créer au besoin) ; l'utilisateur peut désigner un autre sous-dossier. Ne jamais écrire dans `06-analyse-vatican2/` ni `07-analyse-magistere-post-V2/` sans demande expresse : ce sont des cycles clos.
+   - **Emplacement de la fiche** : proposer par défaut `modernisme/04-analyses/ponctuelles/` (le créer au besoin) ; l'utilisateur peut désigner un autre sous-dossier. Ne jamais écrire dans `modernisme/04-analyses/vatican2/` ni `modernisme/04-analyses/magistere-post-vatican2/` sans demande expresse : ce sont des cycles clos.
 4. Nommer les fichiers :
    - Texte isolé : `fiche-<slug-du-texte>.md`, extraits dans `<emplacement>/textes-sources/extraits-<slug>.md`.
    - Corpus : `99B-SCORE-CORPUS-DOCTRINAL-<CORPUS>.md`, avec liens vers fiches, extraits, manifest et sources.
@@ -53,13 +53,13 @@ Cinq fichiers de référence accompagnent ce skill et font partie de la méthode
 
 1. `modernisme/03-matrice/matrice-evaluation.md` — les 14 critères, l'échelle 0–3, les coefficients, les drapeaux rouges et **les règles d'interprétation § 5, qui priment tout le reste**.
 2. `modernisme/03-matrice/fiche-analyse-modele.md` — la structure de la fiche.
-3. `modernisme/05-sources/lamentabili-1907-texte-integral.md` — les 65 propositions (à citer par numéro).
+3. `sources/magistere/preconciliaire/traduction-travail-fr/lamentabili-1907-texte-integral.md` — les 65 propositions (à citer par numéro).
 4. `modernisme/01-magistere/03-serment-antimoderniste-1910.md`, `04-contexte-anterieur.md`, `01-pascendi-1907.md`, `05-posterite-confirmations.md`.
-5. `modernisme/07-analyse-magistere-post-V2/00-METHODOLOGIE.md` — règles d'harmonisation inter-fiches.
-6. **Calibrage (décisif pour la profondeur)** : lire intégralement les deux fiches exemplaires — `modernisme/06-analyse-vatican2/fiche-03-dei-verbum.md` et `modernisme/07-analyse-magistere-post-V2/fiche-07-amoris-laetitia.md`. La nouvelle fiche doit soutenir la comparaison avec elles en granularité, en loyauté (charges ET décharges) et en registre. Ne pas sauter cette étape : c'est elle qui fixe le niveau.
+5. `modernisme/04-analyses/magistere-post-vatican2/00-METHODOLOGIE.md` — règles d'harmonisation inter-fiches.
+6. **Calibrage (décisif pour la profondeur)** : lire intégralement les deux fiches exemplaires — `modernisme/04-analyses/vatican2/fiche-03-dei-verbum.md` et `modernisme/04-analyses/magistere-post-vatican2/fiche-07-amoris-laetitia.md`. La nouvelle fiche doit soutenir la comparaison avec elles en granularité, en loyauté (charges ET décharges) et en registre. Ne pas sauter cette étape : c'est elle qui fixe le niveau.
 7. `references/protocole-cotation.md`, `references/standards-redaction.md` et `../references/style-academique-saint-pie-x.md`.
 8. Pour une demande corpus : `modernisme/03-matrice/methode-cotation-corpus.md`.
-9. Pour situer le résultat final : `modernisme/07-analyse-magistere-post-V2/99-SYNTHESE-CYCLES-1-2.md`.
+9. Pour situer le résultat final : `modernisme/04-analyses/magistere-post-vatican2/99-SYNTHESE-CYCLES-1-2.md`.
 
 ## Étape 2 — Règles absolues (le cœur de la méthode)
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Espagne, Messe dans la basilique de la Sagrada Família.
 - Date : 10 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-08-voyage-apostolique-en-espagne-messe-dans-la-basilique-de-la-sagrada-fam-lia.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-08-voyage-apostolique-en-espagne-messe-dans-la-basilique-de-la-sagrada-fam-lia.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie liturgique et culturelle sur la basilique, le Christ, la beauté et l'évangélisation.
 

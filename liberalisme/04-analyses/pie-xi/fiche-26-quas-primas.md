@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : francais
 - Source officielle : https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_11121925_quas-primas.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-26-quas-primas.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-26-quas-primas.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-26-quas-primas.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-26-quas-primas.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

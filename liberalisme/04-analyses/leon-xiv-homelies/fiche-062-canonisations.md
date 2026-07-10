@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe de canonisation de sept bienheureux.
 - Date : 19 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-62-messe-de-canonisation.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-62-messe-de-canonisation.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de canonisation sur foi, prière, justice divine, providence, saints, martyrs et espérance.
 

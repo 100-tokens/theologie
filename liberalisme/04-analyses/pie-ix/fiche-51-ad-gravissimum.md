@@ -7,8 +7,8 @@
 - Date : 20 juin 1859
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-51-address-ad-gravissimum.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-51-address-ad-gravissimum.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-51-address-ad-gravissimum.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-51-address-ad-gravissimum.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

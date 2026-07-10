@@ -6,7 +6,7 @@
 - Auteur : Leon XIV
 - Date : 7 janvier 2026
 - Genre : audience generale, catechese pontificale
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-01-20260107-audience-generale-du-7-janvier-2026-catechese-le-concile-vatican-ii-a-travers-ses-document.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/texte-integral-01-20260107-audience-generale-du-7-janvier-2026-catechese-le-concile-vatican-ii-a-travers-ses-document.md`
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 
 ## 2. Cadrage

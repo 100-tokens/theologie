@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Épiphanie du Seigneur, fermeture de la Porte Sainte et Messe.
 - Date : 6 janvier 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-42-epiphanie-du-seigneur-fermeture-de-la-porte-sainte-et-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-42-epiphanie-du-seigneur-fermeture-de-la-porte-sainte-et-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie jubilaire sur Épiphanie, recherche spirituelle, pèlerinage, Mages, paix, économie et monde nouveau.
 

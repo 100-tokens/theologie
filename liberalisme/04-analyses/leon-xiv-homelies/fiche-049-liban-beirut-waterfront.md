@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie et appel, Voyage apostolique au Liban, Messe au Beirut Waterfront.
 - Date : 2 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-49-voyage-apostolique-au-liban-messe-au-beirut-waterfront.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-49-voyage-apostolique-au-liban-messe-au-beirut-waterfront.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de voyage apostolique sur gratitude, Liban, paix, coexistence, confessions religieuses, justice, fraternité et foi en Jésus-Christ.
 

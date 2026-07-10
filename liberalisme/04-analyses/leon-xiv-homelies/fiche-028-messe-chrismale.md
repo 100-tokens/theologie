@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Jeudi de la Semaine Sainte, Messe chrismale.
 - Date : 2 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-28-jeudi-de-la-semaine-sainte-messe-chrismale.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-28-jeudi-de-la-semaine-sainte-messe-chrismale.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur mission, Esprit Saint, détachement, inculturation, dialogue, refus de domination et témoignage.
 

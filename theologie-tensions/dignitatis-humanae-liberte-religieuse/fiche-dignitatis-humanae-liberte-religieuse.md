@@ -2,7 +2,7 @@
 
 ## 1. Identification
 
-**Texte et langue de reference.** La declaration conciliaire *Dignitatis humanae* est analysee d'abord dans son texte latin, conserve localement dans `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`. La traduction francaise n'est utilisee qu'a titre d'aide de lecture. Les citations latines sont donc accompagnees d'une traduction francaise de travail.
+**Texte et langue de reference.** La declaration conciliaire *Dignitatis humanae* est analysee d'abord dans son texte latin, conserve localement dans `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`. La traduction francaise n'est utilisee qu'a titre d'aide de lecture. Les citations latines sont donc accompagnees d'une traduction francaise de travail.
 
 **Point de tension principal.** Le noeud porte sur le passage suivant : *Dignitatis humanae* affirme que la personne humaine a un droit a la liberte religieuse, que ce droit consiste dans une *immunitas a coercitione* dans la societe civile, et qu'il doit etre reconnu dans l'ordre juridique comme *ius civile*.[^1] La tension nait lorsque cet enonce est confronte aux condamnations preconciliaires de la liberte de conscience et des cultes comprise comme droit public, notamment dans *Quanta cura*, le *Syllabus errorum*, *Immortale Dei* et *Libertas praestantissimum*.[^2]
 

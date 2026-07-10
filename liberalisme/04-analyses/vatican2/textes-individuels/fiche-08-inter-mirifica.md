@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Inter mirifica* sur les moyens de communication sociale, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/02-inter-mirifica.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/02-inter-mirifica_fr.md`.
 
 ## 1. Diagnostic synthetique
 

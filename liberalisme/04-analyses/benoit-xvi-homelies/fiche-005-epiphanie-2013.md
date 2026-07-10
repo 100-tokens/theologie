@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe en la solennité de l'Épiphanie du Seigneur.
 - Date : 6 janvier 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-005-6-janvier-2013-fete-de-l-epiphanie-du-seigneur.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-005-6-janvier-2013-fete-de-l-epiphanie-du-seigneur.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie épiscopale sur Mages, peuples, cultures, recherche de Dieu, vérité, évêque, opinions dominantes et Christ.
 

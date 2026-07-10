@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-034-28-mars-2012-messe-place-de-la-revolution-jose-marti-la-havane.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-034-28-mars-2012-messe-place-de-la-revolution-jose-marti-la-havane.md`
 - Occasion : voyage apostolique au Mexique et a Cuba, messe place de la Revolution Jose Marti
 - Date : 28 mars 2012
 - Statut : homelie pontificale

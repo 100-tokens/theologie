@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Benoit XVI, encyclique *Deus caritas est*, 25 decembre 2005.  
-Source locale : `modernisme/07-analyse-magistere-post-V2/fiche-01-deus-caritas-est.md` et `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-deus-caritas-est.md`.
+Source locale : `modernisme/04-analyses/magistere-post-vatican2/fiche-01-deus-caritas-est.md` et `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-deus-caritas-est.md`.
 
 ## 1. Diagnostic synthetique
 

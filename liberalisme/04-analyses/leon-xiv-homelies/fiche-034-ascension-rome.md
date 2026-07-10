@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à la paroisse de l'Ascension de Notre Seigneur Jésus-Christ à Rome.
 - Date : 1er mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-34-visite-pastorale-a-la-paroisse-de-l-ascension-de-notre-seigneur-jesus-christ-a-r.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-34-visite-pastorale-a-la-paroisse-de-l-ascension-de-notre-seigneur-jesus-christ-a-r.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur Abraham, Transfiguration, mission locale, blessures sociales, communauté et Royaume de Dieu.
 

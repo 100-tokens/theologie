@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe d'ouverture du Synode des évêques et proclamation de saint Jean d'Avila et sainte Hildegarde de Bingen comme docteurs de l'Église.
 - Date : 7 octobre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-017-7-octobre-2012-messe-pour-l-ouverture-du-synode-des-eveques-et-proclamation-comme-docteur-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-017-7-octobre-2012-messe-pour-l-ouverture-du-synode-des-eveques-et-proclamation-comme-docteur-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur nouvelle évangélisation, mission ad gentes, mariage, sainteté, cultures et transmission de la foi.
 

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, célébration des Vêpres et du Te Deum d'action de grâce pour la fin de l'année 2012.
 - Date : 31 décembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-007-31-decembre-2012-vepres-et-te-deum.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-007-31-decembre-2012-vepres-et-te-deum.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie diocésaine sur action de grâce, conscience, conversion, mission urbaine, autres religions, relativisme, éducation familiale et évangélisation.
 

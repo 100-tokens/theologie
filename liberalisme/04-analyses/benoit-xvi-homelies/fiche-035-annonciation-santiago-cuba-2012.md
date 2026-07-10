@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-035-26-mars-2012-messe-en-la-solennite-de-l-annonciation-du-seigneur-place-antonio-maceo-santi.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-035-26-mars-2012-messe-en-la-solennite-de-l-annonciation-du-seigneur-place-antonio-maceo-santi.md`
 - Occasion : solennite de l'Annonciation du Seigneur, place Antonio Maceo de Santiago de Cuba
 - Date : 26 mars 2012
 - Statut : homelie pontificale

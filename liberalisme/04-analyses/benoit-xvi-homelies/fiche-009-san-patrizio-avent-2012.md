@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie lors de la visite à la paroisse romaine San Patrizio al Colle Prenestino.
 - Date : 16 décembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-009-16-decembre-2012-visite-pastorale-a-la-paroisse-romaine-san-patrizio-al-colle-prenestino.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-009-16-decembre-2012-visite-pastorale-a-la-paroisse-romaine-san-patrizio-al-colle-prenestino.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur joie, conversion, justice, Eucharistie, catéchèse, sacrements, familles et nouvelle évangélisation.
 

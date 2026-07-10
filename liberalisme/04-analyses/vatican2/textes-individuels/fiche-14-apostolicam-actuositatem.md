@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Apostolicam actuositatem* sur l'apostolat des laics, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/12-apostolicam-actuositatem.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/12-apostolicam-actuositatem_fr.md`.
 
 ## 1. Diagnostic synthetique
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, férie du temps de Noël, Consistoire extraordinaire, Messe.
 - Date : 8 janvier 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-41-ferie-du-temps-de-noel-consistoire-extraordinaire-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-41-ferie-du-temps-de-noel-consistoire-extraordinaire-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de consistoire sur discernement, communion ecclésiale, service pastoral, humanité affamée de bien et de paix.
 

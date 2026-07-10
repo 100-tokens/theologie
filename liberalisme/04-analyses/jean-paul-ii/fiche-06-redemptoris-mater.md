@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Redemptoris Mater*, 25 mars 1987.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-06-redemptoris-mater.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-redemptoris-mater.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-25031987_redemptoris-mater.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-06-redemptoris-mater.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-redemptoris-mater.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-25031987_redemptoris-mater.md`.
 
 ## 1. Diagnostic synthetique
 

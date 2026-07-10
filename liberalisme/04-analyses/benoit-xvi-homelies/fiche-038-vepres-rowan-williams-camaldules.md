@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, vêpres à l'occasion de la visite de l'archevêque de Canterbury.
 - Date : 10 mars 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-038-10-mars-2012-vepres-a-l-occasion-de-la-visite-de-l-archeveque-de-canterbury.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-038-10-mars-2012-vepres-a-l-occasion-de-la-visite-de-l-archeveque-de-canterbury.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie monastique et œcuménique sur saint Grégoire, Camaldoli, fidélité au Christ, dialogue et unité.
 

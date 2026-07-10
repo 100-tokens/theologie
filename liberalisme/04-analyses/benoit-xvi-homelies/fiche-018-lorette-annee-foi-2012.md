@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe place Madonna di Loreto pour le 50e anniversaire du voyage de Jean XXIII.
 - Date : 4 octobre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-018-4-octobre-2012-celebration-de-la-messe-place-madonna-di-loreto.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-018-4-octobre-2012-celebration-de-la-messe-place-madonna-di-loreto.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale sur Vatican II, Année de la foi, nouvelle évangélisation, crise sociale, liberté, solidarité et Incarnation.
 

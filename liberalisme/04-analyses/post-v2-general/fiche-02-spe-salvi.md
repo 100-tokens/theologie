@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Benoit XVI, encyclique *Spe salvi*, 30 novembre 2007.  
-Source locale : `modernisme/07-analyse-magistere-post-V2/fiche-02-spe-salvi.md` et `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-spe-salvi.md`.
+Source locale : `modernisme/04-analyses/magistere-post-vatican2/fiche-02-spe-salvi.md` et `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-spe-salvi.md`.
 
 ## 1. Diagnostic synthetique
 

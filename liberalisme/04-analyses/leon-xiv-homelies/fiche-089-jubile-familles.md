@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe pour le Jubilé des familles, des enfants, des grands-parents et des personnes âgées.
 - Date : 1er juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-89-messe-pour-le-jubile-des-familles-des-enfants-des-grands-parents-et-des-personne.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-89-messe-pour-le-jubile-des-familles-des-enfants-des-grands-parents-et-des-personne.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie familiale sur unité, vie, liberté, société, mariage, transmission de la foi, paix et Sauveur unique.
 

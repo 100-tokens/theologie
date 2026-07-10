@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe pour le Jubilé des jeunes, Tor Vergata.
 - Date : 3 août 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-77-messe-pour-le-jubile-des-jeunes.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-77-messe-pour-le-jubile-des-jeunes.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie jubilaire aux jeunes sur Eucharistie, Résurrection, soif de vérité, cultures, société, sainteté et espérance en Jésus.
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe au sanctuaire de Santa Maria della Rotonda, Albano.
 - Date : 17 août 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-75-sanctuaire-de-santa-maria-della-rotonda-albano-celebration-de-la-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-75-sanctuaire-de-santa-maria-della-rotonda-albano-celebration-de-la-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique et sociale sur paix du Christ, pauvres, Église mère, charité, dignité, Corps du Christ et monde.
 

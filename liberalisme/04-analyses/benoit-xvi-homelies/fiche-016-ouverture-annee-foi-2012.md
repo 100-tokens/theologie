@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe d'ouverture de l'Année de la foi.
 - Date : 11 octobre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-016-11-octobre-2012-messe-d-ouverture-de-l-annee-de-la-foi.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-016-11-octobre-2012-messe-d-ouverture-de-l-annee-de-la-foi.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Vatican II, foi apostolique, nouvelle évangélisation, dialogue avec le monde moderne et continuité doctrinale.
 

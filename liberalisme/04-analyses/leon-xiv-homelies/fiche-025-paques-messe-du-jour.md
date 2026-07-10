@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Dimanche de Pâques, Résurrection du Seigneur, Messe du jour.
 - Date : 5 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-25-dimanche-de-paques-resurrection-du-seigneur-messe-du-jour.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-25-dimanche-de-paques-resurrection-du-seigneur-messe-du-jour.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pascale sur résurrection, espérance, création nouvelle, injustices et paix.
 

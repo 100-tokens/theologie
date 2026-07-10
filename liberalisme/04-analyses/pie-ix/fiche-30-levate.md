@@ -8,8 +8,8 @@
 - Genre : lettre encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/epistola-encyclica-levate-17-octobris-1867.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-30-encyclical-letter-levate.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-30-encyclical-letter-levate.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-30-encyclical-letter-levate.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-30-encyclical-letter-levate.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

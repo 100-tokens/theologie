@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Benoit XVI, encyclique *Caritas in veritate*, 29 juin 2009.  
-Source locale : `modernisme/07-analyse-magistere-post-V2/fiche-03-caritas-in-veritate.md` et `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-caritas-in-veritate.md`.
+Source locale : `modernisme/04-analyses/magistere-post-vatican2/fiche-03-caritas-in-veritate.md` et `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-caritas-in-veritate.md`.
 
 ## 1. Diagnostic synthetique
 

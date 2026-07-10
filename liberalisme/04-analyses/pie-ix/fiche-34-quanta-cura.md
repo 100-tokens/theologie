@@ -8,8 +8,8 @@
 - Genre : encyclique doctrinale et condamnatoire
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/encyclica-quanta-cura-8-decembris-1864.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-34-encyclical-quanta-cura.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-34-encyclical-quanta-cura.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-34-encyclical-quanta-cura.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-34-encyclical-quanta-cura.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

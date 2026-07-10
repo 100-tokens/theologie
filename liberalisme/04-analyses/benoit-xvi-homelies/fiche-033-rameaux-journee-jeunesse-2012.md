@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-033-1er-avril-2012-dimanche-des-rameaux-xxviie-journee-mondiale-de-la-jeunesse.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-033-1er-avril-2012-dimanche-des-rameaux-xxviie-journee-mondiale-de-la-jeunesse.md`
 - Occasion : dimanche des Rameaux et XXVIIe Journee mondiale de la jeunesse
 - Date : 1er avril 2012
 - Statut : homelie pontificale

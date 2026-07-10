@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie lors de la concélébration avec les cardinaux.
 - Date : 26 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-03-concelebration-avec-les-cardinaux.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-03-concelebration-avec-les-cardinaux.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique, missionnaire et sociale.
 

@@ -6,9 +6,9 @@
 - Institution : Concile Vatican II, promulgue par Paul VI
 - Date : 28 octobre 1965
 - Genre : declaration sur l'education chretienne
-- Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/09-gravissimum-educationis.md`
-- Extraits : `modernisme/06-analyse-vatican2/textes-sources/extraits-gravissimum-educationis.md`
-- Fiche modernisme locale : `modernisme/06-analyse-vatican2/fiche-07-gravissimum-educationis.md`
+- Source locale : `sources/magistere/vatican2/traduction-travail-fr/09-gravissimum-educationis_fr.md`
+- Extraits : `modernisme/04-analyses/vatican2/textes-sources/extraits-gravissimum-educationis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican2/fiche-07-gravissimum-educationis.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Grille L1-L12

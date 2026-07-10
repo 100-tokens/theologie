@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Ad diem illum laetissimum*, 2 fevrier 1904.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_02021904_ad-diem-illum-laetissimum.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-15-ad-diem-illum-laetissimum.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-15-ad-diem-illum-laetissimum.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-15-ad-diem-illum-laetissimum.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-15-ad-diem-illum-laetissimum.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-15-ad-diem-illum-laetissimum.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-15-ad-diem-illum-laetissimum.md`.
 
 ## 1. Diagnostic synthetique
 

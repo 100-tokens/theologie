@@ -7,8 +7,8 @@
 - Date : 30 avril 1860
 - Genre : lettre apostolique
 - Langue analysee : latin
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-47-apostolic-letter-dolore-haud-mediocri.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-47-apostolic-letter-dolore-haud-mediocri.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-47-apostolic-letter-dolore-haud-mediocri.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-47-apostolic-letter-dolore-haud-mediocri.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

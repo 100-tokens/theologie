@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Allocution, consistoire ordinaire public pour la création de 22 nouveaux cardinaux.
 - Date : 18 février 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-042-consistoire-ordinaire-publique-pour-la-creation-de-22-nouveaux-cardinaux-allocution-de-ben.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-042-consistoire-ordinaire-publique-pour-la-creation-de-22-nouveaux-cardinaux-allocution-de-ben.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : allocution ecclésiologique sur Pierre, gouvernement de l'Église universelle, service, martyre et doctrine sûre.
 

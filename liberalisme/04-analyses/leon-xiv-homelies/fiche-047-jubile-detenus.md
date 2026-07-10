@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à l'occasion du Jubilé des détenus.
 - Date : 14 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-47-messe-a-l-occasion-du-jubile-des-detenus.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-47-messe-a-l-occasion-du-jubile-des-detenus.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie jubilaire sur monde carcéral, justice, réparation, réconciliation, charité, conversion et salut.
 

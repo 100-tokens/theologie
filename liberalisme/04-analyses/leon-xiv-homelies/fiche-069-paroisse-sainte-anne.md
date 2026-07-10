@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à la paroisse pontificale Sainte-Anne au Vatican.
 - Date : 21 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-69-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-69-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur Dieu et l'argent, richesse, gouvernants, société meilleure, justice, bien commun, Eucharistie et paix.
 

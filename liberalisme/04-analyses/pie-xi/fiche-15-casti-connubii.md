@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : francais
 - Source officielle : https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-15-casti-connubii.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-15-casti-connubii.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-15-casti-connubii.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-15-casti-connubii.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

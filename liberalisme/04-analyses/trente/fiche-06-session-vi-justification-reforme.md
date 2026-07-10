@@ -7,8 +7,8 @@
 - Date : 13 janvier 1547
 - Genre : decret doctrinal, canons dogmatiques et decret disciplinaire conciliaire
 - Langue analysee : anglais, traduction Waterworth
-- Source locale : `modernisme/09-analyse-concile-trente/textes-sources/ct06.md`
-- Fiche modernisme locale : `modernisme/09-analyse-concile-trente/fiche-concile-trente.md`
+- Source locale : `modernisme/04-analyses/trente/textes-sources/ct06.md`
+- Fiche modernisme locale : `modernisme/04-analyses/trente/fiche-concile-trente.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

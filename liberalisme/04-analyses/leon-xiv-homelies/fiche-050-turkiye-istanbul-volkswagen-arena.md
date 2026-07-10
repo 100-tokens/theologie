@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Voyage apostolique en Türkiye, Messe du premier dimanche de l'Avent à la Volkswagen Arena, Istanbul.
 - Date : 29 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-50-voyage-apostolique-du-turkiye-messe-a-la-volkswagen-arena.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-50-voyage-apostolique-du-turkiye-messe-a-la-volkswagen-arena.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de voyage apostolique sur Avent, Nicée, Église, paix, catholicité, œcuménisme et rencontre avec les communautés non chrétiennes.
 

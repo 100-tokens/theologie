@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : francais
 - Source officielle : https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19221223_ubi-arcano-dei-consilio.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-31-ubi-arcano-dei-consilio.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-31-ubi-arcano-dei-consilio.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-31-ubi-arcano-dei-consilio.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-31-ubi-arcano-dei-consilio.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

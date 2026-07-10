@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-026-27-mai-2012-chapelle-papale-en-la-solennite-de-pentecote.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-026-27-mai-2012-chapelle-papale-en-la-solennite-de-pentecote.md`
 - Occasion : chapelle papale en la solennite de Pentecote
 - Date : 27 mai 2012
 - Statut : homelie pontificale

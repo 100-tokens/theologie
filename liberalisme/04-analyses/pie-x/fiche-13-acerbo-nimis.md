@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Acerbo nimis*, 15 avril 1905.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_15041905_acerbo-nimis.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-13-acerbo-nimis.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-13-acerbo-nimis.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-13-acerbo-nimis.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-13-acerbo-nimis.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-13-acerbo-nimis.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-13-acerbo-nimis.md`.
 
 ## 1. Diagnostic synthetique
 

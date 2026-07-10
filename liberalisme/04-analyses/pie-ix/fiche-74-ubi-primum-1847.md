@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-ubi-primum-17-giugno-1847.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-74-encyclical-ubi-primum.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-74-encyclical-ubi-primum.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-74-encyclical-ubi-primum.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-74-encyclical-ubi-primum.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

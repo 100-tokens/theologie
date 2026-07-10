@@ -7,8 +7,8 @@
 - Date : 16 juillet 1562
 - Genre : decret doctrinal, canons et reforme disciplinaire
 - Langue analysee : anglais, traduction Waterworth
-- Source locale : `modernisme/09-analyse-concile-trente/textes-sources/ct21.md`
-- Fiche modernisme locale : `modernisme/09-analyse-concile-trente/fiche-concile-trente.md`
+- Source locale : `modernisme/04-analyses/trente/textes-sources/ct21.md`
+- Fiche modernisme locale : `modernisme/04-analyses/trente/fiche-concile-trente.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Saint-Office, decret *Lamentabili sane exitu*, 3 juillet 1907, approuve par saint Pie X le 4 juillet 1907.  
-Source locale : `modernisme/01-magistere/02-lamentabili-1907.md`, avec renvoi a `modernisme/05-sources/lamentabili-1907-texte-integral.md`.
+Source locale : `modernisme/01-magistere/02-lamentabili-1907.md`, avec renvoi a `sources/magistere/preconciliaire/traduction-travail-fr/lamentabili-1907-texte-integral.md`.
 
 ## 1. Diagnostic synthetique
 

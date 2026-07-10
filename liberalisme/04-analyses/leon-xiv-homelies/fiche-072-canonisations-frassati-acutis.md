@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et canonisations de Pier Giorgio Frassati et Carlo Acutis.
 - Date : 7 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-72-messe-et-canonisations.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-72-messe-et-canonisations.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de canonisation sur jeunesse, sagesse, sainteté, spiritualité laïque, engagement social et politique, Eucharistie et charité.
 

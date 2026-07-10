@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-praedecessores-nostros-25-marzo-1847.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-75-encyclical-praedecessores-nostros.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-75-encyclical-praedecessores-nostros.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-75-encyclical-praedecessores-nostros.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-75-encyclical-praedecessores-nostros.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

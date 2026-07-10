@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 from pathlib import Path
 
-ROOT = Path("modernisme/06-analyse-vatican2")
-SRC = ROOT / "textes-sources" / "textes-integraux"
+# NOTE MIGRATION 2026-07-10 : le corpus source Vatican II vit desormais sous
+# sources/magistere/vatican2/ (ADR-0003). Les fichiers francais portent le suffixe _fr.
+# Ce script de construction (one-shot, deja execute) a ete repointe en consequence.
+ROOT = Path("modernisme/04-analyses/vatican2")
+SRC = Path("sources/magistere/vatican2") / "traduction-travail-fr"
 EX = ROOT / "textes-sources"
 
 CRITERIA = [
@@ -214,7 +217,7 @@ def write_doc(d):
         rows.append(f"| {c} | {label} | {n} | {s} | {coef} | {n * coef} | {s * coef} |")
     fiche = f"""# FICHE D'ANALYSE — {d['title'].upper()}
 
-> Fiche courte de complément du cycle Vatican II. Texte officiel récupéré depuis `vatican.va`, lu à partir du fichier intégral local `textes-sources/textes-integraux/{d['file']}`. Méthode : matrice 1864-1950, position fictive au 8 décembre 1965, tensions signalées non tranchées.
+> Fiche courte de complément du cycle Vatican II. Texte officiel récupéré depuis `vatican.va`, lu à partir du fichier intégral local `sources/magistere/vatican2/traduction-travail-fr/{d['file']}`. Méthode : matrice 1864-1950, position fictive au 8 décembre 1965, tensions signalées non tranchées.
 
 ## 1. Identification
 
@@ -257,7 +260,7 @@ Classification sévère : **{classify(b)}**.
 Cette fiche complète le cycle sur un texte moins central que les constitutions et déclarations déjà traitées longuement. Elle ne remplace pas une fiche longue paragraphe par paragraphe ; elle suffit toutefois pour la cotation corpus parce qu'aucun drapeau rouge ni note 2 n'y est retenu.
 """
     (ROOT / d["fiche"]).write_text(fiche, encoding="utf-8")
-    (EX / d["excerpt"]).write_text(f"# Extraits - {d['title']}\n\nSource : `textes-sources/textes-integraux/{d['file']}`\n\n{excerpt(text)}\n", encoding="utf-8")
+    (EX / d["excerpt"]).write_text(f"# Extraits - {d['title']}\n\nSource : `sources/magistere/vatican2/traduction-travail-fr/{d['file']}`\n\n{excerpt(text)}\n", encoding="utf-8")
 
 
 def main():

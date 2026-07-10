@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Veillée de prière du Jubilé de la Consolation.
 - Date : 15 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-70-veillee-du-jubile-de-la-consolation.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-70-veillee-du-jubile-de-la-consolation.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : veillée de consolation sur souffrance, abus, pardon, justice, paix, responsables des nations, Royaume de Dieu et Agneau vainqueur.
 

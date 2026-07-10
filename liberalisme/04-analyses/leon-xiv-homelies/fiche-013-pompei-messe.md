@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à Pompéi, Messe et récitation de la supplique à Notre-Dame de Pompéi.
 - Date : 8 mai 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-13-visite-pastorale-du-saint-pere-a-pompei-messe-et-recitation-de-la-supplique-a-no.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-13-visite-pastorale-du-saint-pere-a-pompei-messe-et-recitation-de-la-supplique-a-no.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale, christologique et sociale sur le Rosaire, l'Eucharistie, la famille et la paix.
 

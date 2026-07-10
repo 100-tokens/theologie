@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie et paroles improvisées lors de la visite pastorale à Pavie, vénération des reliques de saint Augustin.
 - Date : 20 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-04-visite-pastorale-a-pavie-celebration-de-la-parole-et-veneration-des-reliques-de-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-04-visite-pastorale-a-pavie-celebration-de-la-parole-et-veneration-des-reliques-de-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pastorale sur évangélisation, sécularisation, culture, synodalité.
 

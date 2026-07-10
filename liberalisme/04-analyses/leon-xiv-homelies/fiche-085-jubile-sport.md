@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Solennité de la Très Sainte Trinité et Jubilé du sport.
 - Date : 15 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-85-messe-pour-le-jubile-du-sport.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-85-messe-pour-le-jubile-du-sport.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Trinité, sport, formation humaine et chrétienne, société nouvelle, paix, évangélisation et éternité.
 

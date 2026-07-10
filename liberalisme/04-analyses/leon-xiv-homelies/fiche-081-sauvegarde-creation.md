@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, première Messe pour la sauvegarde de la Création, Borgo Laudato si'.
 - Date : 9 juillet 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-81-messe-pour-la-sauvegarde-de-la-creation.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-81-messe-pour-la-sauvegarde-de-la-creation.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie écologique et eucharistique sur Création, maison commune, conversion, conflits, pauvres, justice, communion et Eucharistie.
 

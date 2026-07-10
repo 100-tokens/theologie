@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe avec bénédiction et imposition des Cendres.
 - Date : 18 février 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-36-messe-benediction-et-imposition-des-cendres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-36-messe-benediction-et-imposition-des-cendres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Carême sur conversion, péché personnel et social, structures de péché, monde moderne, martyrs et Royaume de Dieu.
 

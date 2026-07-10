@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Une fois encore*, 6 janvier 1907.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_06011907_une-fois-encore.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-07-une-fois-encore.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-07-une-fois-encore.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-07-une-fois-encore.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-07-une-fois-encore.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-07-une-fois-encore.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-07-une-fois-encore.md`.
 
 ## 1. Diagnostic synthetique
 

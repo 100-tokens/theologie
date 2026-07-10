@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Evangelium vitae*, 25 mars 1995.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-11-evangelium-vitae.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-evangelium-vitae.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-25031995_evangelium-vitae.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-11-evangelium-vitae.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-evangelium-vitae.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-25031995_evangelium-vitae.md`.
 
 ## 1. Diagnostic synthetique
 

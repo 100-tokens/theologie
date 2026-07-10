@@ -8,8 +8,8 @@
 - Genre : lettre encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/epistola-encyclica-ubi-prima-11-martii-1871.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-16-encyclical-letter-ubi-prima.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-16-encyclical-letter-ubi-prima.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-16-encyclical-letter-ubi-prima.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-16-encyclical-letter-ubi-prima.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

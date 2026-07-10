@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, vêpres en conclusion de la Semaine de prière pour l'unité des chrétiens.
 - Date : 25 janvier 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-044-25-janvier-2012-fete-de-la-conversion-de-saint-paul-apotre-celebration-des-vepres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-044-25-janvier-2012-fete-de-la-conversion-de-saint-paul-apotre-celebration-des-vepres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie œcuménique sur conversion de saint Paul, grâce, victoire du Christ, unité visible et collaboration chrétienne.
 

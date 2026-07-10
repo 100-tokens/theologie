@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Discours, célébration des vêpres avec les évêques du Mexique et de l'Amérique latine.
 - Date : 25 mars 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-036-25-mars-2012-celebration-des-vepres-avec-les-eveques-du-mexique-et-damerique-latine-en-la-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-036-25-mars-2012-celebration-des-vepres-avec-les-eveques-du-mexique-et-damerique-latine-en-la-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : discours pastoral aux évêques sur mission, liberté de l'Église, évangélisation, formation des laïcs et service social.
 

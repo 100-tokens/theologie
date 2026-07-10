@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe du Jubilé des équipes synodales et des organes de participation.
 - Date : 26 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-59-sainte-messe-jubile-des-equipes-synodales-et-des-organes-de-participation.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-59-sainte-messe-jubile-des-equipes-synodales-et-des-organes-de-participation.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique sur synodalité, participation, autorité, tradition, nouveauté, discernement, vérité et service du monde.
 

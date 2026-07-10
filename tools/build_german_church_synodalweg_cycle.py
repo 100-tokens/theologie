@@ -6,7 +6,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("modernisme/08-analyses-ponctuelles/eglise-allemagne-synodaler-weg")
+ROOT = Path("modernisme/04-analyses/ponctuelles/eglise-allemagne-synodaler-weg")
 BASE = "https://www.synodalerweg.de/fileadmin/Synodalerweg/Dokumente_Reden_Beitraege/beschluesse-broschueren/"
 
 DOCS = [

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie aux premières Vêpres de l'Avent avec les étudiants des athénées romains et des universités pontificales.
 - Date : 1er décembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-010-1er-decembre-2012-vepres-avec-les-universitaires-des-athenees-romains-et-des-universites-p.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-010-1er-decembre-2012-vepres-avec-les-universitaires-des-athenees-romains-et-des-universites-p.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie universitaire sur foi, recherche de la vérité, dialogue entre savoirs et théologie, présence de l'Église dans la culture, renouveau moral et social.
 

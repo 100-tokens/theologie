@@ -7,8 +7,8 @@
 - Date : 19 janvier 1860
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-49-encyclical-nullis-certe.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-49-encyclical-nullis-certe.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-49-encyclical-nullis-certe.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-49-encyclical-nullis-certe.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -7,8 +7,8 @@
 - Date : 20 mai 1850
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-65-address-si-semper-antea.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-65-address-si-semper-antea.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-65-address-si-semper-antea.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-65-address-si-semper-antea.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

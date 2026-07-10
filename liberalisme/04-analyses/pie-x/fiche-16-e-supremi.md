@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *E supremi*, 4 octobre 1903.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_04101903_e-supremi.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-16-e-supremi.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-16-e-supremi.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-16-e-supremi.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-16-e-supremi.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-16-e-supremi.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-16-e-supremi.md`.
 
 ## 1. Diagnostic synthetique
 

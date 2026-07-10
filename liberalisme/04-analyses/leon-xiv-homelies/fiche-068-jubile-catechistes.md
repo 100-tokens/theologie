@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe pour le Jubilé des catéchistes.
 - Date : 28 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-68-messe-pour-le-jubile-des-catechistes.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-68-messe-pour-le-jubile-des-catechistes.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie catéchétique sur Lazare et le riche, justice, vérité, conscience, Catéchisme, Église, famille et annonce du Christ ressuscité.
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Jubilé du Saint-Siège, mémoire de Marie Mère de l'Église.
 - Date : 9 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-86-messe-pour-le-jubile-du-saint-siege.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-86-messe-pour-le-jubile-du-saint-siege.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique et mariale sur Saint-Siège, Croix, fécondité, sainteté, pôles marial et pétrinien, sacrements et successeurs de Pierre.
 

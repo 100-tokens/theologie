@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique au Cameroun, Messe à l'aéroport international de Bamenda.
 - Date : 16 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-21-voyage-apostolique-au-cameroun-messe-a-l-aeroport-international-de-bamenda.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-21-voyage-apostolique-au-cameroun-messe-a-l-aeroport-international-de-bamenda.md`.
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 - Genre : homélie sociale, missionnaire et anti-syncrétiste.
 

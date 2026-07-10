@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Dives in misericordia*, 30 novembre 1980.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-02-dives-in-misericordia.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-dives-in-misericordia.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-30111980_dives-in-misericordia.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-02-dives-in-misericordia.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-dives-in-misericordia.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-30111980_dives-in-misericordia.md`.
 
 ## 1. Diagnostic synthetique
 

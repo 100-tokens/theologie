@@ -115,10 +115,10 @@ Cette fiche ne remplace pas une edition critique des actes redactionnels de *Dig
 
 [^1]: Dossier local : `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-dignitatis-humanae-liberte-religieuse.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-adeodat-impossible-continuite.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/reponse-critique-adeodat-verrous-dh.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-weigel-dh-continuite.md`.
 [^2]: Fiche de cotation : `liberalisme/04-analyses/vatican2/textes-individuels/fiche-05-dignitatis-humanae.md`. Reanalyse de corpus : `liberalisme/04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md`.
-[^3]: Concile Vatican II, declaration *Dignitatis humanae*, paragraphe 2, latin officiel local : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`.
+[^3]: Concile Vatican II, declaration *Dignitatis humanae*, paragraphe 2, latin officiel local : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`.
 [^4]: `liberalisme/01-magistere/base-normative-liberalisme.md`, sections sur *Quanta cura*, *Syllabus errorum*, *Immortale Dei* et *Libertas praestantissimum* ; matrice : `liberalisme/03-matrice/matrice-evaluation-liberalisme.md`, criteres L4, L5 et L12.
-[^5]: *Dignitatis humanae*, paragraphe 1, latin officiel local : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`.
-[^6]: *Dignitatis humanae*, paragraphe 2, latin officiel local : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`.
+[^5]: *Dignitatis humanae*, paragraphe 1, latin officiel local : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`.
+[^6]: *Dignitatis humanae*, paragraphe 2, latin officiel local : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`.
 [^7]: Ibid., paragraphe 2.
 [^8]: Ibid., paragraphes 4-5.
 [^9]: `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-adeodat-impossible-continuite.md`, sections 3.1-3.4.

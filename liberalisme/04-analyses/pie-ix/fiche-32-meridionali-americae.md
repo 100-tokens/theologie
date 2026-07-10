@@ -8,8 +8,8 @@
 - Genre : lettre
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/epistola-meridionali-americae-30-settembre-1865.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-32-letter-meridionali-americae.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-32-letter-meridionali-americae.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-32-letter-meridionali-americae.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-32-letter-meridionali-americae.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

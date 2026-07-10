@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe pro Ecclesia célébrée avec les cardinaux électeurs.
 - Date : 9 mai 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-95-messe-pro-ecclesia-celebree-par-le-souverain-pontife-leon-xiv-avec-les-cardinaux.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-95-messe-pro-ecclesia-celebree-par-le-souverain-pontife-leon-xiv-avec-les-cardinaux.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie inaugurale devant les cardinaux sur confession de Pierre, Christ unique Sauveur, monde sécularisé, mission de l'Église, dignité humaine et autorité pétrinienne.
 

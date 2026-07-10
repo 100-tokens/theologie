@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Célébration eucharistique avec les étudiants des Universités pontificales.
 - Date : 27 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-58-celebration-eucharistique-avec-les-etudiants-des-universites-pontificales.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-58-celebration-eucharistique-avec-les-etudiants-des-universites-pontificales.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie universitaire sur étude, vérité, conscience, liberté en Christ, théologie, philosophie et mission évangélique.
 

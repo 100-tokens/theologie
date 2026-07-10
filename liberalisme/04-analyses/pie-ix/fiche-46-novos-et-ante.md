@@ -7,8 +7,8 @@
 - Date : 28 septembre 1860
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-46-address-novos-et-ante.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-46-address-novos-et-ante.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-46-address-novos-et-ante.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-46-address-novos-et-ante.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

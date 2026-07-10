@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Il fermo proposito*, 11 juin 1905.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-12-il-fermo-proposito.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-12-il-fermo-proposito.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-12-il-fermo-proposito.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-12-il-fermo-proposito.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-12-il-fermo-proposito.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-12-il-fermo-proposito.md`.
 
 ## 1. Diagnostic synthetique
 

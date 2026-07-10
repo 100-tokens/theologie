@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie pour la canonisation de Jacques Berthieu, Pedro Calungsod, Giovanni Battista Piamarta, María del Monte Carmelo Sallés y Barangueras, Marianne Cope, Kateri Tekakwitha et Anna Schäffer.
 - Date : 21 octobre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-015-21-octobre-2012-messe-et-canonisation-des-bienheureux-jacques-berthieu-pedro-calungsod-gio.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-015-21-octobre-2012-messe-et-canonisation-des-bienheureux-jacques-berthieu-pedro-calungsod-gio.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de canonisation sur service, mission, nouvelle évangélisation, saints de cultures diverses, éducation chrétienne et témoignage.
 

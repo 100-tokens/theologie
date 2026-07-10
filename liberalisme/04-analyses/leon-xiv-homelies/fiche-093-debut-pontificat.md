@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, célébration eucharistique pour le début du pontificat.
 - Date : 18 mai 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-93-ve-dimanche-de-paques-celebration-eucharistique-pour-le-debut-du-pontificat-du-p.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-93-ve-dimanche-de-paques-celebration-eucharistique-pour-le-debut-du-pontificat-du-p.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie programmatique de début de pontificat sur unité, Église, monde, autres religions, paix, mission, Christ et ministère de Pierre.
 

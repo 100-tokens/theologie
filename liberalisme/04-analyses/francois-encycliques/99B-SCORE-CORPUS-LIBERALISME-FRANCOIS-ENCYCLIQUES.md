@@ -29,11 +29,11 @@ Sources locales deja disponibles :
 - `liberalisme/04-analyses/francois-encycliques/fiche-02-laudato-si.md`
 - `liberalisme/04-analyses/francois-encycliques/fiche-03-fratelli-tutti.md`
 - `liberalisme/04-analyses/francois-encycliques/fiche-04-dilexit-nos.md`
-- `modernisme/07-analyse-magistere-post-V2/fiche-05-lumen-fidei.md`
-- `modernisme/07-analyse-magistere-post-V2/fiche-06-laudato-si.md`
-- `modernisme/07-analyse-magistere-post-V2/fiche-08-fratelli-tutti.md`
-- `modernisme/07-analyse-magistere-post-V2/fiche-09-dilexit-nos.md`
-- extraits dans `modernisme/07-analyse-magistere-post-V2/textes-sources/`
+- `modernisme/04-analyses/magistere-post-vatican2/fiche-05-lumen-fidei.md`
+- `modernisme/04-analyses/magistere-post-vatican2/fiche-06-laudato-si.md`
+- `modernisme/04-analyses/magistere-post-vatican2/fiche-08-fratelli-tutti.md`
+- `modernisme/04-analyses/magistere-post-vatican2/fiche-09-dilexit-nos.md`
+- extraits dans `modernisme/04-analyses/magistere-post-vatican2/textes-sources/`
 
 Controle critique des sources : les extraits de *Fratelli tutti* ont ete verifies contre l'original espagnol. L'encyclique reprend le Document d'Abou Dhabi comme source de plusieurs themes, mais ne cite pas la phrase selon laquelle le pluralisme et les diversites de religion seraient une "sage volonte divine". Ce point limite la cotation L3 : tension reelle, mais pas affirmation explicite d'une equivalence religieuse.
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, solennité de la Nativité du Seigneur, Messe de la nuit.
 - Date : 24 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-46-nativite-du-seigneur-messe-de-la-nuit.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-46-nativite-du-seigneur-messe-de-la-nuit.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Noël sur le Christ Sauveur, Verbe fait chair, dignité humaine, paix, économie et mission.
 

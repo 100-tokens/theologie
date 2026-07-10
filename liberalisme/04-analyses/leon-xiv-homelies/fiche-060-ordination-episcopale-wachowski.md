@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et ordination épiscopale de Mgr Mirosław Stanisław Wachowski, nonce apostolique en Irak.
 - Date : 26 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-60-messe-et-ordination-episcopale.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-60-messe-et-ordination-episcopale.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie d'ordination épiscopale et diplomatique sur humilité, nonce apostolique, Irak, liberté de l'Église, dialogue, coexistence pacifique et paix.
 

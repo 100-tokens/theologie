@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Salutation, homélie et paroles finales, voyage apostolique en Guinée équatoriale, Messe dans la Basilique de l'Immaculée Conception.
 - Date : 22 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-17-voyage-apostolique-en-guinee-equatoriale-messe-dans-la-basilique-de-l-immaculee-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-17-voyage-apostolique-en-guinee-equatoriale-messe-dans-la-basilique-de-l-immaculee-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie missionnaire et sociale sur évangélisation, développement, justice, liberté et bien commun.
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Espagne, Messe au Stade de Gran Canaria.
 - Date : 11 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-07-voyage-apostolique-en-espagne-messe-au-stade-de-gran-canaria.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-07-voyage-apostolique-en-espagne-messe-au-stade-de-gran-canaria.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur le Sacré-Cœur, charité, accueil, développement humain et paix.
 

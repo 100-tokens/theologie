@@ -8,8 +8,8 @@
 - Genre : bref
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/breve-dives-in-misericordia-16-novembre-1877.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-01-brief-dives-in-misericordia.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-01-brief-dives-in-misericordia.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-01-brief-dives-in-misericordia.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-01-brief-dives-in-misericordia.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Ad gentes* sur l'activite missionnaire de l'Eglise, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/14-ad-gentes.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/14-ad-gentes_fr.md`.
 
 ## 1. Diagnostic synthetique
 

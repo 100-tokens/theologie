@@ -23,7 +23,7 @@ HTML_INDEXES = ROOT / "indexes-dco"
 MANIFEST_JSON = ROOT / "manifest-conciles-latin.json"
 MANIFEST_MD = ROOT / "00-MANIFEST-CONCILES-LATIN.md"
 
-VATICAN2_LATIN_DIR = Path("modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin")
+VATICAN2_LATIN_DIR = Path("modernisme/04-analyses/vatican2/textes-sources/langue-reference-latin")
 
 
 @dataclass
@@ -201,7 +201,7 @@ def write_markdown_manifest(records: list[DownloadedDoc], council_pages: list[di
             "- Distinguer nouveaute lexicale, semantique, doctrinale, pastorale et disciplinaire.",
             "- Citer le fichier local et, si necessaire, revenir au fichier brut DCO.",
             "- Pour les conciles grecs, noter que le latin est une traduction ou tradition latine de controle, non toujours l'original.",
-            "- Pour Vatican II, utiliser d'abord `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/`.",
+            "- Pour Vatican II, utiliser d'abord `sources/magistere/vatican2/langue-reference-latin/`.",
             "",
             "## Documents recuperes",
             "",
@@ -238,7 +238,7 @@ def write_markdown_manifest(records: list[DownloadedDoc], council_pages: list[di
         for path in sorted(VATICAN2_LATIN_DIR.glob("*.md")):
             lines.append(f"- `{path}`")
     else:
-        lines.append("- Non trouve : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/`")
+        lines.append("- Non trouve : `sources/magistere/vatican2/langue-reference-latin/`")
 
     MANIFEST_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
 

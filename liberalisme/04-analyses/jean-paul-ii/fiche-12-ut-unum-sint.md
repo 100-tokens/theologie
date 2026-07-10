@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Ut unum sint*, 25 mai 1995.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-12-ut-unum-sint.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-ut-unum-sint.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-25051995_ut-unum-sint.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-12-ut-unum-sint.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-ut-unum-sint.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-25051995_ut-unum-sint.md`.
 
 ## 1. Diagnostic synthetique
 

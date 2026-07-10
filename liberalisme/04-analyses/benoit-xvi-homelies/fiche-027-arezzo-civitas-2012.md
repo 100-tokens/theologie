@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-027-13-mai-2012-concelebration-eucharistique-au-parc-il-prato-arezzo.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-027-13-mai-2012-concelebration-eucharistique-au-parc-il-prato-arezzo.md`
 - Occasion : concelebration eucharistique au parc Il Prato, Arezzo
 - Date : 13 mai 2012
 - Statut : homelie pontificale

@@ -10,8 +10,8 @@ Corpus local retenu : 19 audiences generales de Leon XIV consacrees a la relectu
 
 Source principale :
 
-- Manifest local : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/manifest.json`
-- Textes sources : `modernisme/08-analyses-ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/`
+- Manifest local : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/manifest.json`
+- Textes sources : `modernisme/04-analyses/ponctuelles/leon-xiv-catecheses-vatican2/textes-sources/`
 
 Fiches individuelles :
 

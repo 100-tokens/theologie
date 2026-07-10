@@ -8,8 +8,8 @@
 - Genre : lettre
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/epistola-in-luctuosissimis-16-iunii-1872.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-11-letter-in-luctuosissimis.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-11-letter-in-luctuosissimis.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-11-letter-in-luctuosissimis.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-11-letter-in-luctuosissimis.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

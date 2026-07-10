@@ -7,8 +7,8 @@
 - Date : 26 septembre 1859
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-50-address-maximo-animi.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-50-address-maximo-animi.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-50-address-maximo-animi.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-50-address-maximo-animi.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

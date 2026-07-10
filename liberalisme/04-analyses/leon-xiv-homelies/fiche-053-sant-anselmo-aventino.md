@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à l'occasion du 125e anniversaire de la dédicace de l'église Sant'Anselmo all'Aventino.
 - Date : 11 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-53-messe-a-l-occasion-du-125e-anniversaire-de-la-dedicace-de-l-eglise-sant-anselmo-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-53-messe-a-l-occasion-du-125e-anniversaire-de-la-dedicace-de-l-eglise-sant-anselmo-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur dédicace, monachisme bénédictin, Église, monde, liturgie, formation et Christ centre.
 

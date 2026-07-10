@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Francois, exhortation apostolique *Evangelii gaudium*, 24 novembre 2013.  
-Source locale : `modernisme/07-analyse-magistere-post-V2/fiche-04-evangelii-gaudium.md` et `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-evangelii-gaudium.md`.
+Source locale : `modernisme/04-analyses/magistere-post-vatican2/fiche-04-evangelii-gaudium.md` et `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-evangelii-gaudium.md`.
 
 ## 1. Diagnostic synthetique
 

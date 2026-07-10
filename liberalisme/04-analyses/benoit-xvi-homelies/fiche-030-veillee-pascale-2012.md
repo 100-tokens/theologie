@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-030-7-avril-2012-veillee-pascale.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-030-7-avril-2012-veillee-pascale.md`
 - Occasion : veillee pascale
 - Date : 7 avril 2012
 - Statut : homelie pontificale

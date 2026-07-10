@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à la chapelle de la poste des Carabiniers de Castel Gandolfo.
 - Date : 15 juillet 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-79-messe-a-la-chapelle-de-la-poste-des-carabiniers-de-castel-gandolfo.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-79-messe-a-la-chapelle-de-la-poste-des-carabiniers-de-castel-gandolfo.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie en anglais sur la fraternité chrétienne, Virgo fidelis, service public, bien commun, État, loi et Eucharistie.
 

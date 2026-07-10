@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Allocution au consistoire ordinaire public pour la création de nouveaux cardinaux.
 - Date : 24 novembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-012-24-novembre-2012-consistoire-ordinaire-public-pour-la-creation-de-nouveaux-cardinaux.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-012-24-novembre-2012-consistoire-ordinaire-public-pour-la-creation-de-nouveaux-cardinaux.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : allocution ecclésiologique sur l'Église une, sainte, catholique et apostolique, universalité missionnaire et Collège cardinalice.
 

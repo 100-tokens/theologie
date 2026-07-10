@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Inauguration et bénédiction du Borgo Laudato si'.
 - Date : 5 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-73-inauguration-et-benediction-du-borgo-laudato-si.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-73-inauguration-et-benediction-du-borgo-laudato-si.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie écologique sur Création, Créateur, sauvegarde, conversion écologique, éducation, catéchèse, justice et paix.
 

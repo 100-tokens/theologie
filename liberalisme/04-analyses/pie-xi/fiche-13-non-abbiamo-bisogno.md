@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : anglais
 - Source officielle : https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29061931_non-abbiamo-bisogno.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-13-non-abbiamo-bisogno.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-13-non-abbiamo-bisogno.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-13-non-abbiamo-bisogno.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-13-non-abbiamo-bisogno.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

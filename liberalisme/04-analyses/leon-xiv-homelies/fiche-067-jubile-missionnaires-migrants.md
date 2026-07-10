@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe du Jubilé du Monde Missionnaire et du Jubilé des Migrants.
 - Date : 5 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-67-messe-jubile-du-monde-missionnaire-et-jubile-des-migrants.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-67-messe-jubile-du-monde-missionnaire-et-jubile-des-migrants.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie missionnaire et sociale sur migrants, périphéries, cultures, coopération missionnaire, fraternité, justice, paix et Royaume du Christ.
 

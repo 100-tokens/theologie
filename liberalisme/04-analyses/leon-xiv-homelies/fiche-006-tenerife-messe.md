@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Espagne, Messe au port de Santa Cruz de Tenerife.
 - Date : 12 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-06-voyage-apostolique-en-espagne-messe-au-port-de-santa-cruz-de-tenerife.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-06-voyage-apostolique-en-espagne-messe-au-port-de-santa-cruz-de-tenerife.md`.
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 - Genre : homélie pastorale sur accueil, tourisme, pauvreté, migration, paix et charité.
 

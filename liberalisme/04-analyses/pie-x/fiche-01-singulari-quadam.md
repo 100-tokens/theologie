@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Singulari quadam*, 24 septembre 1912.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-01-singulari-quadam.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-01-singulari-quadam.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-01-singulari-quadam.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-01-singulari-quadam.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-01-singulari-quadam.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-01-singulari-quadam.md`.
 
 ## 1. Diagnostic synthetique
 

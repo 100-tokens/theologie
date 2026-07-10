@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Editae saepe*, 26 mai 1910.  
 Source officielle : https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_26051910_editae-saepe.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-04-editae-saepe.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-04-editae-saepe.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-04-editae-saepe.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-04-editae-saepe.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-04-editae-saepe.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-04-editae-saepe.md`.
 
 ## 1. Diagnostic synthetique
 

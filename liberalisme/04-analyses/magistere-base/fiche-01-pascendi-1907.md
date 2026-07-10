@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : saint Pie X, encyclique *Pascendi dominici gregis*, 8 septembre 1907.  
-Source locale : `modernisme/01-magistere/01-pascendi-1907.md`, avec renvoi a `modernisme/05-sources/pascendi-1907-texte-integral.md`.
+Source locale : `modernisme/01-magistere/01-pascendi-1907.md`, avec renvoi a `sources/magistere/preconciliaire/traduction-travail-fr/pascendi-1907-texte-integral.md`.
 
 ## 1. Diagnostic synthetique
 

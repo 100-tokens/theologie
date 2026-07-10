@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et ordinations sacerdotales.
 - Date : 26 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-15-messe-et-ordinations-sacerdotales.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-15-messe-et-ordinations-sacerdotales.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie d'ordination sacerdotale sur communion, liberté, mission, porte ouverte, culture et pastorale.
 

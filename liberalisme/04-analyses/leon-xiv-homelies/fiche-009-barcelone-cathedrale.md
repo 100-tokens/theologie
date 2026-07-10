@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie lors de la prière de l'Heure du milieu du jour dans la Cathédrale Sainte-Croix et Sainte-Eulalie.
 - Date : 9 juin 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-09-voyage-apostolique-en-espagne-priere-du-milieu-du-jour-dans-la-cathedrale-sainte.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-09-voyage-apostolique-en-espagne-priere-du-milieu-du-jour-dans-la-cathedrale-sainte.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiale sur l'Église épouse et corps, unité, accueil, fraternité et paix.
 

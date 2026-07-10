@@ -36,8 +36,8 @@ Avant une conclusion stable sur une nouveaute conciliaire de Vatican II, verifie
 | 16 | Constance | 1414-1418 | Latin ; statut des decrets a qualifier | Recupere DCO en latin : `sources/conciles-oecumeniques/` |
 | 17 | Florence | 1431-1445 | Latin et grec selon unions ; latin de controle | Recupere DCO en latin : `sources/conciles-oecumeniques/` |
 | 18 | Latran V | 1512-1517 | Latin | Recupere DCO en latin : `sources/conciles-oecumeniques/` |
-| 19 | Trente | 1545-1563 | Latin | Recupere DCO en latin : `sources/conciles-oecumeniques/` ; dossier d'analyse existant `modernisme/09-analyse-concile-trente/` |
-| 20 | Vatican I | 1869-1870 | Latin | Recupere DCO en latin : `sources/conciles-oecumeniques/` ; dossier d'analyse existant `modernisme/10-analyse-vatican1/` |
+| 19 | Trente | 1545-1563 | Latin | Recupere DCO en latin : `sources/conciles-oecumeniques/` ; dossier d'analyse existant `modernisme/04-analyses/trente/` |
+| 20 | Vatican I | 1869-1870 | Latin | Recupere DCO en latin : `sources/conciles-oecumeniques/` ; dossier d'analyse existant `modernisme/04-analyses/vatican1/` |
 
 Manifest local : `sources/conciles-oecumeniques/00-MANIFEST-CONCILES-LATIN.md`.
 

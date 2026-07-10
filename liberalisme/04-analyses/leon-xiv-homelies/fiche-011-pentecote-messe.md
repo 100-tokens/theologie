@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe en la solennité de la Pentecôte.
 - Date : 24 mai 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-11-dimanche-de-la-pentecote-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-11-dimanche-de-la-pentecote-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 - Genre : homélie pneumatologique, missionnaire et ecclésiale.
 

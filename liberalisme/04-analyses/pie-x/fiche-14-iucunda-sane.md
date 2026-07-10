@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Iucunda sane*, 12 mars 1904.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_12031904_iucunda-sane.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-14-iucunda-sane.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-14-iucunda-sane.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-14-iucunda-sane.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-14-iucunda-sane.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-14-iucunda-sane.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-14-iucunda-sane.md`.
 
 ## 1. Diagnostic synthetique
 

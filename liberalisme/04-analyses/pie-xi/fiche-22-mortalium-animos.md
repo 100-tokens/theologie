@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : francais
 - Source officielle : https://www.vatican.va/content/pius-xi/fr/encyclicals/documents/hf_p-xi_enc_19280106_mortalium-animos.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-22-mortalium-animos.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-22-mortalium-animos.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-22-mortalium-animos.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-22-mortalium-animos.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

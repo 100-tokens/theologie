@@ -6,9 +6,9 @@
 - Institution : Concile Vatican II, promulgue par Paul VI
 - Date : 7 decembre 1965
 - Genre : constitution pastorale sur l'Eglise dans le monde de ce temps
-- Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/16-gaudium-et-spes.md`
-- Extraits : `modernisme/06-analyse-vatican2/textes-sources/extraits-gaudium-et-spes.md`
-- Fiche modernisme locale : `modernisme/06-analyse-vatican2/fiche-04-gaudium-et-spes.md`
+- Source locale : `sources/magistere/vatican2/traduction-travail-fr/16-gaudium-et-spes_fr.md`
+- Extraits : `modernisme/04-analyses/vatican2/textes-sources/extraits-gaudium-et-spes.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican2/fiche-04-gaudium-et-spes.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Grille L1-L12

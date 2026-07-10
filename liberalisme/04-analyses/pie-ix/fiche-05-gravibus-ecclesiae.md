@@ -8,8 +8,8 @@
 - Genre : lettre encyclique / promulgation jubilaire
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/epistola-encyclica-gravibus-ecclesiae-24-decembris-1874.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-05-encyclical-letter-gravibus-ecclesiae.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-05-encyclical-letter-gravibus-ecclesiae.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-05-encyclical-letter-gravibus-ecclesiae.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-05-encyclical-letter-gravibus-ecclesiae.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

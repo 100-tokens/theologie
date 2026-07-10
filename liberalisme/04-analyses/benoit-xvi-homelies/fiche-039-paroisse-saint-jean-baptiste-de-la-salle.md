@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, visite pastorale à la paroisse Saint Jean-Baptiste de La Salle.
 - Date : 4 mars 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-039-4-mars-2012-messe-a-la-paroisse-romaine-saint-jean-baptiste-de-la-salle-dans-le-quartier-d.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-039-4-mars-2012-messe-a-la-paroisse-romaine-saint-jean-baptiste-de-la-salle-dans-le-quartier-d.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur foi, Transfiguration, catéchèse, famille, éducation chrétienne et mission.
 

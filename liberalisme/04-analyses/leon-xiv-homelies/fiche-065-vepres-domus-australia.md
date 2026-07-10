@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, célébration des Vêpres à la Domus Australia, fête patronale de Notre-Dame du Rosaire de Pompéi.
 - Date : 6 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-65-celebration-des-vepres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-65-celebration-des-vepres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie en anglais sur Marie, espérance, Incarnation, baptême, loi de grâce, salut et service de l'Église.
 

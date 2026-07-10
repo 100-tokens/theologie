@@ -7,8 +7,8 @@
 - Date : 9 juin 1862
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-42-address-maxima-quidem.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-42-address-maxima-quidem.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-42-address-maxima-quidem.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-42-address-maxima-quidem.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

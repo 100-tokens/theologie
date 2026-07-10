@@ -8,8 +8,8 @@
 - Genre : allocution
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/allocutio-multiplices-inter-25-septembris-1865.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-33-address-multiplices-inter.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-33-address-multiplices-inter.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-33-address-multiplices-inter.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-33-address-multiplices-inter.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

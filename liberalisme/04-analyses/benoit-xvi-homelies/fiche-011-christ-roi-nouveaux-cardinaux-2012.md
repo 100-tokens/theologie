@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, concélébration eucharistique avec les nouveaux cardinaux, solennité du Christ-Roi.
 - Date : 25 novembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-011-25-novembre-2012-messe-avec-les-nouveaux-cardinaux.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-011-25-novembre-2012-messe-avec-les-nouveaux-cardinaux.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur la royauté du Christ, vérité, amour, pouvoirs mondains et responsabilité cardinalice.
 

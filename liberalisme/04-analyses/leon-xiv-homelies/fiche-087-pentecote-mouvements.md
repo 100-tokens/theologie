@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Dimanche de Pentecôte, Messe du Jubilé des mouvements, associations et communautés nouvelles.
 - Date : 8 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-87-dimanche-de-pentecote-messe-du-jubile-des-mouvements-des-associations-et-des-com.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-87-dimanche-de-pentecote-messe-du-jubile-des-mouvements-des-associations-et-des-com.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Pentecôte sur Esprit Saint, frontières, peuples, relations, fraternité, paix, nationalismes et monde.
 

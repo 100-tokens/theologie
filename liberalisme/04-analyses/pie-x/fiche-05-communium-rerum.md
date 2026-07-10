@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Communium rerum*, 21 avril 1909.  
 Source officielle : https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_21041909_communium-rerum.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-05-communium-rerum.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-05-communium-rerum.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-05-communium-rerum.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-05-communium-rerum.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-05-communium-rerum.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-05-communium-rerum.md`.
 
 ## 1. Diagnostic synthetique
 

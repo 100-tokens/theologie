@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Dimanche de Pâques, Résurrection du Seigneur, Veillée pascale de la Sainte Nuit.
 - Date : 4 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-26-dimanche-de-paques-resurrection-du-seigneur-veillee-pascale-de-la-sainte-nuit.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-26-dimanche-de-paques-resurrection-du-seigneur-veillee-pascale-de-la-sainte-nuit.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pascale sur baptême, histoire du salut, résurrection, mission, paix et unité.
 

@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-quo-impensiore-20-maii-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-20-apostolic-letter-quo-impensiore.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-20-apostolic-letter-quo-impensiore.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-20-apostolic-letter-quo-impensiore.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-20-apostolic-letter-quo-impensiore.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

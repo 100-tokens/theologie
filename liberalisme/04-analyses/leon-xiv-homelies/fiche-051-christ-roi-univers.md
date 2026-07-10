@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe en la solennité du Christ-Roi de l'Univers, Jubilé des chœurs et chorales.
 - Date : 23 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-51-messe-en-la-solennite-du-christ-roi-de-l-univers.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-51-messe-en-la-solennite-du-christ-roi-de-l-univers.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie liturgique sur Christ-Roi, chant, chœurs, louange, unité de l'Église et ministère liturgique.
 

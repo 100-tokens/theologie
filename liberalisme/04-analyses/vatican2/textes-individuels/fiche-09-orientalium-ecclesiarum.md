@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Orientalium Ecclesiarum* sur les Eglises orientales catholiques, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/04-orientalium-ecclesiarum.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/04-orientalium-ecclesiarum_fr.md`.
 
 ## 1. Diagnostic synthetique
 

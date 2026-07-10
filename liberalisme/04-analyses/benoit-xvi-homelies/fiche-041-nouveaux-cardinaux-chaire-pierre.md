@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, concélébration eucharistique avec les nouveaux cardinaux.
 - Date : 19 février 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-041-19-fevrier-2012-messe-avec-les-nouveaux-cardinaux.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-041-19-fevrier-2012-messe-avec-les-nouveaux-cardinaux.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique sur Chaire de Pierre, foi, amour, autorité, Magistère et communion universelle.
 

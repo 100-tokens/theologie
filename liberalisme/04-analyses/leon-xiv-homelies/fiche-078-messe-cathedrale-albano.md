@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à la cathédrale d'Albano.
 - Date : 20 juillet 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-78-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-78-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie dominicale sur hospitalité, service, écoute, contemplation, culture de paix, religions et Royaume de Dieu.
 

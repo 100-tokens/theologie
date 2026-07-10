@@ -7,8 +7,8 @@
 - Date : 17 decembre 1860
 - Genre : allocution
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-45-address-multis-gravibusque.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-45-address-multis-gravibusque.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-45-address-multis-gravibusque.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-45-address-multis-gravibusque.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Presbyterorum ordinis* sur le ministere et la vie des pretres, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/15-presbyterorum-ordinis.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/15-presbyterorum-ordinis_fr.md`.
 
 ## 1. Diagnostic synthetique
 

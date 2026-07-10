@@ -8,8 +8,8 @@
 - Genre : protestation
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/protesta-la-serie-14-febbraio-1849.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-68-protest-la-serie.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-68-protest-la-serie.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-68-protest-la-serie.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-68-protest-la-serie.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

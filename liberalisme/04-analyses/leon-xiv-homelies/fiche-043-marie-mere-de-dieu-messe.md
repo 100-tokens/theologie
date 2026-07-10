@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, solennité de Marie, Très Sainte Mère de Dieu, LIXe Journée mondiale de la Paix.
 - Date : 1er janvier 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-43-marie-mere-de-dieu-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-43-marie-mere-de-dieu-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale et journée de la paix, sur bénédiction, liberté, paix désarmée, pardon, accueil et annonce de l'Évangile.
 

@@ -7,8 +7,8 @@
 - Date : 27 avril 1859
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-53-encyclical-cum-sancta-mater.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-53-encyclical-cum-sancta-mater.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-53-encyclical-cum-sancta-mater.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-53-encyclical-cum-sancta-mater.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

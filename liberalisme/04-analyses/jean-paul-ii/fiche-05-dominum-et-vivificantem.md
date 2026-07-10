@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Dominum et vivificantem*, 18 mai 1986.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-05-dominum-et-vivificantem.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-dominum-et-vivificantem.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-18051986_dominum-et-vivificantem.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-05-dominum-et-vivificantem.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-dominum-et-vivificantem.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-18051986_dominum-et-vivificantem.md`.
 
 ## 1. Diagnostic synthetique
 

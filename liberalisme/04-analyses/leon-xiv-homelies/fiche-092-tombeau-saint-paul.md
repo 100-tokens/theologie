@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite du tombeau de saint Paul.
 - Date : 20 mai 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-92-visite-du-tombeau-de-saint-paul.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-92-visite-du-tombeau-de-saint-paul.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paulinienne sur grâce, foi, justice, liberté, mission, charité, hospitalité et succession de Pierre.
 

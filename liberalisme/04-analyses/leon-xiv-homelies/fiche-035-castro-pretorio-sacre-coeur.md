@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à la paroisse Sacré-Cœur de Jésus à Castro Pretorio.
 - Date : 22 février 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-35-visite-pastorale-a-la-paroisse-sacre-coeur-de-jesus-a-castro-pretorio.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-35-visite-pastorale-a-la-paroisse-sacre-coeur-de-jesus-a-castro-pretorio.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur Carême, baptême, liberté, tentations, migrants, réfugiés, pauvreté et charité.
 

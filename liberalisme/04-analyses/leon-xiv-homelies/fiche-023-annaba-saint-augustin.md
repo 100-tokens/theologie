@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Algérie, Messe dans la Basilique Saint-Augustin.
 - Date : 14 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-23-voyage-apostolique-en-algerie-messe-dans-la-basilique-saint-augustin.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-23-voyage-apostolique-en-algerie-messe-dans-la-basilique-saint-augustin.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie augustinienne, ecclésiale et missionnaire en contexte de minorité chrétienne.
 

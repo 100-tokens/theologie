@@ -8,8 +8,8 @@
 - Genre : allocution
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/allocutio-ordinem-vestrum-27-octobris-1871.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-12-address-ordinem-vestrum.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-12-address-ordinem-vestrum.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-12-address-ordinem-vestrum.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-12-address-ordinem-vestrum.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

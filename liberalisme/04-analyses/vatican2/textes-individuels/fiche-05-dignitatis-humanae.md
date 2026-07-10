@@ -6,9 +6,9 @@
 - Institution : Concile Vatican II, promulgue par Paul VI
 - Date : 7 decembre 1965
 - Genre : declaration sur la liberte religieuse
-- Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/13-dignitatis-humanae.md`
-- Extraits : `modernisme/06-analyse-vatican2/textes-sources/extraits-dignitatis-humanae.md`
-- Fiche modernisme locale : `modernisme/06-analyse-vatican2/fiche-05-dignitatis-humanae.md`
+- Source locale : `sources/magistere/vatican2/traduction-travail-fr/13-dignitatis-humanae_fr.md`
+- Extraits : `modernisme/04-analyses/vatican2/textes-sources/extraits-dignitatis-humanae.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican2/fiche-05-dignitatis-humanae.md`
 - Statut : post-Vatican II ; double colonne A/B obligatoire.
 
 ## 2. Grille L1-L12

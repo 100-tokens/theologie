@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et ordinations sacerdotales en la solennité du Sacré-Cœur de Jésus.
 - Date : 27 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-83-sacre-coeur-de-jesus-messe-et-ordinations-sacerdotales.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-83-sacre-coeur-de-jesus-messe-et-ordinations-sacerdotales.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sacerdotale sur Cœur du Christ, sacrements, réconciliation, unité, monde réconcilié, liberté et mission.
 

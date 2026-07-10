@@ -21,8 +21,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 
-ROOT = Path("modernisme/06-analyse-vatican2")
-SRC = ROOT / "textes-sources"
+# NOTE MIGRATION 2026-07-10 : le corpus source Vatican II vit desormais sous
+# sources/magistere/vatican2/ (ADR-0003). Les fichiers francais portent le suffixe _fr.
+# Ce script de construction (one-shot, deja execute) a ete repointe en consequence.
+ROOT = Path("modernisme/04-analyses/vatican2")
+SRC = Path("sources/magistere/vatican2")
 HTML_LT = SRC / "html-vatican-va-lt"
 HTML_FR = SRC / "html-vatican-va-fr"
 LATIN = SRC / "langue-reference-latin"

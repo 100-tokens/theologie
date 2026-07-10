@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : decret *Optatam totius* sur la formation sacerdotale, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/08-optatam-totius.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/08-optatam-totius_fr.md`.
 
 ## 1. Diagnostic synthetique
 

@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et ordinations épiscopales.
 - Date : 2 mai 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-14-messe-et-ordinations-episcopales.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-14-messe-et-ordinations-episcopales.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie d'ordination épiscopale, ecclésiologique et pastorale.
 

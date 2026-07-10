@@ -7,8 +7,8 @@
 - Date : 21 novembre 1851
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-64-encyclical-exultavit-cor-nostrum.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-64-encyclical-exultavit-cor-nostrum.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-64-encyclical-exultavit-cor-nostrum.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-64-encyclical-exultavit-cor-nostrum.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-quod-nunquam-5-febbraio-1875.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-04-encyclical-quod-nunquam.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-04-encyclical-quod-nunquam.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-04-encyclical-quod-nunquam.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-04-encyclical-quod-nunquam.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

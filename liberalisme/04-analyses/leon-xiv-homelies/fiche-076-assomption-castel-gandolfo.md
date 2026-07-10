@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe en la solennité de l'Assomption, paroisse pontificale Saint-Thomas de Villanova, Castel Gandolfo.
 - Date : 15 août 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-76-paroisse-pontificale-saint-thomas-de-villanova-a-castel-gandolfo-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-76-paroisse-pontificale-saint-thomas-de-villanova-a-castel-gandolfo-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie mariale et pascale sur Assomption, Magnificat, martyrs, justice, paix, pauvres, Église et Résurrection.
 

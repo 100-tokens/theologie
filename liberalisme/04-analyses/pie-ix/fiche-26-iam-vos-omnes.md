@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-iam-vos-omnes-13-septembris-1868.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-26-apostolic-letter-iam-vos-omnes.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-26-apostolic-letter-iam-vos-omnes.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-26-apostolic-letter-iam-vos-omnes.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-26-apostolic-letter-iam-vos-omnes.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Pascendi dominici gregis*, 8 septembre 1907.  
 Source officielle : https://www.vatican.va/content/pius-x/fr/encyclicals/documents/hf_p-x_enc_19070908_pascendi-dominici-gregis.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-06-pascendi-dominici-gregis.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-06-pascendi-dominici-gregis.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-06-pascendi-dominici-gregis.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-06-pascendi-dominici-gregis.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-06-pascendi-dominici-gregis.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-06-pascendi-dominici-gregis.md`.
 
 ## 1. Diagnostic synthetique
 

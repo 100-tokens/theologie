@@ -3,7 +3,9 @@
 
 > « Le rendez-vous de toutes les hérésies. » — saint Pie X, *Pascendi Dominici Gregis*, § 53
 
-> Note 2026-07-09 : pour le corpus Vatican II, la decision corpus courante est `06-analyse-vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md`. Les anciennes decisions corpus divergentes ont ete supprimees pour eviter la pollution du dossier.
+> Note 2026-07-09 : pour le corpus Vatican II, la decision corpus courante est `04-analyses/vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md`. Les anciennes decisions corpus divergentes ont ete supprimees pour eviter la pollution du dossier.
+>
+> Note 2026-07-10 : migration d'arborescence (ADR-0003). Les anciens rangs 06 a 10 vivent desormais sous `04-analyses/` (`vatican2/`, `magistere-post-vatican2/`, `ponctuelles/`, `trente/`, `vatican1/`) ; les textes sources Vatican II et les textes integraux normatifs ont demenage vers le corpus central `sources/magistere/` ; la vulgarisation a rejoint `communication/vulgarisation/`. Table de correspondance : `docs/migrations/2026-07-10-table-correspondance.md`. Les analyses produites avant cette date sont dites « avant uniformisation 2026-07 » (ADR-0004).
 
 **Objet du dossier.** Constituer la référence doctrinale permettant d'analyser tout texte soumis à examen quant à son caractère moderniste, sur la base des textes du magistère, hiérarchisés selon leur autorité.
 
@@ -29,18 +31,21 @@
 ### 03-matrice/ — Outil d'analyse
 - `matrice-evaluation.md` — **La matrice d'évaluation** : 14 critères pondérés, notation 0–3, seuils de classification, drapeaux rouges
 - `fiche-analyse-modele.md` — Fiche type à remplir pour chaque texte soumis
+- `methode-cotation-corpus.md` — Méthode de cotation au niveau corpus
 
-### 04-vulgarisation/
-- `synthese-live-tiktok.md` — Synthèse en langage simple à lire en live (version 5 min + version 60 s)
+### 04-analyses/ — Toutes les analyses du module
+- `vatican2/` — cycle Vatican II : 16 fiches, 99D (décision corpus courante), manifests ; extraits sous `vatican2/textes-sources/`
+- `magistere-post-vatican2/` — cycle 2 : encycliques Benoît XVI / François (9 fiches + méthodologie + synthèse)
+- `ponctuelles/` — analyses ponctuelles et grands corpus (papes préconciliaires, homélies, CEF, Synodaler Weg, Mgr Lefebvre, etc.)
+  - `mgr-lefebvre-corpus/00-MANIFEST-SOURCES.md` — Manifest des 4 ebooks publics de Mgr Lefebvre récupérés depuis La Porte Latine
+  - `mgr-lefebvre-corpus/99A-ANALYSE-CORPUS-MGR-LEFEBVRE.md` — Analyse corpus : anti-libéralisme, anti-modernisme, tensions sur Vatican II et obéissance
+  - `mgr-lefebvre-corpus/99D-NOTE-DDF-POINT-DESACCORD-FONDAMENTAL-FSSPX.md` — Note DDF/FSSPX : conditions de pleine communion et point doctrinal fondamental
+- `trente/` — concile de Trente ; `vatican1/` — concile Vatican I
 
-### 05-sources/
+### 05-sources/ — Manifests de renvoi (textes dans le corpus central)
+- `00-RENVOI-SOURCES-CENTRALES.md` — où vivent les textes : `sources/magistere/` (latins, traductions de travail, Vatican II)
+- `00-AUDIT-LANGUES-REFERENCE-MODERNISME.md` — audit clos le 2026-07-10
 - `bibliographie-sources.md` — Toutes les sources avec URLs
-- Textes intégraux locaux : *Pascendi*, *Lamentabili*, *Sacrorum Antistitum*
-
-### 08-analyses-ponctuelles/
-- `mgr-lefebvre-corpus/00-MANIFEST-SOURCES.md` — Manifest des 4 ebooks publics de Mgr Lefebvre recuperes depuis La Porte Latine
-- `mgr-lefebvre-corpus/99A-ANALYSE-CORPUS-MGR-LEFEBVRE.md` — Analyse corpus : anti-liberalisme, anti-modernisme, tensions sur Vatican II et obedience
-- `mgr-lefebvre-corpus/99D-NOTE-DDF-POINT-DESACCORD-FONDAMENTAL-FSSPX.md` — Note DDF/FSSPX : conditions de pleine communion et point doctrinal fondamental
 
 ---
 
@@ -65,4 +70,4 @@ Détail complet dans `02-doctrine/03-hierarchie-autorite-magistere.md`.
 5. Calculer le score pondéré, classer, rédiger le jugement motivé en citant le magistère.
 # Entrees recentes
 
-- `06-analyse-vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md` - reanalyse V2 du corpus Vatican II selon la matrice modernisme, avec controle du corpus conciliaire latin pre-Vatican II.
+- `04-analyses/vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md` - reanalyse V2 du corpus Vatican II selon la matrice modernisme, avec controle du corpus conciliaire latin pre-Vatican II.

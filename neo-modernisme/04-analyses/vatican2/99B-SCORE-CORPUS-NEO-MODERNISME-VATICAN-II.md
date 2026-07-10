@@ -8,7 +8,7 @@ Statut : fiche corpus, codeur unique, texte latin local contrôlé.
 
 Corpus analysé : les 16 textes promulgués du concile Vatican II, et seulement ces textes : `Sacrosanctum Concilium`, `Inter Mirifica`, `Lumen Gentium`, `Orientalium Ecclesiarum`, `Unitatis Redintegratio`, `Christus Dominus`, `Perfectae Caritatis`, `Optatam Totius`, `Gravissimum Educationis`, `Nostra Aetate`, `Dei Verbum`, `Apostolicam Actuositatem`, `Dignitatis Humanae`, `Ad Gentes`, `Presbyterorum Ordinis`, `Gaudium et Spes`.
 
-Langue de référence : latin. Les fichiers locaux de référence sont ceux manifestés dans `modernisme/06-analyse-vatican2/textes-sources/LANGUES-REFERENCE-VATICAN2.md` ; l'audit de conversion et de notes est celui de `modernisme/06-analyse-vatican2/textes-sources/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md`.[^src-v2]
+Langue de référence : latin. Les fichiers locaux de référence sont ceux manifestés dans `sources/magistere/vatican2/LANGUES-REFERENCE-VATICAN2.md` ; l'audit de conversion et de notes est celui de `sources/magistere/vatican2/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md`.[^src-v2]
 
 Périmètre normatif : magistère antérieur à l'ouverture de Vatican II, donc antérieur au 11 octobre 1962. Aucun texte de Vatican II, ni aucun magistère postérieur à Vatican II, ne sert ici de norme à charge ou à décharge. Les textes de Vatican II sont seulement l'objet analysé.
 
@@ -191,22 +191,22 @@ Ce qu'elle ne mesure pas : le libéralisme, la validité canonique du concile, l
 
 Analyse codeur unique, sans fiabilité inter-codeurs. Les 16 textes latins locaux ont été contrôlés par recherche plein texte et par retour aux passages candidats ; les notes, signatures et annexes conservées dans les conversions Markdown sont incluses dans le périmètre local. Aucune source postérieure à Vatican II n'a été utilisée comme norme. Les affirmations de nouveauté conciliaire restent limitées à la comparaison avec le référentiel néo-moderniste local, non à une histoire exhaustive des vingt conciles antérieurs.
 
-[^src-v2]: `modernisme/06-analyse-vatican2/textes-sources/LANGUES-REFERENCE-VATICAN2.md`; `modernisme/06-analyse-vatican2/textes-sources/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md`.
+[^src-v2]: `sources/magistere/vatican2/LANGUES-REFERENCE-VATICAN2.md`; `sources/magistere/vatican2/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md`.
 [^normes]: `skills/analyse-neo-modernisme/references/corpus-normatif-neo-modernisme.md`; textes latins locaux manifestés dans `neo-modernisme/05-sources/00-MANIFEST-SOURCES-LATINES-NEO-MODERNISME.md`.
-[^hg]: Pie XII, `Humani generis`, texte latin local `neo-modernisme/05-sources/langue-reference-latin/humani-generis-1950-la.md`, lignes 58, 62-69, 71-74, 83, 87-88, 91-92.
-[^dv8]: `Dei Verbum` 8, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`, lignes 133-158.
+[^hg]: Pie XII, `Humani generis`, texte latin local `sources/magistere/preconciliaire/langue-reference-latin/humani-generis-1950-la.md`, lignes 58, 62-69, 71-74, 83, 87-88, 91-92.
+[^dv8]: `Dei Verbum` 8, `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`, lignes 133-158.
 [^dv11]: `Dei Verbum` 11, même fichier, lignes 205-222.
 [^dv19]: `Dei Verbum` 19, même fichier, lignes 338-347.
-[^lg8]: `Lumen Gentium` 8, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 241-261.
+[^lg8]: `Lumen Gentium` 8, `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`, lignes 241-261.
 [^lg14]: `Lumen Gentium` 14, même fichier, lignes 518-525.
 [^lg25]: `Lumen Gentium` 25, même fichier, lignes 850-906.
 [^nota]: `Lumen Gentium`, Nota explicativa praevia, même fichier, lignes 2317-2384.
-[^ur11]: `Unitatis Redintegratio` 11, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 399-414.
-[^na2]: `Nostra Aetate` 2, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/10-nostra-aetate_lt.md`, lignes 52-72.
-[^sc23]: `Sacrosanctum Concilium` 22-23, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 300-315.
+[^ur11]: `Unitatis Redintegratio` 11, `sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md`, lignes 399-414.
+[^na2]: `Nostra Aetate` 2, `sources/magistere/vatican2/langue-reference-latin/10-nostra-aetate_lt.md`, lignes 52-72.
+[^sc23]: `Sacrosanctum Concilium` 22-23, `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`, lignes 300-315.
 [^sc48]: `Sacrosanctum Concilium` 47-49, même fichier, lignes 551-569.
 [^sc62]: `Sacrosanctum Concilium` 62-63, même fichier, lignes 688-704.
-[^ot16]: `Optatam Totius` 16, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/08-optatam-totius_lt.md`, lignes 377-407.
-[^dh]: `Dignitatis Humanae` 1-2, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`, lignes 44-61.
-[^gs4]: `Gaudium et Spes` 4, `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 84-90.
+[^ot16]: `Optatam Totius` 16, `sources/magistere/vatican2/langue-reference-latin/08-optatam-totius_lt.md`, lignes 377-407.
+[^dh]: `Dignitatis Humanae` 1-2, `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`, lignes 44-61.
+[^gs4]: `Gaudium et Spes` 4, `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 84-90.
 [^gs44]: `Gaudium et Spes` 44, même fichier, lignes 1441-1470.

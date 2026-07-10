@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-religiosas-regularium-23-februarii-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-25-apostolic-letter-religiosas-regularium.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-25-apostolic-letter-religiosas-regularium.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-25-apostolic-letter-religiosas-regularium.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-25-apostolic-letter-religiosas-regularium.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

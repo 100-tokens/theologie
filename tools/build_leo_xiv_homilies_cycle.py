@@ -8,7 +8,7 @@ import urllib.request
 from pathlib import Path
 
 BASE = "https://www.vatican.va"
-ROOT = Path("modernisme/08-analyses-ponctuelles/leon-xiv-homelies")
+ROOT = Path("modernisme/04-analyses/ponctuelles/leon-xiv-homelies")
 INDEXES = [
     ("2026", "https://www.vatican.va/content/leo-xiv/fr/homilies/2026.index.html"),
     ("2025", "https://www.vatican.va/content/leo-xiv/fr/homilies/2025.index.html"),

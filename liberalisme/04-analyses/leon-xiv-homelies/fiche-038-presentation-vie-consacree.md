@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Présentation du Seigneur, XXXe Journée mondiale de la Vie consacrée.
 - Date : 2 février 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-38-presentation-du-seigneur-messe-xxxe-journee-mondiale-de-la-vie-consacree.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-38-presentation-du-seigneur-messe-xxxe-journee-mondiale-de-la-vie-consacree.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur vie consacrée, prophétie, liberté, mission, dignité des petits, paix et réalités éternelles.
 

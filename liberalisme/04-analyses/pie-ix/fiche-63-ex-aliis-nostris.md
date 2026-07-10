@@ -7,8 +7,8 @@
 - Date : 21 novembre 1851
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-63-encyclical-ex-aliis-nostris.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-63-encyclical-ex-aliis-nostris.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-63-encyclical-ex-aliis-nostris.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-63-encyclical-ex-aliis-nostris.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

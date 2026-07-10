@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe en suffrage du Pontife romain défunt François et des cardinaux et évêques décédés au cours de l'année.
 - Date : 3 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-55-messe-en-suffrage-du-pontife-romain-defunt-francois-et-des-cardinaux-et-eveques-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-55-messe-en-suffrage-du-pontife-romain-defunt-francois-et-des-cardinaux-et-eveques-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie funéraire sur espérance pascale, Emmaüs, résurrection, mort, pasteurs, justice et vie éternelle.
 

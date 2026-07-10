@@ -7,8 +7,8 @@
 - Date : 2 fevrier 1854
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-60-encyclical-neminem-vestrum.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-60-encyclical-neminem-vestrum.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-60-encyclical-neminem-vestrum.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-60-encyclical-neminem-vestrum.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

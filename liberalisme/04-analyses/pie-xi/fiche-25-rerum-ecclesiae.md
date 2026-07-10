@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : anglais
 - Source officielle : https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28021926_rerum-ecclesiae.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-25-rerum-ecclesiae.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-25-rerum-ecclesiae.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-25-rerum-ecclesiae.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-25-rerum-ecclesiae.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

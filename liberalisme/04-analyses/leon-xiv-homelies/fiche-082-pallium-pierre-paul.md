@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe et imposition du pallium aux nouveaux archevêques métropolitains, solennité des saints Pierre et Paul.
 - Date : 29 juin 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-82-messe-et-imposition-du-pallium-aux-nouveaux-archeveques-metropolitains-en-la-sol.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-82-messe-et-imposition-du-pallium-aux-nouveaux-archeveques-metropolitains-en-la-sol.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie ecclésiologique sur communion, diversité, dialogue œcuménique, monde, foi vivante, pallium et unité catholique.
 

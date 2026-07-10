@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à la paroisse pontificale Saint-Thomas de Villanova, Castel Gandolfo.
 - Date : 13 juillet 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-80-paroisse-pontificale-saint-thomas-de-villanova-a-castel-gandolfo-messe.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-80-paroisse-pontificale-saint-thomas-de-villanova-a-castel-gandolfo-messe.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie dominicale sur le Bon Samaritain, compassion de Dieu, pauvreté, systèmes politiques oppressifs, guerre, fraternité et amour du Christ.
 

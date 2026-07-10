@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-graves-ac-diuturnae-23-martii-1875.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-03-apostolic-letter-graves-ac-diuturnae.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-03-apostolic-letter-graves-ac-diuturnae.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-03-apostolic-letter-graves-ac-diuturnae.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-03-apostolic-letter-graves-ac-diuturnae.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

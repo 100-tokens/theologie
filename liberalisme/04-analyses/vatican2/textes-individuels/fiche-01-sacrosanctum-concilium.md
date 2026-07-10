@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : constitution *Sacrosanctum Concilium* sur la sainte liturgie, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/01-sacrosanctum-concilium.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/01-sacrosanctum-concilium_fr.md`.
 
 ## 1. Diagnostic synthetique
 

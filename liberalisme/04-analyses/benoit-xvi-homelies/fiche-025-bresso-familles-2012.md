@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, célébration eucharistique au parc de Bresso pour la VIIe Rencontre mondiale des familles.
 - Date : 3 juin 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-025-3-juin-2012-celebration-eucharistique-au-parc-de-bresso.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-025-3-juin-2012-celebration-eucharistique-au-parc-de-bresso.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Trinité, Église universelle, famille, mariage, travail, fête, société civile et critique de l'utilitarisme.
 

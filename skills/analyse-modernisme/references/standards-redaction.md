@@ -9,8 +9,8 @@ Toute fiche doit comporter un appareil critique en notes de bas de page. Les not
 ## Calibrage préalable (obligatoire)
 
 Avant de rédiger, lire intégralement DEUX fiches exemplaires du dossier :
-- `modernisme/06-analyse-vatican2/fiche-03-dei-verbum.md` — l'étalon pour un texte doctrinal court (cotation serrée sur le latin, notes 1 argumentées, tensions numérotées) ;
-- `modernisme/07-analyse-magistere-post-V2/fiche-07-amoris-laetitia.md` — l'étalon pour un texte long et disputé (cadrage de ce que le score mesure, relevés lexicaux chiffrés, verrous à décharge, borne de sévérité).
+- `modernisme/04-analyses/vatican2/fiche-03-dei-verbum.md` — l'étalon pour un texte doctrinal court (cotation serrée sur le latin, notes 1 argumentées, tensions numérotées) ;
+- `modernisme/04-analyses/magistere-post-vatican2/fiche-07-amoris-laetitia.md` — l'étalon pour un texte long et disputé (cadrage de ce que le score mesure, relevés lexicaux chiffrés, verrous à décharge, borne de sévérité).
 
 La nouvelle fiche doit soutenir la comparaison avec ces deux modèles en granularité, en loyauté (charges ET décharges) et en registre (technique, descriptif, sans polémique). Si la fiche produite est nettement plus courte ou plus vague que ces exemplaires pour un texte de poids comparable, elle est insuffisante : reprendre.
 

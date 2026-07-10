@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe de minuit, solennité de la Nativité du Seigneur.
 - Date : 24 décembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-008-24-decembre-2012-messe-de-la-nuit.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-008-24-decembre-2012-messe-de-la-nuit.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Noël sur Dieu refoulé, dignité humaine, paix, violence religieuse, monothéisme, chrétiens et musulmans au Proche-Orient.
 

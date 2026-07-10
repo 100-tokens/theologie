@@ -15,7 +15,7 @@ from urllib.parse import urljoin
 BASE = "https://www.vatican.va"
 AUTHOR = "Benoît XVI"
 AUTHOR_ASCII = "Benoit XVI"
-ROOT = Path("modernisme/08-analyses-ponctuelles/benoit-xvi-homelies")
+ROOT = Path("modernisme/04-analyses/ponctuelles/benoit-xvi-homelies")
 INDEXES = [
     (str(year), f"{BASE}/content/benedict-xvi/fr/homilies/{year}.index.html")
     for year in range(2013, 2004, -1)

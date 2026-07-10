@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Tribus circiter*, 5 avril 1906.  
 Source officielle : https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_05041906_tribus-circiter.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-10-tribus-circiter.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-10-tribus-circiter.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-10-tribus-circiter.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-10-tribus-circiter.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-10-tribus-circiter.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-10-tribus-circiter.md`.
 
 ## 1. Diagnostic synthetique
 

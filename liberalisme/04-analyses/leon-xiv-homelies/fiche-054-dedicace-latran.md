@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe en la solennité de la Dédicace de la Basilique du Latran.
 - Date : 9 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-54-messe-en-la-solennite-de-la-dedicace-de-la-basilique-du-latran.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-54-messe-en-la-solennite-de-la-dedicace-de-la-basilique-du-latran.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur liberté de culte accordée aux chrétiens, Église vivante, fondation sur le Christ, synode, liturgie et cathédrale de Rome.
 

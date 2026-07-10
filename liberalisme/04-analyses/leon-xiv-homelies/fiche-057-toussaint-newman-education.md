@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe de la Toussaint et proclamation de saint John Henry Newman comme docteur de l'Église.
 - Date : 1er novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-57-toussaint-messe-et-proclamation-de-saint-john-henry-newman-comme-docteur-de-l-eg.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-57-toussaint-messe-et-proclamation-de-saint-john-henry-newman-comme-docteur-de-l-eg.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur éducation catholique, vérité, dignité, sainteté, Newman, Béatitudes et monde éducatif.
 

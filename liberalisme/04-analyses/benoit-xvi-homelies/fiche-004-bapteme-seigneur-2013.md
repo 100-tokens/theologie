@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, fête du Baptême du Seigneur et baptême de nouveau-nés.
 - Date : 13 janvier 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-004-13-janvier-2013-fete-du-bapteme-du-seigneur.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-004-13-janvier-2013-fete-du-bapteme-du-seigneur.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sacramentelle sur baptême, péché, salut, liberté, transmission de la foi, éducation chrétienne et Église.
 

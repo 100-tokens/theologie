@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Jeudi de la Semaine Sainte, Messe de la Cène du Seigneur.
 - Date : 2 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-27-jeudi-de-la-semaine-sainte-messe-de-la-cene-du-seigneur.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-27-jeudi-de-la-semaine-sainte-messe-de-la-cene-du-seigneur.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique sur lavement des pieds, service, charité, ordre sacré et fraternité.
 

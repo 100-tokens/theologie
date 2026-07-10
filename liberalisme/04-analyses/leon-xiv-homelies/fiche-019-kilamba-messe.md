@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique en Angola, Messe à Kilamba.
 - Date : 19 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-19-voyage-apostolique-en-angola-messe-a-kilamba.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-19-voyage-apostolique-en-angola-messe-a-kilamba.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie pascale et sociale sur Emmaüs, paix, culture, superstition, reconstruction et espérance.
 

@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : anglais
 - Source officielle : https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28031937_nos-es-muy-conocida.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-03-pius-xi-nos-es-muy-conocida.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-03-pius-xi-nos-es-muy-conocida.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-03-pius-xi-nos-es-muy-conocida.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-03-pius-xi-nos-es-muy-conocida.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

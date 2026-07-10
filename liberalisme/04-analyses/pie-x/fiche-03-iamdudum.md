@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Iamdudum*, 24 mai 1911.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-03-iamdudum.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-03-iamdudum.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-03-iamdudum.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-03-iamdudum.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-03-iamdudum.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-03-iamdudum.md`.
 
 ## 1. Diagnostic synthetique
 

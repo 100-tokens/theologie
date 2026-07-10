@@ -6,9 +6,9 @@
 - Institution : Concile Vatican II, promulgue par Paul VI
 - Date : 21 novembre 1964
 - Genre : decret sur l'oecumenisme
-- Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/05-unitatis-redintegratio.md`
-- Extraits : `modernisme/06-analyse-vatican2/textes-sources/extraits-unitatis-redintegratio.md`
-- Fiche modernisme locale : `modernisme/06-analyse-vatican2/fiche-10-unitatis-redintegratio.md`
+- Source locale : `sources/magistere/vatican2/traduction-travail-fr/05-unitatis-redintegratio_fr.md`
+- Extraits : `modernisme/04-analyses/vatican2/textes-sources/extraits-unitatis-redintegratio.md`
+- Fiche modernisme locale : `modernisme/04-analyses/vatican2/fiche-10-unitatis-redintegratio.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Grille L1-L12

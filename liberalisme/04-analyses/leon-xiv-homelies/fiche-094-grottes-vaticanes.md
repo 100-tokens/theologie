@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe dans les grottes vaticanes.
 - Date : 11 mai 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-94-messe-dans-les-grottes-vaticanes.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-94-messe-dans-les-grottes-vaticanes.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie brève sur Bon Pasteur, vocations, mission universelle, écoute, dialogue, annonce de l'Évangile et service du peuple.
 

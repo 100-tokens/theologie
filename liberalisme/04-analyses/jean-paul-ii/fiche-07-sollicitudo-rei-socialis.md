@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Sollicitudo rei socialis*, 30 decembre 1987.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-07-sollicitudo-rei-socialis.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-sollicitudo-rei-socialis.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-30121987_sollicitudo-rei-socialis.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-07-sollicitudo-rei-socialis.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-sollicitudo-rei-socialis.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-30121987_sollicitudo-rei-socialis.md`.
 
 ## 1. Diagnostic synthetique
 

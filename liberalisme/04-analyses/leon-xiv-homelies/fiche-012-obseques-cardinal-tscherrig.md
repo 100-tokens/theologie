@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie pour les obsèques du cardinal Paul Emil Tscherrig.
 - Date : 15 mai 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-12-chapelle-papale-pour-les-obseques-du-cardinal-paul-emil-tscherrig.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-12-chapelle-papale-pour-les-obseques-du-cardinal-paul-emil-tscherrig.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie funèbre sur service diplomatique pontifical, espérance et mission de l'Église.
 

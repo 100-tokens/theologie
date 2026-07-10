@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Pieni l'animo*, 28 juillet 1906.  
 Source officielle : https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_28071906_pieni-l-animo.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-09-pieni-l-animo.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-09-pieni-l-animo.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-09-pieni-l-animo.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-09-pieni-l-animo.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-09-pieni-l-animo.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-09-pieni-l-animo.md`.
 
 ## 1. Diagnostic synthetique
 

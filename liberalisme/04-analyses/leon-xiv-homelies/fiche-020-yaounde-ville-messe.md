@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique au Cameroun, Messe à l'aéroport de Yaoundé-Ville.
 - Date : 18 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-20-voyage-apostolique-au-cameroun-messe-a-l-aeroport-de-yaounde-ville.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-20-voyage-apostolique-au-cameroun-messe-a-l-aeroport-de-yaounde-ville.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sociale et ecclésiale sur paix, solidarité, institutions, pauvres et bien commun.
 

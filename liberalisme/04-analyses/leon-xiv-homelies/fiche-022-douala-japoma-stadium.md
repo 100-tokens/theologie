@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, voyage apostolique au Cameroun, Messe au Japoma Stadium.
 - Date : 17 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-22-voyage-apostolique-au-cameroun-messe-au-japoma-stadium.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-22-voyage-apostolique-au-cameroun-messe-au-japoma-stadium.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie eucharistique et sociale sur faim, partage, justice, liberté, dignité et évangélisation.
 

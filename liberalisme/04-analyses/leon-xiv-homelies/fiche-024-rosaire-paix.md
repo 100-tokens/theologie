@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Paroles improvisées et réflexion lors de la veillée de prière du Rosaire pour invoquer la paix.
 - Date : 11 avril 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-24-priere-du-rosaire-pour-invoquer-la-paix.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-24-priere-du-rosaire-pour-invoquer-la-paix.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : veillée de prière mariale pour la paix, avec forte portée sociale et internationale.
 

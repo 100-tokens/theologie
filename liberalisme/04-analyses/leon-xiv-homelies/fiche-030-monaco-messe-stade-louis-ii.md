@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Voyage apostolique en Principauté de Monaco, Messe au Stade Louis II.
 - Date : 28 mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-30-voyage-apostolique-en-principaute-de-monaco-messe-au-stade-louis-ii.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-30-voyage-apostolique-en-principaute-de-monaco-messe-au-stade-louis-ii.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur Lazare, calcul politique, idolâtries, miséricorde, paix, vie humaine et mission de l'Église.
 

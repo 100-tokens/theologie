@@ -7,8 +7,8 @@
 - Date : 21 mars 1853
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-61-encyclical-inter-multiplices.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-61-encyclical-inter-multiplices.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-61-encyclical-inter-multiplices.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-61-encyclical-inter-multiplices.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/enciclica-maximae-quidem-18-agosto-1864.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-35-encyclical-maximae-quidem.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-35-encyclical-maximae-quidem.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-35-encyclical-maximae-quidem.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-35-encyclical-maximae-quidem.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

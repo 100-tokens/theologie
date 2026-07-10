@@ -7,8 +7,8 @@
 - Date : 3 mai 1858
 - Genre : encyclique
 - Langue analysee : italien
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-54-encyclical-amantissimi-redemptoris.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-54-encyclical-amantissimi-redemptoris.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-54-encyclical-amantissimi-redemptoris.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-54-encyclical-amantissimi-redemptoris.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

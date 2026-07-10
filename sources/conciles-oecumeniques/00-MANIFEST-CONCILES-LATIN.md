@@ -38,7 +38,7 @@ Statut : corpus de travail latin. Pour les premiers conciles, le grec demeure so
 - Distinguer nouveaute lexicale, semantique, doctrinale, pastorale et disciplinaire.
 - Citer le fichier local et, si necessaire, revenir au fichier brut DCO.
 - Pour les conciles grecs, noter que le latin est une traduction ou tradition latine de controle, non toujours l'original.
-- Pour Vatican II, utiliser d'abord `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/`.
+- Pour Vatican II, utiliser d'abord `sources/magistere/vatican2/langue-reference-latin/`.
 
 ## Documents recuperes
 
@@ -80,40 +80,40 @@ Statut : corpus de travail latin. Pour les premiers conciles, le grec demeure so
 | 1545-1563- Concilium Tridentinum | Sacrosanctum Concilium Tridentinum | LT | sources/conciles-oecumeniques/latin-text/1545-1563-concilium-tridentinum/1781-1781_AA_VV_Sacrosanctum_Concilium_Tridentinum_LT.txt | sources/conciles-oecumeniques/raw-dco/1545-1563-concilium-tridentinum/1781-1781_AA_VV_Sacrosanctum_Concilium_Tridentinum_LT.pdf | 7fb414ce577b6dec | ok |
 | 1869-1870- Concilium Vaticanum I | 01 Sessio Prima | LT | sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.txt | sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.doc | ca117c3b79917355 | ok |
 | 1869-1870- Concilium Vaticanum I | 02 Schema de Doctrina Catholica | LT | sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_02_Schema_de_Doctrina_Catholica_LT.txt | sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_02_Schema_de_Doctrina_Catholica_LT.doc | 8f123cf0dd1a7be3 | ok |
-| 1962-1965- Concilium Vaticanum II | 01-sacrosanctum-concilium_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md |  | e2e6b97d263be25d | ok |
-| 1962-1965- Concilium Vaticanum II | 02-inter-mirifica_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/02-inter-mirifica_lt.md |  | b689fdf391e266c1 | ok |
-| 1962-1965- Concilium Vaticanum II | 03-lumen-gentium_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md |  | 4b08a90ae70eb3c4 | ok |
-| 1962-1965- Concilium Vaticanum II | 04-orientalium-ecclesiarum_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/04-orientalium-ecclesiarum_lt.md |  | 68081683df190879 | ok |
-| 1962-1965- Concilium Vaticanum II | 05-unitatis-redintegratio_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md |  | 6950aecd5decf8ab | ok |
-| 1962-1965- Concilium Vaticanum II | 06-christus-dominus_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/06-christus-dominus_lt.md |  | 24bb341342968301 | ok |
-| 1962-1965- Concilium Vaticanum II | 07-perfectae-caritatis_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/07-perfectae-caritatis_lt.md |  | a9d1342f951b526c | ok |
-| 1962-1965- Concilium Vaticanum II | 08-optatam-totius_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/08-optatam-totius_lt.md |  | ee3246644eb1fbc6 | ok |
-| 1962-1965- Concilium Vaticanum II | 09-gravissimum-educationis_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/09-gravissimum-educationis_lt.md |  | 0125fbab3680502f | ok |
-| 1962-1965- Concilium Vaticanum II | 10-nostra-aetate_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/10-nostra-aetate_lt.md |  | e55e48a9e988bf10 | ok |
-| 1962-1965- Concilium Vaticanum II | 11-dei-verbum_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md |  | dc94a2495dbb71b5 | ok |
-| 1962-1965- Concilium Vaticanum II | 12-apostolicam-actuositatem_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/12-apostolicam-actuositatem_lt.md |  | 6342951a56dcecea | ok |
-| 1962-1965- Concilium Vaticanum II | 13-dignitatis-humanae_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md |  | b2cf7dd8c2ea79c4 | ok |
-| 1962-1965- Concilium Vaticanum II | 14-ad-gentes_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/14-ad-gentes_lt.md |  | 45487e8187b626d6 | ok |
-| 1962-1965- Concilium Vaticanum II | 15-presbyterorum-ordinis_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/15-presbyterorum-ordinis_lt.md |  | b346df64b299e247 | ok |
-| 1962-1965- Concilium Vaticanum II | 16-gaudium-et-spes_lt | LA | modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md |  | f43aa8ddb319668a | ok |
+| 1962-1965- Concilium Vaticanum II | 01-sacrosanctum-concilium_lt | LA | sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md |  | e2e6b97d263be25d | ok |
+| 1962-1965- Concilium Vaticanum II | 02-inter-mirifica_lt | LA | sources/magistere/vatican2/langue-reference-latin/02-inter-mirifica_lt.md |  | b689fdf391e266c1 | ok |
+| 1962-1965- Concilium Vaticanum II | 03-lumen-gentium_lt | LA | sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md |  | 4b08a90ae70eb3c4 | ok |
+| 1962-1965- Concilium Vaticanum II | 04-orientalium-ecclesiarum_lt | LA | sources/magistere/vatican2/langue-reference-latin/04-orientalium-ecclesiarum_lt.md |  | 68081683df190879 | ok |
+| 1962-1965- Concilium Vaticanum II | 05-unitatis-redintegratio_lt | LA | sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md |  | 6950aecd5decf8ab | ok |
+| 1962-1965- Concilium Vaticanum II | 06-christus-dominus_lt | LA | sources/magistere/vatican2/langue-reference-latin/06-christus-dominus_lt.md |  | 24bb341342968301 | ok |
+| 1962-1965- Concilium Vaticanum II | 07-perfectae-caritatis_lt | LA | sources/magistere/vatican2/langue-reference-latin/07-perfectae-caritatis_lt.md |  | a9d1342f951b526c | ok |
+| 1962-1965- Concilium Vaticanum II | 08-optatam-totius_lt | LA | sources/magistere/vatican2/langue-reference-latin/08-optatam-totius_lt.md |  | ee3246644eb1fbc6 | ok |
+| 1962-1965- Concilium Vaticanum II | 09-gravissimum-educationis_lt | LA | sources/magistere/vatican2/langue-reference-latin/09-gravissimum-educationis_lt.md |  | 0125fbab3680502f | ok |
+| 1962-1965- Concilium Vaticanum II | 10-nostra-aetate_lt | LA | sources/magistere/vatican2/langue-reference-latin/10-nostra-aetate_lt.md |  | e55e48a9e988bf10 | ok |
+| 1962-1965- Concilium Vaticanum II | 11-dei-verbum_lt | LA | sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md |  | dc94a2495dbb71b5 | ok |
+| 1962-1965- Concilium Vaticanum II | 12-apostolicam-actuositatem_lt | LA | sources/magistere/vatican2/langue-reference-latin/12-apostolicam-actuositatem_lt.md |  | 6342951a56dcecea | ok |
+| 1962-1965- Concilium Vaticanum II | 13-dignitatis-humanae_lt | LA | sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md |  | b2cf7dd8c2ea79c4 | ok |
+| 1962-1965- Concilium Vaticanum II | 14-ad-gentes_lt | LA | sources/magistere/vatican2/langue-reference-latin/14-ad-gentes_lt.md |  | 45487e8187b626d6 | ok |
+| 1962-1965- Concilium Vaticanum II | 15-presbyterorum-ordinis_lt | LA | sources/magistere/vatican2/langue-reference-latin/15-presbyterorum-ordinis_lt.md |  | b346df64b299e247 | ok |
+| 1962-1965- Concilium Vaticanum II | 16-gaudium-et-spes_lt | LA | sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md |  | f43aa8ddb319668a | ok |
 
 Note (2026-07-10) - 1215-1215- Concilium Lateranum IIII : les entrees `Documenta` et `Documenta (Altera Lectio)` portent le meme SHA256 (`00238a9b259f8058`). Controle local par `shasum -a 256` : les deux fichiers bruts PDF sont identiques octet a octet, ainsi que leurs deux textes extraits (`latin-text`). L'`Altera Lectio` de DCO est donc un doublon de contenu, conserve pour fidelite a l'index DCO. Le troisieme document (`1215-1215_Concilium_Lateranum_IIII_Documenta_LT.doc`, SHA256 `68846bc379b8aa5f`) est distinct.
 
 ## Vatican II officiel deja local
 
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/01-sacrosanctum-concilium_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/02-inter-mirifica_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/03-lumen-gentium_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/04-orientalium-ecclesiarum_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/05-unitatis-redintegratio_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/06-christus-dominus_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/07-perfectae-caritatis_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/08-optatam-totius_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/09-gravissimum-educationis_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/10-nostra-aetate_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/11-dei-verbum_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/12-apostolicam-actuositatem_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/14-ad-gentes_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/15-presbyterorum-ordinis_lt.md`
-- `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/16-gaudium-et-spes_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/02-inter-mirifica_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/04-orientalium-ecclesiarum_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/05-unitatis-redintegratio_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/06-christus-dominus_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/07-perfectae-caritatis_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/08-optatam-totius_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/09-gravissimum-educationis_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/10-nostra-aetate_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/12-apostolicam-actuositatem_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/14-ad-gentes_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/15-presbyterorum-ordinis_lt.md`
+- `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`

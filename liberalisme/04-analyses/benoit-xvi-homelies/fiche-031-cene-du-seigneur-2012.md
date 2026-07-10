@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-031-5-avril-2012-messe-in-cena-domini.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-031-5-avril-2012-messe-in-cena-domini.md`
 - Occasion : messe de la Cene du Seigneur
 - Date : 5 avril 2012
 - Statut : homelie pontificale

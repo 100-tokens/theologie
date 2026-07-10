@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie lors de la célébration de l'Heure du milieu du jour, rencontre avec la communauté catholique en la cathédrale de l'Immaculée Conception.
 - Date : 28 mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-31-voyage-apostolique-en-principaute-de-monaco-rencontre-avec-la-communaute-catholi.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-31-voyage-apostolique-en-principaute-de-monaco-rencontre-avec-la-communaute-catholi.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie à une communauté catholique, sur le Christ avocat, communion, défense de l'homme, évangélisation, sécularisme et société.
 

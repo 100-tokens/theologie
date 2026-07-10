@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Jubilé des bureaux institutionnels des cérémonies.
 - Date : 25 octobre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-61-sainte-messe-jubile-des-bureaux-institutionnels-des-ceremonies.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-61-sainte-messe-jubile-des-bureaux-institutionnels-des-ceremonies.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie en italien sur espérance, conversion, État, Constitution italienne, institutions, bien commun, politique, justice et valeurs spirituelles.
 

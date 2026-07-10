@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : constitution dogmatique *Lumen gentium* sur l'Eglise, Vatican II.  
-Source locale : `modernisme/06-analyse-vatican2/textes-sources/textes-integraux/03-lumen-gentium.md`.
+Source locale : `sources/magistere/vatican2/traduction-travail-fr/03-lumen-gentium_fr.md`.
 
 ## 1. Diagnostic synthetique
 

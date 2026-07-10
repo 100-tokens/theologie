@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe, bénédiction et imposition des Cendres.
 - Date : 13 février 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-001-13-fevrier-2013-procession-penitentielle-messe-benediction-et-imposition-des-cendres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-001-13-fevrier-2013-procession-penitentielle-messe-benediction-et-imposition-des-cendres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de Carême sur conversion, Église, scandales, unité, témoignage, Croix, Parole et grâce.
 

@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Vehementer nos*, 11 fevrier 1906.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-11-vehementer-nos.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-11-vehementer-nos.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-11-vehementer-nos.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-11-vehementer-nos.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-11-vehementer-nos.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-11-vehementer-nos.md`.
 
 ## 1. Diagnostic synthetique
 

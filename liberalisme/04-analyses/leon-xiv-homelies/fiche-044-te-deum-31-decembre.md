@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, premières Vêpres de Marie Mère de Dieu et Te Deum d'action de grâce pour l'année écoulée.
 - Date : 31 décembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-44-marie-mere-de-dieu-celebration-des-premieres-vepres-et-te-deum-d-action-de-grace.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-44-marie-mere-de-dieu-celebration-des-premieres-vepres-et-te-deum-d-action-de-grace.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de fin d'année sur dessein de Dieu, histoire, Rome, Jubilé, paix, pauvres, migrants et famille humaine.
 

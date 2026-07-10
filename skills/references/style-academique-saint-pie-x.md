@@ -39,7 +39,7 @@ Format recommande :
 ```markdown
 La declaration `Dignitatis humanae` definit la liberte religieuse comme une immunite de coercition dans la societe civile.[^1]
 
-[^1]: Concile Vatican II, declaration `Dignitatis humanae`, paragraphe 2, latin : `modernisme/06-analyse-vatican2/textes-sources/langue-reference-latin/13-dignitatis-humanae_lt.md`; traduction francaise de travail : `modernisme/06-analyse-vatican2/textes-sources/traduction-travail-fr/13-dignitatis-humanae_fr.md`.
+[^1]: Concile Vatican II, declaration `Dignitatis humanae`, paragraphe 2, latin : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`; traduction francaise de travail : `sources/magistere/vatican2/traduction-travail-fr/13-dignitatis-humanae_fr.md`.
 ```
 
 Pour une source normative locale :

@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe et remise de l'Exhortation apostolique post-synodale pour le Moyen-Orient.
 - Date : 16 septembre 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-019-16-septembre-2012-messe-et-remise-de-lexhortation-apostolique-post-synodale-pour-le-moyen-.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-019-16-septembre-2012-messe-et-remise-de-lexhortation-apostolique-post-synodale-pour-le-moyen-.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie au Liban sur identité de Jésus, service, justice, paix, dignité, autorités civiles et responsables d'autres traditions religieuses.
 

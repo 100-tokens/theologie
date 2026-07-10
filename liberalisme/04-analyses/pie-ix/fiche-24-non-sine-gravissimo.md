@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-non-sine-gravissimo-24-februarii-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-24-apostolic-letter-non-sine-gravissimo.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-24-apostolic-letter-non-sine-gravissimo.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-24-apostolic-letter-non-sine-gravissimo.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-24-apostolic-letter-non-sine-gravissimo.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

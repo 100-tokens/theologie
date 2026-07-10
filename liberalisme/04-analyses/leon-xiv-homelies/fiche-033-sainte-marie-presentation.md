@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à la paroisse Sainte-Marie de la Présentation.
 - Date : 8 mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-33-visite-pastorale-a-la-paroisse-sainte-marie-de-la-presentation.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-33-visite-pastorale-a-la-paroisse-sainte-marie-de-la-presentation.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur la Samaritaine, baptême, conversion, marginalité, conscience, Eucharistie et évangélisation.
 

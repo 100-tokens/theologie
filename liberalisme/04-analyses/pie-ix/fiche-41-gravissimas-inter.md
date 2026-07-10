@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-gravissimas-inter-11-decembris-1862.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-41-apostolic-letter-gravissimas-inter.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-41-apostolic-letter-gravissimas-inter.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-41-apostolic-letter-gravissimas-inter.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-41-apostolic-letter-gravissimas-inter.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

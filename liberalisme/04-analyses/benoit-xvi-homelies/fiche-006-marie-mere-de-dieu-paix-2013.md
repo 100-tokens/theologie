@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe en la solennité de Sainte Marie Mère de Dieu, XLVIe Journée mondiale de la paix.
 - Date : 1er janvier 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-006-1er-janvier-2013-solennite-de-sainte-marie-mere-de-dieu.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-006-1er-janvier-2013-solennite-de-sainte-marie-mere-de-dieu.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie liturgique sur paix, don de Dieu, dignité humaine, justice, critique de l'égoïsme et Christ Prince de la paix.
 

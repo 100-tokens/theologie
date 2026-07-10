@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe en la solennité de l'Assomption de la Bienheureuse Vierge Marie.
 - Date : 15 août 2012.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-021-15-aout-2012-solennite-de-l-assomption-de-la-bienheureuse-vierge-marie-messe-en-l-eglise-p.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-021-15-aout-2012-solennite-de-l-assomption-de-la-bienheureuse-vierge-marie-messe-en-l-eglise-p.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie dogmatique et mariale sur Assomption, foi, présence de Dieu, espérance et monde meilleur.
 

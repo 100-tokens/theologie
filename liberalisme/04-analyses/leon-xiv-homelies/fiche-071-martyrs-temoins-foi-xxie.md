@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Commémoration des martyrs et des témoins de la foi du XXIe siècle.
 - Date : 14 septembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-71-commemoration-des-martyrs-et-des-temoins-de-la-foi-du-xxie-siecle.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-71-commemoration-des-martyrs-et-des-temoins-de-la-foi-du-xxie-siecle.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie œcuménique sur martyrs, témoins de la foi, liberté religieuse, justice, paix, Évangile et Croix.
 

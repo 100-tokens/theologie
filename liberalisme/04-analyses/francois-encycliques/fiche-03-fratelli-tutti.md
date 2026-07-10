@@ -7,8 +7,8 @@
 - Date : 3 octobre 2020
 - Genre : encyclique sociale sur la fraternite et l'amitie sociale
 - Source officielle : https://www.vatican.va/content/francesco/fr/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
-- Source locale modernisme : `modernisme/07-analyse-magistere-post-V2/fiche-08-fratelli-tutti.md`
-- Extraits locaux : `modernisme/07-analyse-magistere-post-V2/textes-sources/extraits-fratelli-tutti.md`
+- Source locale modernisme : `modernisme/04-analyses/magistere-post-vatican2/fiche-08-fratelli-tutti.md`
+- Extraits locaux : `modernisme/04-analyses/magistere-post-vatican2/textes-sources/extraits-fratelli-tutti.md`
 - Statut : post-Vatican II ; double colonne A/B.
 
 ## 2. Cadrage

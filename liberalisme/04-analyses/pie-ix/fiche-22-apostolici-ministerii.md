@@ -8,8 +8,8 @@
 - Genre : lettre apostolique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-apostolici-ministerii-5-aprilis-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-22-apostolic-letter-apostolici-ministerii.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-22-apostolic-letter-apostolici-ministerii.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-22-apostolic-letter-apostolici-ministerii.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-22-apostolic-letter-apostolici-ministerii.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

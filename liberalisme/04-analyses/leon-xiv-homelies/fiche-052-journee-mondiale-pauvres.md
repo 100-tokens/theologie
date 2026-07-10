@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe à l'occasion de la IXe Journée mondiale des pauvres et Jubilé des pauvres.
 - Date : 16 novembre 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-52-messe-a-l-occasion-de-la-journee-mondiale-des-pauvres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-52-messe-a-l-occasion-de-la-journee-mondiale-des-pauvres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sociale et eschatologique sur pauvres, Royaume, justice, migration, chefs d'État, charité et espérance chrétienne.
 

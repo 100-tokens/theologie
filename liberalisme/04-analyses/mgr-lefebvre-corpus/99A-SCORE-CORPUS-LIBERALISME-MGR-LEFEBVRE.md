@@ -1,6 +1,6 @@
 # Score corpus liberalisme - Mgr Marcel Lefebvre
 
-Source principale : `modernisme/08-analyses-ponctuelles/mgr-lefebvre-corpus/99A-ANALYSE-CORPUS-MGR-LEFEBVRE.md`.
+Source principale : `modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/99A-ANALYSE-CORPUS-MGR-LEFEBVRE.md`.
 
 Corpus : quatre ebooks publics de Mgr Marcel Lefebvre recuperes depuis La Porte Latine et convertis en Markdown :
 
@@ -9,7 +9,7 @@ Corpus : quatre ebooks publics de Mgr Marcel Lefebvre recuperes depuis La Porte 
 - *Lettre ouverte aux catholiques perplexes*
 - *La Saintete sacerdotale*
 
-Manifest : `modernisme/08-analyses-ponctuelles/mgr-lefebvre-corpus/00-MANIFEST-SOURCES.md`.
+Manifest : `modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/00-MANIFEST-SOURCES.md`.
 
 ## Resultat
 

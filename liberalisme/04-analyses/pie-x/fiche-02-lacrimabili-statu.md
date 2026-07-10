@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Pie X, encyclique *Lacrimabili statu*, 7 juin 1912.  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-02-lacrimabili-statu.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-02-lacrimabili-statu.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-02-lacrimabili-statu.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-02-lacrimabili-statu.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-02-lacrimabili-statu.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-02-lacrimabili-statu.md`.
 
 ## 1. Diagnostic synthetique
 

@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : anglais
 - Source officielle : https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-xi/textes-sources/texte-integral-30-rerum-omnium-perturbationem.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-xi/fiche-30-rerum-omnium-perturbationem.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-xi/textes-sources/texte-integral-30-rerum-omnium-perturbationem.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-xi/fiche-30-rerum-omnium-perturbationem.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

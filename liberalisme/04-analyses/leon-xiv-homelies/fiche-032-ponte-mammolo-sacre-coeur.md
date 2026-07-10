@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, visite pastorale à la paroisse du Sacré-Cœur de Jésus à Ponte Mammolo.
 - Date : 15 mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-32-visite-pastorale-a-la-paroisse-du-sacre-coeur-de-jesus-a-ponte-mammolo.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-32-visite-pastorale-a-la-paroisse-du-sacre-coeur-de-jesus-a-ponte-mammolo.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie paroissiale sur l'aveugle-né, lumière du Christ, guerre, pauvreté, migrants, charité et vie sacramentelle.
 

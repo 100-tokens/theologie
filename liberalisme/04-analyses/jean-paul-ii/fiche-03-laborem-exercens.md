@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Laborem exercens*, 14 septembre 1981.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-03-laborem-exercens.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-laborem-exercens.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-14091981_laborem-exercens.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-03-laborem-exercens.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-laborem-exercens.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-14091981_laborem-exercens.md`.
 
 ## 1. Diagnostic synthetique
 

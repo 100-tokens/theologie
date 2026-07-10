@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, secondes vêpres de la Conversion de saint Paul, LIXe Semaine de prière pour l'unité des chrétiens.
 - Date : 25 janvier 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-39-conversion-de-saint-paul-apotre-celebration-des-secondes-vepres.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-39-conversion-de-saint-paul-apotre-celebration-des-secondes-vepres.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie œcuménique sur saint Paul, Nicée, unité chrétienne, synodalité œcuménique et témoignage commun de l'Évangile.
 

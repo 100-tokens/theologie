@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Slavorum apostoli*, 2 juin 1985.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-04-slavorum-apostoli.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-slavorum-apostoli.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-19850602_slavorum-apostoli.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-04-slavorum-apostoli.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-slavorum-apostoli.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-19850602_slavorum-apostoli.md`.
 
 ## 1. Diagnostic synthetique
 

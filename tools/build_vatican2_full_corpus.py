@@ -7,10 +7,13 @@ import urllib.request
 from html import unescape
 from pathlib import Path
 
-ROOT = Path("modernisme/06-analyse-vatican2")
-SRC = ROOT / "textes-sources"
-HTML = SRC / "html-vatican-va"
-FULL = SRC / "textes-integraux"
+# NOTE MIGRATION 2026-07-10 : le corpus source Vatican II vit desormais sous
+# sources/magistere/vatican2/ (ADR-0003). Les fichiers francais portent le suffixe _fr.
+# Ce script de construction (one-shot, deja execute) a ete repointe en consequence.
+ROOT = Path("modernisme/04-analyses/vatican2")
+SRC = Path("sources/magistere/vatican2")
+HTML = SRC / "html-vatican-va-fr"
+FULL = SRC / "traduction-travail-fr"
 
 DOCS = [
     ("01", "SC", "Sacrosanctum Concilium", "const", "19631204", "sacrosanctum-concilium", "Constitution sur la liturgie"),

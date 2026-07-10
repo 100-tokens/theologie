@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-032-5-avril-2012-messe-chrismale.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-032-5-avril-2012-messe-chrismale.md`
 - Occasion : messe chrismale
 - Date : 5 avril 2012
 - Statut : homelie pontificale

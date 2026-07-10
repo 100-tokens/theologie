@@ -8,8 +8,8 @@
 - Genre : constitution dogmatique sur la foi catholique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-21-dogmatic-constitution-dei-filius.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-21-dogmatic-constitution-dei-filius.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-21-dogmatic-constitution-dei-filius.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-21-dogmatic-constitution-dei-filius.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

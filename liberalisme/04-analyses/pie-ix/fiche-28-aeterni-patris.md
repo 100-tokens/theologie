@@ -8,8 +8,8 @@
 - Genre : lettre apostolique de convocation du Concile Vatican I
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/litterae-apostolicae-aeterni-patris-29-iunii-1868.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-28-apostolic-letter-aeterni-patris.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-28-apostolic-letter-aeterni-patris.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-28-apostolic-letter-aeterni-patris.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-28-apostolic-letter-aeterni-patris.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

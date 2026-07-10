@@ -3,7 +3,7 @@
 Date d'analyse : 2026-07-08  
 Texte : Pie X, motu proprio *Praestantia Scripturae*, 18 novembre 1907.  
 Source officielle : https://www.vatican.va/content/pius-x/la/motu_proprio/documents/hf_p-x_motu-proprio_19071118_praestantia-scripturae.html  
-Source locale : `modernisme/08-analyses-ponctuelles/pie-x/fiche-17-praestantia-scripturae.md`, `modernisme/08-analyses-ponctuelles/pie-x/extraits/extraits-17-praestantia-scripturae.md`, `modernisme/08-analyses-ponctuelles/pie-x/textes-sources/texte-integral-17-praestantia-scripturae.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/pie-x/fiche-17-praestantia-scripturae.md`, `modernisme/04-analyses/ponctuelles/pie-x/extraits/extraits-17-praestantia-scripturae.md`, `modernisme/04-analyses/ponctuelles/pie-x/textes-sources/texte-integral-17-praestantia-scripturae.md`.
 
 ## 1. Diagnostic synthetique
 

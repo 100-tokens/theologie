@@ -8,8 +8,8 @@
 - Genre : allocution
 - Langue analysee : italien
 - Source officielle : https://www.vatican.va/content/pius-ix/it/documents/allocuzione-non-semel-29-aprile-1848.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-71-address-non-semel.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-71-address-non-semel.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-71-address-non-semel.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-71-address-non-semel.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

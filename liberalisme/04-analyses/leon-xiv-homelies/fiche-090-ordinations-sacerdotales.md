@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Messe avec ordinations sacerdotales.
 - Date : 31 mai 2025.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-90-messe-avec-ordinations-sacerdotales.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-90-messe-avec-ordinations-sacerdotales.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sacerdotale sur Peuple de Dieu, mission, monde réel, création blessée, réconciliation, liberté, sacerdoce commun et Christ.
 

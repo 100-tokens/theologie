@@ -2,7 +2,7 @@
 
 Date d'analyse : 2026-07-08  
 Texte : Jean-Paul II, encyclique *Redemptor hominis*, 4 mars 1979.  
-Source locale : `modernisme/08-analyses-ponctuelles/jean-paul-ii/fiche-01-redemptor-hominis.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/extraits-redemptor-hominis.md`, `modernisme/08-analyses-ponctuelles/jean-paul-ii/textes-sources/texte-integral-04031979_redemptor-hominis.md`.
+Source locale : `modernisme/04-analyses/ponctuelles/jean-paul-ii/fiche-01-redemptor-hominis.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/extraits-redemptor-hominis.md`, `modernisme/04-analyses/ponctuelles/jean-paul-ii/textes-sources/texte-integral-04031979_redemptor-hominis.md`.
 
 ## 1. Diagnostic synthetique
 

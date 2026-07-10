@@ -5,7 +5,7 @@
 - Auteur : Benoît XVI.
 - Texte : Homélie, Messe avec les instituts de vie consacrée et sociétés de vie apostolique.
 - Date : 2 février 2013.
-- Source locale : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-002-2-fevrier-2013-messe-en-la-fete-de-la-presentation-du-seigneur-xviie-journee-de-la-vie-con.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-002-2-fevrier-2013-messe-en-la-fete-de-la-presentation-du-seigneur-xviie-journee-de-la-vie-con.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie sur vie consacrée, Temple, sacrifice, Croix, lumière du Christ, faiblesse, mission de l'Église et Parole de vérité.
 

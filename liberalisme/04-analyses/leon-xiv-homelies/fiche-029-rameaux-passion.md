@@ -5,7 +5,7 @@
 - Auteur : Léon XIV.
 - Texte : Homélie, Dimanche des Rameaux, Passion du Seigneur.
 - Date : 29 mars 2026.
-- Source locale : `modernisme/08-analyses-ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-29-dimanche-des-rameaux-passion-du-seigneur-commemoration-de-l-entree-du-seigneur-a.md`.
+- Source locale : `modernisme/04-analyses/ponctuelles/leon-xiv-homelies/textes-sources/texte-integral-29-dimanche-des-rameaux-passion-du-seigneur-commemoration-de-l-entree-du-seigneur-a.md`.
 - Statut : post-Vatican II ; double colonne A/B.
 - Genre : homélie de la Passion sur Jésus Roi de la paix, refus de la guerre, victimes et prière mariale.
 

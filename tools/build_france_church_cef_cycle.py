@@ -7,7 +7,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("modernisme/08-analyses-ponctuelles/eglise-france-cef")
+ROOT = Path("modernisme/04-analyses/ponctuelles/eglise-france-cef")
 INDEX = "https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/"
 PAGES = 31
 

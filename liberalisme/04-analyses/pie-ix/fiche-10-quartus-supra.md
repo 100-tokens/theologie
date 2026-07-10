@@ -8,8 +8,8 @@
 - Genre : encyclique
 - Langue analysee : latin
 - Source officielle : https://www.vatican.va/content/pius-ix/la/documents/enciclica-quartus-supra-6-gennaio-1873.html
-- Source locale : `modernisme/08-analyses-ponctuelles/pie-ix/textes-sources/texte-integral-10-encyclical-quartus-supra.md`
-- Fiche modernisme locale : `modernisme/08-analyses-ponctuelles/pie-ix/fiche-10-encyclical-quartus-supra.md`
+- Source locale : `modernisme/04-analyses/ponctuelles/pie-ix/textes-sources/texte-integral-10-encyclical-quartus-supra.md`
+- Fiche modernisme locale : `modernisme/04-analyses/ponctuelles/pie-ix/fiche-10-encyclical-quartus-supra.md`
 - Statut : pre-Vatican II ; colonne unique.
 
 ## 2. Cadrage

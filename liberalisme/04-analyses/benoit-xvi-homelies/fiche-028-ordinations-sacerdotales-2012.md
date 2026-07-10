@@ -3,7 +3,7 @@
 ## Identification
 
 - Corpus : Benoit XVI, homelies
-- Texte source : `modernisme/08-analyses-ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-028-29-avril-2012-messe-avec-ordinations-sacerdotales.md`
+- Texte source : `modernisme/04-analyses/ponctuelles/benoit-xvi-homelies/textes-sources/texte-integral-028-29-avril-2012-messe-avec-ordinations-sacerdotales.md`
 - Occasion : messe avec ordinations sacerdotales
 - Date : 29 avril 2012
 - Statut : homelie pontificale
