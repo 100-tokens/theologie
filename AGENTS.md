@@ -75,7 +75,7 @@ Pour Vatican II, utiliser en priorite les fichiers deja constitues :
 - `sources/magistere/vatican2/LANGUES-REFERENCE-VATICAN2.md`
 - `sources/magistere/vatican2/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md`
 - `modernisme/04-analyses/vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md`
-- `liberalisme/04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md`
+- `liberalisme/04-analyses/vatican2/99F-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-v3.md`
 - `skills/references/corpus-conciliaire-pre-vatican2.md`
 
 Regle speciale : aucune affirmation de nouveaute conciliaire ne doit etre definitive tant que le corpus des 20 conciles pre-Vatican II n'est pas present localement ou controle dans une edition critique de reference.

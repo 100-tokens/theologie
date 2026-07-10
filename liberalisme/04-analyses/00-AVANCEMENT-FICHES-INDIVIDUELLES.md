@@ -138,7 +138,7 @@ Fiche corpus associee :
 
 | Corpus | Fiche | Statut |
 |---|---|---|
-| Vatican II | `vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md` | Score corpus V2 avec controle conciliaire latin pre-Vatican II ; 16 fiches individuelles produites sur 16 |
+| Vatican II | `vatican2/99F-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-v3.md` | Version courante (2026-07-10) : 16 fiches v3 sous protocole uniformise, sources normatives locales ; V2 (99E + textes-individuels/) conservee pour l'audit trail |
 | Magistere post-Vatican II, lot general | `post-v2-general/` + `francois-encycliques/` | 9 fiches individuelles produites sur 9 |
 | Encycliques de Francois | `francois-encycliques/99B-SCORE-CORPUS-LIBERALISME-FRANCOIS-ENCYCLIQUES.md` | Score corpus + fiches individuelles faits |
 | Catecheses Leon XIV sur Vatican II | `leon-xiv-catecheses-vatican2/99B-SCORE-CORPUS-LIBERALISME-LEON-XIV-CATECHESES-VATICAN-II.md` | Score corpus + 19 fiches individuelles faits |

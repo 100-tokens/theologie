@@ -61,7 +61,7 @@ Lire intégralement, dans cet ordre :
 2. `liberalisme/01-magistere/base-normative-liberalisme.md`.
 3. `liberalisme/03-matrice/fiche-analyse-modele-liberalisme.md`.
 4. Pour une demande corpus : `liberalisme/03-matrice/methode-cotation-corpus-liberalisme.md`.
-5. Calibrage minimal : `liberalisme/04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md` si le sujet touche Vatican II, liberté religieuse, droits civils ou rapport Église-État.
+5. Calibrage minimal : `liberalisme/04-analyses/vatican2/99F-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-v3.md` si le sujet touche Vatican II, liberté religieuse, droits civils ou rapport Église-État.
 6. Les deux références du skill : `references/protocole-cotation-liberalisme.md` et `references/standards-redaction-liberalisme.md`, puis `../references/style-academique-saint-pie-x.md`.
 
 ## Étape 2 — Règles absolues
