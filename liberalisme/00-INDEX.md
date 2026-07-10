@@ -2,6 +2,8 @@
 
 Module de travail pour l'evaluation des erreurs liberales condamnees par le magistere catholique preconciliaire.
 
+> Note 2026-07-10 : campagne d'uniformisation (ADR-0001 a 0004). Corpus normatif clos au 11 octobre 1962 ; regime de neutralite probatoire stricte ; migration d'arborescence (les analyses referencent desormais le corpus central `sources/magistere/`). Les fiches et scores produits avant cette date sont dits « avant uniformisation 2026-07 » (ADR-0004) : formule anti-biais et clauses uniformisees absentes, cotations etablies sans sources normatives locales en langue de reference. Reverification ciblee du 99E : voir `docs/audits/`.
+
 ## Fichiers
 
 | Fichier | Objet |

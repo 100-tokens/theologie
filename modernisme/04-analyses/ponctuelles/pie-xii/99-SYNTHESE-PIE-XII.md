@@ -4,7 +4,7 @@
 
 - Corpus : 41 encycliques.
 - Score plancher cumule : 0/3690.
-- Borne de prudence cumulee : 6/3690.
+- Borne de prudence cumulee : 9/3690. (Corrige le 2026-07-10, reverification ADR-0004 : la valeur 6 ne correspondait pas a la somme du propre tableau du fichier — 7 —, et la borne de Divino Afflante Spiritu a ete reponderee de 2 a 4/90.)
 - Drapeaux rouges : aucun.
 - Conclusion : aucune encyclique de Pie XII n'atteint un seuil positif de modernisme selon la matrice appliquee.
 
@@ -16,7 +16,7 @@
 | 02 | Sertum Laetitiae | 1er novembre 1939 | [fiche](fiche-02-sertum-laetitiae.md) | 0/90 | 0/90 |
 | 03 | Saeculo Exeunte Octavo | 13 juin 1940 | [fiche](fiche-03-saeculo-exeunte-octavo.md) | 0/90 | 0/90 |
 | 04 | Mystici Corporis Christi | 29 juin 1943 | [fiche](fiche-04-mystici-corporis-christi.md) | 0/90 | 0/90 |
-| 05 | Divino Afflante Spiritu | 30 septembre 1943 | [fiche](fiche-05-divino-afflante-spiritu.md) | 0/90 | 2/90 |
+| 05 | Divino Afflante Spiritu | 30 septembre 1943 | [fiche](fiche-05-divino-afflante-spiritu.md) | 0/90 | 4/90 |
 | 06 | Orientalis Ecclesiae | 9 avril 1944 | [fiche](fiche-06-orientalis-ecclesiae.md) | 0/90 | 0/90 |
 | 07 | Communium Interpretes Dolorum | 15 avril 1945 | [fiche](fiche-07-communium-interpretes-dolorum.md) | 0/90 | 0/90 |
 | 08 | Orientales Omnes Ecclesias | 23 décembre 1945 | [fiche](fiche-08-orientales-omnes-ecclesias.md) | 0/90 | 0/90 |
@@ -64,7 +64,7 @@
 
 ## Textes avec borne de prudence
 
-- Divino Afflante Spiritu : borne 2/90, sans score plancher.
+- Divino Afflante Spiritu : borne 4/90, sans score plancher.
 - Mediator Dei : borne 1/90, sans score plancher.
 - Evangelii Praecones : borne 1/90, sans score plancher.
 - Musicae Sacrae : borne 1/90, sans score plancher.

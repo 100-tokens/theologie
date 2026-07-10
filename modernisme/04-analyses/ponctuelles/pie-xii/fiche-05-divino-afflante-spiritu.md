@@ -10,7 +10,7 @@
 ## Verdict synthetique
 
 - Score plancher : 0/90
-- Borne de prudence : 2/90
+- Borne de prudence : 4/90 (corrige le 2026-07-10, reverification ADR-0004 : C5=1 et C7=1 en famille C, coefficient 2 — la valeur anterieure 2/90 etait la somme brute des notes, sans coefficients)
 - Drapeaux rouges : aucun
 - Qualification : non moderniste selon la matrice.
 

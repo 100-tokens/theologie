@@ -29,7 +29,7 @@
 | L12 Conciliation avec liberalisme moderne | 2 | 1 | 2 | 4 | 2 | A : art. 1, 2, 6 et 15 assument l'aspiration moderne aux droits civils et a la liberte religieuse juridiquement garantie ; cela touche Sy 80. B : le texte affirme la continuite et pose verite, loi divine, ordre moral, droits de l'Eglise. Mais il n'articule pas directement *Mirari vos*, *Quanta cura* et le *Syllabus*. |
 
 Score A : **19/90**.  
-Score B : **9/90**.
+Score B : **8/90**. (Corrige le 2026-07-10, reverification ADR-0004 : la grille L1-L12 somme a 8 — L4 1x3 + L5 1x3 + L12 1x2 ; l'agregat corpus 99E utilisait deja 8/90.)
 
 ## 3. Test de continuite
 
