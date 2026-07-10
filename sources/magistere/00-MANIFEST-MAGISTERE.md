@@ -15,7 +15,9 @@ sources/magistere/
 │   ├── LANGUES-REFERENCE-VATICAN2.md  # table latin/français par document
 │   └── ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md  # correctifs, SHA256
 └── preconciliaire/                    # magistère antérieur au 11 octobre 1962
-    ├── langue-reference-latin/        # 13 textes latins (Dei Filius 1870 → Sempiternus Rex 1951)
+    ├── langue-reference-latin/        # 26 textes latins (Mirari vos 1832 → Sempiternus Rex 1951)
+    ├── langue-reference-fr/           # 3 textes français originaux (Au milieu des sollicitudes 1892, Une fois encore 1907, Notre charge apostolique 1910)
+    ├── langue-reference-it/           # 2 textes italiens originaux (radiomessage de Noël 1944, Ci riesce 1953)
     ├── traduction-travail-fr/         # Pascendi, Lamentabili, Sacrorum Antistitum (français)
     ├── html-vatican-va-la/            # archives HTML latines brutes
     ├── pdf-ass-officiel/              # Acta Sanctae Sedis océrisés (ASS 40, 1907)
@@ -29,7 +31,34 @@ sources/magistere/
 - `vatican2/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md` — correctifs et empreintes SHA256.
 - `neo-modernisme/05-sources/00-MANIFEST-SOURCES-LATINES-NEO-MODERNISME.md` — provenances détaillées des 13 latins préconciliaires (constitué le 2026-07-09, chemins repointés vers ce corpus).
 - `modernisme/05-sources/00-RENVOI-SOURCES-CENTRALES.md` — vue du module modernisme.
-- `liberalisme/05-sources/00-MANIFEST-SOURCES-NORMATIVES-LIBERALISME.md` — sources normatives libéralisme (P0/P1, borne du 11 octobre 1962) ; textes à rapatrier ici (dossier `preconciliaire/`).
+- `liberalisme/05-sources/00-MANIFEST-SOURCES-NORMATIVES-LIBERALISME.md` — sources normatives libéralisme (P0/P1, borne du 11 octobre 1962) ; les 18 textes P0 ont été rapatriés ici le 2026-07-10 (table ci-dessous, dossier `preconciliaire/`).
+
+## Documents préconciliaires rapatriés le 2026-07-10 (corpus normatif libéralisme, P0)
+
+18 textes récupérés dans leur langue de référence, vérifiés le 2026-07-10 (incipit, intégrité tête/queue, SHA256). Provenance détaillée dans l'en-tête de chaque fichier.
+
+| Document | Date | Langue | Chemin | SHA256 | Provenance |
+|---|---|---|---|---|---|
+| Mirari vos | 1832-08-15 | latin | `preconciliaire/langue-reference-latin/mirari-vos-1832-la.md` | `be06643ad39463660c34f212e34392ca504505133ca5b93a6d0c01c610855ce2` | vatican.va (texte latin servi sous le chemin `/en/` ; `/la/` inexistant) |
+| Singulari nos | 1834-06-25 | latin | `preconciliaire/langue-reference-latin/singulari-nos-1834-la.md` | `419b98820e85cf5ec7ece0f7fe5ce3e7c1bd57f785f42493e2b451da068ae4a8` | archive.org — Acta Gregorii Papae XVI (éd. Bernasconi), vol. I, 1901, pp. 433-434 ; latin absent de vatican.va et DCO ; OCR collationné sur les images du scan |
+| Quanta cura | 1864-12-08 | latin | `preconciliaire/langue-reference-latin/quanta-cura-1864-la.md` | `deb537caa310562095002da1632f77b531e78424f2fc24ced9e419f9392a5f00` | vatican.va (HTML officiel ; Syllabus non repris, document distinct) |
+| Syllabus errorum | 1864-12-08 | latin | `preconciliaire/langue-reference-latin/syllabus-errorum-1864-la.md` | `0b724805c3e0910454da213339bb909dff10ace52a293e04c1d7c2860179917c` | vatican.va — PDF ASS 3 (1867) océrisé, pp. 168-176 ; OCR reconstruit, collationné (Denzinger + images), corrections listées en tête du fichier |
+| Diuturnum illud | 1881-06-29 | latin | `preconciliaire/langue-reference-latin/diuturnum-illud-1881-la.md` | `705e60e52b85125a61833f5c1e89bd6ef12dbab185f636958e803c19fa9ed826` | vatican.va (HTML officiel `/la/`) |
+| Immortale Dei | 1885-11-01 | latin | `preconciliaire/langue-reference-latin/immortale-dei-1885-la.md` | `35cb6f0650c5a5e793e338234e94042138c581aff41c319d1fb91f8eebcdde24` | vatican.va (HTML officiel `/la/`) |
+| Libertas praestantissimum | 1888-06-20 | latin | `preconciliaire/langue-reference-latin/libertas-praestantissimum-1888-la.md` | `69bc8140251e3005e97fcb0c54ffe202f601512212c6f94caca7986847ecc56f` | vatican.va (HTML officiel `/la/`) |
+| Sapientiae christianae | 1890-01-10 | latin | `preconciliaire/langue-reference-latin/sapientiae-christianae-1890-la.md` | `ce2f55a5e8a90c781f9d9222057704146eba65ec8e262e675dbb9b89820ca8b5` | vatican.va (HTML officiel `/la/`) |
+| Au milieu des sollicitudes | 1892-02-16 | français | `preconciliaire/langue-reference-fr/au-milieu-des-sollicitudes-1892-fr.md` | `8529279e938ea401ccac9655bce73bdfa055addd760a55395985d7565dc28ed7` | vatican.va (HTML officiel `/fr/`, français = langue de référence) |
+| Vehementer nos | 1906-02-11 | latin | `preconciliaire/langue-reference-latin/vehementer-nos-1906-la.md` | `18f52e24ccb5c326c2f034d2d75519e8a6db16fd0b353d71d8a31e8a6217cb6f` | vatican.va (HTML officiel `/la/`) |
+| Une fois encore | 1907-01-06 | français | `preconciliaire/langue-reference-fr/une-fois-encore-1907-fr.md` | `10ce3ba2c2c4d32aa47eda3b39855e0b721544b682a70276c459b0b34d52951c` | vatican.va (HTML officiel `/fr/`, français = langue de référence) |
+| Notre charge apostolique | 1910-08-25 | français | `preconciliaire/langue-reference-fr/notre-charge-apostolique-1910-fr.md` | `0d6e0ed03f6826ff195e62fb143a70c19d2f4a506024303be6d2521f20e6a017` | vatican.va — PDF AAS 2 (1910) océrisé, pp. 607-633 (absent de vatican.va/content) ; transcription collationnée contre deux OCR indépendants, graphies AAS conservées |
+| Quas primas | 1925-12-11 | latin | `preconciliaire/langue-reference-latin/quas-primas-1925-la.md` | `8168026c3bbfdcfa674fc10b882abdee93275a626d1836f1f56eb315ad04aa0b` | vatican.va (HTML officiel `/la/`) |
+| Mortalium animos | 1928-01-06 | latin | `preconciliaire/langue-reference-latin/mortalium-animos-1928-la.md` | `620e699e05b413d846ad1b337f5c535ec94922bffab94e3f7d39476118325975` | vatican.va (HTML officiel `/la/`) |
+| Divini illius magistri | 1929-12-31 | latin | `preconciliaire/langue-reference-latin/divini-illius-magistri-1929-la.md` | `bff27a13b98541156c523987a70f1e4dcc33b9edd92ee1264c31222243cca0e1` | vatican.va (HTML officiel `/la/`) |
+| Casti connubii | 1930-12-31 | latin | `preconciliaire/langue-reference-latin/casti-connubii-1930-la.md` | `c4235ebf577c340557cbec57fa6d906469ce3de20bd43b597f86c9db4af4c283` | vatican.va (HTML officiel `/la/`) |
+| Radiomessage de Noël 1944 (Benignitas et humanitas) | 1944-12-24 | italien | `preconciliaire/langue-reference-it/radiomessage-noel-1944-it.md` | `783b1da0a118710e5ca0a6a6f7f7278dd2cbd440598d2993ad3f402737580e2c` | vatican.va (HTML officiel `/it/`, italien = langue de référence) |
+| Ci riesce | 1953-12-06 | italien | `preconciliaire/langue-reference-it/ci-riesce-1953-it.md` | `980b67133ce8cc3675c5621ed0dbdac6ede60f5bca69079a4db60715c81c5b2b` | vatican.va (HTML officiel `/it/`, italien = langue de référence) |
+
+Rapatriements connexes du même jour, hors de ce dossier : Pastor Aeternus (Vatican I, sessio IV) extrait du document DCO « 01 Sessio Prima » → `sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_04_Sessio_Quarta_Pastor_Aeternus_LT.txt` (SHA256 `e81ff6ede1c1cc4e9803d030db53ea9f3e49e7931777b5870bc694e5e8bcf0cd`, manifest conciles mis à jour) ; correctifs Trente (Waterworth, Hanover) sous `modernisme/04-analyses/trente/textes-sources/`.
 
 ## Corpus conciliaire pré-Vatican II
 

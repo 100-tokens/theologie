@@ -29,7 +29,7 @@ Statut : corpus de travail latin. Pour les premiers conciles, le grec demeure so
 | 17 | 1431-1431- Concilium Basiliense (Basilea- Ferrara- Firenze- Roma) | https://www.documentacatholicaomnia.eu/01_10_1431-1431-_Concilium_Basiliense_(Basilea-_Ferrara-_Firenze-_Roma).html | 3 |
 | 18 | 1512-1512- Concilium Lateranum V | https://www.documentacatholicaomnia.eu/01_10_1512-1512-_Concilium_Lateranum_V.html | 2 |
 | 19 | 1545-1563- Concilium Tridentinum | https://www.documentacatholicaomnia.eu/01_10_1545-1563-_Concilium_Tridentinum.html | 6 |
-| 20 | 1869-1870- Concilium Vaticanum I | https://www.documentacatholicaomnia.eu/01_10_1869-1870-_Concilium_Vaticanum_I.html | 2 |
+| 20 | 1869-1870- Concilium Vaticanum I | https://www.documentacatholicaomnia.eu/01_10_1869-1870-_Concilium_Vaticanum_I.html | 3 |
 | 21 | 1962-1965- Concilium Vaticanum II | https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm | 16 |
 
 ## Regles d'usage
@@ -80,6 +80,7 @@ Statut : corpus de travail latin. Pour les premiers conciles, le grec demeure so
 | 1545-1563- Concilium Tridentinum | Sacrosanctum Concilium Tridentinum | LT | sources/conciles-oecumeniques/latin-text/1545-1563-concilium-tridentinum/1781-1781_AA_VV_Sacrosanctum_Concilium_Tridentinum_LT.txt | sources/conciles-oecumeniques/raw-dco/1545-1563-concilium-tridentinum/1781-1781_AA_VV_Sacrosanctum_Concilium_Tridentinum_LT.pdf | 7fb414ce577b6dec | ok |
 | 1869-1870- Concilium Vaticanum I | 01 Sessio Prima | LT | sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.txt | sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.doc | ca117c3b79917355 | ok |
 | 1869-1870- Concilium Vaticanum I | 02 Schema de Doctrina Catholica | LT | sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_02_Schema_de_Doctrina_Catholica_LT.txt | sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_02_Schema_de_Doctrina_Catholica_LT.doc | 8f123cf0dd1a7be3 | ok |
+| 1869-1870- Concilium Vaticanum I | 04 Sessio Quarta Pastor Aeternus | LT | sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_04_Sessio_Quarta_Pastor_Aeternus_LT.txt | sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.doc | e81ff6ede1c1cc4e | ok (extrait le 2026-07-10 : le doc DCO `01 Sessio Prima` contient les sessiones I-IV ; SHA256 = fichier txt extrait) |
 | 1962-1965- Concilium Vaticanum II | 01-sacrosanctum-concilium_lt | LA | sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md |  | e2e6b97d263be25d | ok |
 | 1962-1965- Concilium Vaticanum II | 02-inter-mirifica_lt | LA | sources/magistere/vatican2/langue-reference-latin/02-inter-mirifica_lt.md |  | b689fdf391e266c1 | ok |
 | 1962-1965- Concilium Vaticanum II | 03-lumen-gentium_lt | LA | sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md |  | 4b08a90ae70eb3c4 | ok |

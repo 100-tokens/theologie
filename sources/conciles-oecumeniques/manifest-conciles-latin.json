@@ -504,6 +504,20 @@
     "status": "ok"
   },
   {
+    "council": "1869-1870- Concilium Vaticanum I",
+    "council_url": "https://www.documentacatholicaomnia.eu/01_10_1869-1870-_Concilium_Vaticanum_I.html",
+    "title": "04 Sessio Quarta Pastor Aeternus",
+    "lang": "LT",
+    "wrapper_url": "https://www.documentacatholicaomnia.eu/04z/z_1869-1870__Concilium_Vaticanum_I__01_Sessio_Prima__LT.doc.html",
+    "file_url": "https://www.documentacatholicaomnia.eu/03d/1869-1870,_Concilium_Vaticanum_I,_01_Sessio_Prima,_LT.doc",
+    "raw_path": "sources/conciles-oecumeniques/raw-dco/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_01_Sessio_Prima_LT.doc",
+    "text_path": "sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_04_Sessio_Quarta_Pastor_Aeternus_LT.txt",
+    "sha256": "e81ff6ede1c1cc4e9803d030db53ea9f3e49e7931777b5870bc694e5e8bcf0cd",
+    "bytes": 14267,
+    "conversion": "extraction sessio IV (2026-07-10) depuis le txt de '01 Sessio Prima' (le doc DCO contient les sessiones I-IV) ; sha256/bytes = fichier txt extrait",
+    "status": "ok"
+  },
+  {
     "council": "1962-1965- Concilium Vaticanum II",
     "council_url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm",
     "title": "01-sacrosanctum-concilium_lt",
