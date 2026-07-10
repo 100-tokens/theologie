@@ -11,7 +11,7 @@
 | Date de publication | 1994, Editions du Cerf |
 | Genre | Chapitre de theologie fondamentale / epistemologie theologique |
 | Destinataires | Lecteurs de theologie ; texte de theologien de metier |
-| Source | `/HOME/Downloads/Texte A. Gesché.pdf` |
+| Source | scan PDF local du chapitre, conserve hors depot (A. Gesche, *Dieu pour penser*, III, *Dieu*, chap. 1) |
 | Texte lu en integralite ? | Oui : 18 scans doubles pages ; chapitre OCRise et controle visuellement sur les pages sensibles |
 | Version analysee | Francais original, OCR local ; extraits relus et corriges ponctuellement |
 | Analysé par / le | Codex, matrice modernisme / 8 juillet 2026 |

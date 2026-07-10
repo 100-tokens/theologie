@@ -31,7 +31,7 @@
 | C13 | Tradition | 0 | 1 | 0 | Appui constant sur tradition ecclesiale et Peres. | P §58-59 |
 | C14 | Adaptation/nouveaute | 0 | 1 | 0 | Les objections tirees du monde actuel sont rapportees et examinees ; rapporter n'est pas soutenir. | Sy80 ; P §73 |
 
-**Score total : 0 / 90**. Borne de severite : 3/90 (C14=1 possible si l'on pese fortement l'expose initial des objections modernes ; non retenu au plancher).
+**Score total : 0 / 90**. Borne de severite : 1/90 (C14=1 possible si l'on pese fortement l'expose initial des objections modernes — « ce climat où fermentent tant de nouveautés », remise en question du celibat « de nos jours et dans notre monde », § 1 ; C14 est de coefficient 1, soit 1 point ; non retenu au plancher). Aucun autre critere n'est instruit en lecture severe : les objections sont exposees puis jugees par la tradition et le magistere (C7 reste a decharge).
 
 ## 3. Drapeaux rouges
 
@@ -53,5 +53,9 @@ La matiere du celibat sacerdotal est disciplinaire, non un critere moderniste. L
 
 ## 7. Reserves
 
-Plancher 0/90 ; borne 3/90.
+Plancher 0/90 ; borne 1/90.
+
+---
+
+Révision du 2026-07-10 (suite à la revérification ADR-0004) : borne de sévérité ramenée de 3/90 à 1/90 — seule la cote hypothétique C14=1 est motivée par le texte (coefficient 1, donc 1 point) ; la valeur 3/90 ne correspondait à aucune combinaison de critères instruite par la fiche, et aucun autre critère ne soutient une lecture sévère citée.
 

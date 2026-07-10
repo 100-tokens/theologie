@@ -1,7 +1,7 @@
 # Manifest des sources normatives - liberalisme
 
 Date : 2026-07-09  
-Mise a jour : 2026-07-10 — rapatriement des 18 textes P0 dans le corpus central `sources/magistere/preconciliaire/` (statuts « Present » ci-dessous, SHA256 dans `sources/magistere/00-MANIFEST-MAGISTERE.md`).  
+Mise a jour : 2026-07-10 — rapatriement des 18 textes P0 puis des 9 textes P1 dans le corpus central `sources/magistere/preconciliaire/` (statuts « Present » ci-dessous, SHA256 dans `sources/magistere/00-MANIFEST-MAGISTERE.md`).  
 Objet : inventaire des textes a rapatrier ou a documenter localement pour fonder les evaluations L1-L12.
 
 Borne du corpus normatif : clos au 11 octobre 1962 (ouverture de Vatican II) ; decision ADR-0002 du 2026-07-10 (`docs/adr/0002-vatican2-exclu-des-normes-corpus-clos-par-matiere.md`). Tout Pie XII entre dans la norme, y compris `Ci riesce` (1953). `Pacem in terris` (11 avril 1963) est hors norme : fait de texte, exclue du corpus normatif.
@@ -48,17 +48,17 @@ Regle pratique : pour une evaluation forte, la traduction francaise ne suffit pa
 
 ## 3. P1 - Sources utiles pour garde-fous et extensions
 
-| Priorite | Texte | Date | Langue de reference | Usage | Source de depart |
-|---|---:|---:|---|---|---|
-| P1 | Leon XIII, `Humanum genus` | 1884 | Latin | Naturalisme, secularisation antichretienne, maconnerie | https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_18840420_humanum-genus.html |
-| P1 | Leon XIII, `Rerum novarum` | 1891 | Latin | Droits naturels, propriete, justice sociale ; garde-fou anti-socialiste | https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html |
-| P1 | Leon XIII, `Graves de communi re` | 1901 | Latin | Democratie chretienne et limites | A identifier |
-| P1 | Pie X, `Gravissimo officii munere` | 1906 | Latin | Associations cultuelles, separation francaise | https://www.vatican.va/content/pius-x/en/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html |
-| P1 | Pie XI, `Quadragesimo anno` | 1931 | Latin | Anti-liberalisme economique sans socialisme | Index Pie XI |
-| P1 | Pie XI, `Non abbiamo bisogno` | 1931 | Italien | Etat, jeunesse, droits de l'Eglise | Index Pie XI |
-| P1 | Pie XI, `Acerba animi` | 1932 | Latin | Droits de l'Eglise face a l'Etat | Index Pie XI |
-| P1 | Pie XI, `Dilectissima nobis` | 1933 | Latin a verifier | Etat espagnol, separation et spoliations | Index Pie XI |
-| P1 | Jean XXIII, `Pacem in terris` | 1963 | Latin | Hors norme - fait de texte, exclue du corpus normatif (ADR-0002) ; droits, devoirs, bien commun, loi naturelle | https://www.vatican.va/content/john-xxiii/en/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html |
+| Priorite | Texte | Date | Langue de reference | Usage | Statut local | Source de depart |
+|---|---:|---:|---|---|---|---|
+| P1 | Leon XIII, `Humanum genus` | 1884 | Latin | Naturalisme, secularisation antichretienne, maconnerie | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/humanum-genus-1884-la.md` | https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_18840420_humanum-genus.html |
+| P1 | Leon XIII, `Rerum novarum` | 1891 | Latin | Droits naturels, propriete, justice sociale ; garde-fou anti-socialiste | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/rerum-novarum-1891-la.md` | https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html |
+| P1 | Leon XIII, `Graves de communi re` | 1901 | Latin | Democratie chretienne et limites | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/graves-de-communi-re-1901-la.md` (latin absent de vatican.va/content ; ASS 33 (1900-1901), pp. 385-396, OCR brut non corrige) | https://www.vatican.va/archive/ass/documents/ASS-33-1900-1-ocr.pdf |
+| P1 | Pie X, `Gravissimo officii munere` | 1906 | Latin | Associations cultuelles, separation francaise | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/gravissimo-officii-munere-1906-la.md` | https://www.vatican.va/content/pius-x/la/encyclicals/documents/hf_p-x_enc_10081906_gravissimo-officii-munere.html |
+| P1 | Pie XI, `Quadragesimo anno` | 1931 | Latin | Anti-liberalisme economique sans socialisme | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/quadragesimo-anno-1931-la.md` | https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html |
+| P1 | Pie XI, `Non abbiamo bisogno` | 1931 | Italien | Etat, jeunesse, droits de l'Eglise | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-it/non-abbiamo-bisogno-1931-it.md` | https://www.vatican.va/content/pius-xi/it/encyclicals/documents/hf_p-xi_enc_19310629_non-abbiamo-bisogno.html |
+| P1 | Pie XI, `Acerba animi` | 1932 | Latin | Droits de l'Eglise face a l'Etat | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/acerba-animi-1932-la.md` | https://www.vatican.va/content/pius-xi/la/encyclicals/documents/hf_p-xi_enc_19320929_acerba-animi.html |
+| P1 | Pie XI, `Dilectissima nobis` | 1933 | Latin (confirme : original latin en tete de l'AAS 25) | Etat espagnol, separation et spoliations | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/dilectissima-nobis-1933-la.md` (latin absent de vatican.va/content ; AAS 25 (1933), pp. 261-274, transcription collationnee contre le scan archive.org) | https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf |
+| P1 | Jean XXIII, `Pacem in terris` | 1963 | Latin | Hors norme - fait de texte, exclue du corpus normatif (ADR-0002) ; droits, devoirs, bien commun, loi naturelle | Present (2026-07-10) : `sources/magistere/preconciliaire/langue-reference-latin/pacem-in-terris-1963-la.md` (hors norme, statut note dans l'en-tete du fichier) | https://www.vatican.va/content/john-xxiii/la/encyclicals/documents/hf_j-xxiii_enc_11041963_pacem.html |
 
 ## 4. Dossiers locaux a produire depuis ce manifest
 

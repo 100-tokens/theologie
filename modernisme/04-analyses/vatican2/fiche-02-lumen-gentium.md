@@ -1,6 +1,8 @@
 # FICHE D'ANALYSE — LUMEN GENTIUM (Constitution dogmatique sur l'Église)
 
-> Fiche établie selon `../../03-matrice/matrice-evaluation.md` (règles § 5 appliquées intégralement) et `00-METHODOLOGIE.md` (corpus normatif clos au 8 décembre 1965 ; règle 5.4 suspendue sauf *Divino Afflante Spiritu* 1943 ; tensions signalées, non tranchées). Extraits intégraux de tous les passages cités : `textes-sources/extraits-lumen-gentium.md`.
+> Fiche établie selon `../../03-matrice/matrice-evaluation.md` (règles § 5 appliquées intégralement) et `00-METHODOLOGIE.md` (corpus normatif clos à 1950 : *Syllabus* 1864 → *Humani Generis* 1950, conformément à ADR-0002 ; position de lecture déclarée au 8 décembre 1965 — cadre d'analyse, non borne du corpus normatif ; Vatican II et le magistère postérieur restent de simples faits de texte, ni norme à décharge ni grief à charge ; *Divino Afflante Spiritu* 1943 recevable ; tensions signalées, non tranchées). Extraits intégraux de tous les passages cités : `textes-sources/extraits-lumen-gentium.md`.
+>
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : en-tête et réserve n° 3 mis en conformité avec ADR-0002 (corpus normatif clos à 1950 ; la position de lecture au 8 décembre 1965 demeure un cadre d'analyse déclaré) ; ajout du § 4bis — double lecture chiffrée dérivée des lectures suspectes déjà instruites aux § 5 et 5bis (plancher charitable 3/90 inchangé, borne de sévérité 3/90, classification stable). Aucune note du § 2 n'est modifiée.
 
 ## 1. Identification
 
@@ -53,6 +55,25 @@
 - [ ] 45–90 : système moderniste
 - [ ] Reclassement par drapeau rouge : néant
 
+## 4bis. Double lecture chiffrée : plancher charitable / borne de sévérité
+
+Dispositif exigé par la matrice (§ 4, « Double lecture ») ; les notes de borne sont dérivées exclusivement des lectures suspectes déjà instruites dans la présente fiche (§ 5.a, § 5bis), sans réanalyse du texte conciliaire.
+
+**Plancher charitable : 3/90** — le score du § 2 (C10 = 1 ; C14 = 1).
+
+**Borne de sévérité : 3/90** — aucune montée défendable au-delà du plancher, critère par critère :
+
+| Critère | Plancher | Borne | Motivation (renvois internes) |
+|---|---|---|---|
+| C10 (coef. 2) | 1 | 1 | La lecture minimisante de *subsistit in* (§ 5.a.1 ; § 5bis.1) est déjà intégrée à la note 1, qui est ici le maximum défendable ; le silence sur la « société parfaite » (§ 5bis.5) relève du même critère sans l'élever. La note 2 exigerait que le sens condamné (L 52–57 ; S 3) soit le présupposé nécessaire du propos — exclu textuellement par l'institution divine, la hiérarchie et la primauté affirmées massivement (art. 5, 8, 18–20, 22 ; Nota praevia). La lecture d'un second sujet concurrent du pouvoir suprême (art. 22 ; § 5bis.2) est fermée par la Nota praevia, clef de lecture imposée. |
+| C14 (coef. 1) | 1 | 1 | Les trois vocables neufs (*veluti sacramentum*, *subsistit in*, « communautés ecclésiales » — § 5.a.2 ; § 5bis.3) sont déjà cotés 1 ; la note 2 exigerait la nouveauté érigée en norme doctrinale, ce que le texte ne fait nulle part (garde-fou du critère). |
+| C11 (coef. 2) | 0 | 0 | La lecture suspecte de l'art. 12 (*sensus fidei*, L 6 ; P §27) est fermée par le texte même — « sous la conduite du magistère sacré, pourvu qu'il lui obéisse fidèlement » ; art. 25 — : exclusion textuelle, non simplement charitable. |
+| Autres critères | 0 | 0 | Aucune lecture suspecte instruite ne les touche ; les points d'appartenance et de salut (art. 13–16 ; Sy 15–18 ; § 5bis.4–5) sont hors des quatorze critères (l'indifférentisme n'est pas couvert par la matrice) et verrouillés textuellement (art. 14 ; art. 16). |
+
+Calcul : C10 1×2 + C14 1×1 = **3/90** (borne = plancher). Aucune note 2 n'est défendable nulle part.
+
+**Stabilité de la classification : stable.** Le plancher et la borne de sévérité coïncident (3/90), dans la classe « aucun indice sérieux » (0–9). Sauf démonstration contraire conduite à partir de la présente fiche, les deux scores restent dans la classe 0–9.
+
 ## 5. Jugement motivé (rédigé)
 
 **(a) Thèses relevées.** Aucune thèse condamnée par le corpus 1864–1950 n'est affirmée, ni explicitement ni comme présupposé nécessaire. Deux ambiguïtés seulement ont été cotées (note 1) :
@@ -90,5 +111,5 @@ Conformément à `00-METHODOLOGIE.md` (règles 5.4 in fine et 5.7), les tensions
 
 1. Le présent jugement porte sur des thèses objectivement présentes ou absentes dans le texte, non sur les intentions des rédacteurs ni sur la culpabilité formelle de quiconque ; il ne se substitue pas au jugement de l'autorité ecclésiastique, seule habilitée à qualifier canoniquement.
 2. **Statut du texte analysé** : *Lumen Gentium* est un acte du magistère suprême (concile œcuménique approuvé et promulgué par le pape). La matrice, construite pour des textes d'auteurs privés, ne peut produire ici qu'un **constat textuel** : mesurer la présence, l'absence ou l'ambiguïté des thèses condamnées par le magistère de 1864–1950. En vertu de la règle qu'elle s'impose (« en cas de tension apparente entre documents magistériels, le signaler dans le jugement au lieu de trancher soi-même »), les tensions du § 5bis sont des constats, pas des censures.
-3. Corpus clos au 8 décembre 1965 : aucune source postérieure, aucune critique de tiers n'a été utilisée, ni à charge ni à décharge ; la seule méthode a été la confrontation directe du texte conciliaire (français officiel, latin promulgué vérifié sur les passages décisifs) avec le corpus normatif du dossier.
+3. Corpus normatif clos à 1950 (ADR-0002) ; position de lecture au 8 décembre 1965 : aucune source postérieure, aucune critique de tiers n'a été utilisée, ni à charge ni à décharge ; la seule méthode a été la confrontation directe du texte conciliaire (français officiel, latin promulgué vérifié sur les passages décisifs) avec le corpus normatif du dossier.
 4. La traduction française officielle comporte quelques flottements (ex. « moyen » pour *instrumentum*, art. 1) ; la cotation s'est appuyée sur le latin chaque fois qu'un mot portait la décision.

@@ -15,9 +15,9 @@ sources/magistere/
 │   ├── LANGUES-REFERENCE-VATICAN2.md  # table latin/français par document
 │   └── ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md  # correctifs, SHA256
 └── preconciliaire/                    # magistère antérieur au 11 octobre 1962
-    ├── langue-reference-latin/        # 26 textes latins (Mirari vos 1832 → Sempiternus Rex 1951)
+    ├── langue-reference-latin/        # 34 textes latins (Mirari vos 1832 → Pacem in terris 1963, ce dernier hors norme ADR-0002)
     ├── langue-reference-fr/           # 3 textes français originaux (Au milieu des sollicitudes 1892, Une fois encore 1907, Notre charge apostolique 1910)
-    ├── langue-reference-it/           # 2 textes italiens originaux (radiomessage de Noël 1944, Ci riesce 1953)
+    ├── langue-reference-it/           # 3 textes italiens originaux (Non abbiamo bisogno 1931, radiomessage de Noël 1944, Ci riesce 1953)
     ├── traduction-travail-fr/         # Pascendi, Lamentabili, Sacrorum Antistitum (français)
     ├── html-vatican-va-la/            # archives HTML latines brutes
     ├── pdf-ass-officiel/              # Acta Sanctae Sedis océrisés (ASS 40, 1907)
@@ -31,9 +31,11 @@ sources/magistere/
 - `vatican2/ANNOTATIONS-ET-CORRECTIFS-VATICAN2-SOURCES.md` — correctifs et empreintes SHA256.
 - `neo-modernisme/05-sources/00-MANIFEST-SOURCES-LATINES-NEO-MODERNISME.md` — provenances détaillées des 13 latins préconciliaires (constitué le 2026-07-09, chemins repointés vers ce corpus).
 - `modernisme/05-sources/00-RENVOI-SOURCES-CENTRALES.md` — vue du module modernisme.
-- `liberalisme/05-sources/00-MANIFEST-SOURCES-NORMATIVES-LIBERALISME.md` — sources normatives libéralisme (P0/P1, borne du 11 octobre 1962) ; les 18 textes P0 ont été rapatriés ici le 2026-07-10 (table ci-dessous, dossier `preconciliaire/`).
+- `liberalisme/05-sources/00-MANIFEST-SOURCES-NORMATIVES-LIBERALISME.md` — sources normatives libéralisme (P0/P1, borne du 11 octobre 1962) ; les 18 textes P0 puis les 9 textes P1 ont été rapatriés ici le 2026-07-10 (tables ci-dessous, dossier `preconciliaire/`).
 
-## Documents préconciliaires rapatriés le 2026-07-10 (corpus normatif libéralisme, P0)
+## Documents préconciliaires rapatriés le 2026-07-10 (corpus normatif libéralisme)
+
+### P0 rapatriés le 2026-07-10
 
 18 textes récupérés dans leur langue de référence, vérifiés le 2026-07-10 (incipit, intégrité tête/queue, SHA256). Provenance détaillée dans l'en-tête de chaque fichier.
 
@@ -59,6 +61,22 @@ sources/magistere/
 | Ci riesce | 1953-12-06 | italien | `preconciliaire/langue-reference-it/ci-riesce-1953-it.md` | `980b67133ce8cc3675c5621ed0dbdac6ede60f5bca69079a4db60715c81c5b2b` | vatican.va (HTML officiel `/it/`, italien = langue de référence) |
 
 Rapatriements connexes du même jour, hors de ce dossier : Pastor Aeternus (Vatican I, sessio IV) extrait du document DCO « 01 Sessio Prima » → `sources/conciles-oecumeniques/latin-text/1869-1870-concilium-vaticanum-i/1869-1870_Concilium_Vaticanum_I_04_Sessio_Quarta_Pastor_Aeternus_LT.txt` (SHA256 `e81ff6ede1c1cc4e9803d030db53ea9f3e49e7931777b5870bc694e5e8bcf0cd`, manifest conciles mis à jour) ; correctifs Trente (Waterworth, Hanover) sous `modernisme/04-analyses/trente/textes-sources/`.
+
+### P1 rapatriés le 2026-07-10
+
+9 textes récupérés dans leur langue de référence, vérifiés le 2026-07-10 (incipit, intégrité tête/queue, SHA256). Provenance détaillée dans l'en-tête de chaque fichier. `Pacem in terris` est hors norme (ADR-0002, postérieure au 11 octobre 1962) : fait de texte, jamais source normative.
+
+| Document | Date | Langue | Chemin | SHA256 | Provenance |
+|---|---|---|---|---|---|
+| Humanum genus | 1884-04-20 | latin | `preconciliaire/langue-reference-latin/humanum-genus-1884-la.md` | `cbfd641bd22f5a5ad152344e6cbc1b895f28ed3c2dcfcf62ba65c225cc2777cc` | vatican.va (HTML officiel `/la/`) |
+| Rerum novarum | 1891-05-15 | latin | `preconciliaire/langue-reference-latin/rerum-novarum-1891-la.md` | `7e15eceb84aa2d71bf0e3d70ccd58bbc724912f92f91e58f1d45032b0566413a` | vatican.va (HTML officiel `/la/`) |
+| Graves de communi re | 1901-01-18 | latin | `preconciliaire/langue-reference-latin/graves-de-communi-re-1901-la.md` | `d603d85911643f58240ff9b3a68517c04f96624d2653fe2bcf1f3494fb47d621` | vatican.va — PDF ASS 33 (1900-1901) océrisé, pp. 385-396 (latin absent de vatican.va/content, seules traductions EN/FR) ; OCR brut non corrigé, à collationner contre le PDF pour toute leçon décisive |
+| Gravissimo officii munere | 1906-08-10 | latin | `preconciliaire/langue-reference-latin/gravissimo-officii-munere-1906-la.md` | `ff01ccc926ca8304e128618b1d855d73ca8c96cd1c1f5f039016bd823a8e5057` | vatican.va (HTML officiel `/la/`) |
+| Quadragesimo anno | 1931-05-15 | latin | `preconciliaire/langue-reference-latin/quadragesimo-anno-1931-la.md` | `4df6edf1c69aacbfc1333333ee878be84abdd1a189276e37c6a74503702b8a8a` | vatican.va (HTML officiel `/la/`) |
+| Non abbiamo bisogno | 1931-06-29 | italien | `preconciliaire/langue-reference-it/non-abbiamo-bisogno-1931-it.md` | `001c5d6647c1bf1f4b1da36a46e8d1d0938118550f40fc0149d5cac42107a478` | vatican.va (HTML officiel `/it/`, italien = langue de référence) |
+| Acerba animi | 1932-09-29 | latin | `preconciliaire/langue-reference-latin/acerba-animi-1932-la.md` | `05702e8044301ea11f7ae700d02e52066fe835011f9b77ff894a76426fedbd42` | vatican.va (HTML officiel `/la/`) |
+| Dilectissima nobis | 1933-06-03 | latin | `preconciliaire/langue-reference-latin/dilectissima-nobis-1933-la.md` | `319037391e4b13c282ae249834507cd615d62c4b57837981ac2e6cba7261db00` | vatican.va — PDF AAS 25 (1933) océrisé, pp. 261-274 (latin original en tête de l'AAS, absent de vatican.va/content) ; transcription collationnée mot à mot contre l'OCR indépendant et les images du scan archive.org |
+| Pacem in terris | 1963-04-11 | latin | `preconciliaire/langue-reference-latin/pacem-in-terris-1963-la.md` | `6fefdc4fc50eb6c61f9a110def0e72716e6eac354147cfd2ac110046fc520399` | vatican.va (HTML officiel `/la/`) — hors norme (ADR-0002), statut noté dans l'en-tête du fichier |
 
 ## Corpus conciliaire pré-Vatican II
 

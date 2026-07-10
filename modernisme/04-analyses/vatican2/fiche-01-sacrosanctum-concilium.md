@@ -1,6 +1,8 @@
 # FICHE D'ANALYSE — CONSTITUTION *SACROSANCTUM CONCILIUM* (SUR LA SAINTE LITURGIE)
 
-> Analyse conduite selon `../../03-matrice/matrice-evaluation.md` (règles § 5 appliquées intégralement) et `00-METHODOLOGIE.md` (corpus normatif clos au 8 décembre 1965 ; règle 5.4 suspendue sauf *Divino Afflante Spiritu* ; tensions signalées, non tranchées). Extraits intégraux des passages cités : `textes-sources/extraits-sacrosanctum-concilium.md`.
+> Analyse conduite selon `../../03-matrice/matrice-evaluation.md` (règles § 5 appliquées intégralement) et `00-METHODOLOGIE.md` (corpus normatif clos à 1950 : *Syllabus* 1864 → *Humani Generis* 1950, conformément à ADR-0002 ; position de lecture déclarée au 8 décembre 1965 — cadre d'analyse, non borne du corpus normatif ; Vatican II et le magistère postérieur restent de simples faits de texte, ni norme à décharge ni grief à charge ; *Divino Afflante Spiritu* 1943 recevable ; tensions signalées, non tranchées). Extraits intégraux des passages cités : `textes-sources/extraits-sacrosanctum-concilium.md`.
+>
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : en-tête mis en conformité avec ADR-0002 (corpus normatif clos à 1950 ; la position de lecture au 8 décembre 1965 demeure un cadre d'analyse déclaré) ; ajout du § 4bis — double lecture chiffrée dérivée des lectures suspectes déjà instruites aux § 5–6 (plancher charitable 0/90 inchangé, borne de sévérité 3/90, classification stable) ; § 5.d précisé (« au plancher charitable »). Aucune note du § 2 n'est modifiée.
 
 ## 1. Identification
 
@@ -51,6 +53,25 @@
 - [ ] 45–90 : système moderniste
 - [ ] Reclassement par drapeau rouge : néant
 
+## 4bis. Double lecture chiffrée : plancher charitable / borne de sévérité
+
+Dispositif exigé par la matrice (§ 4, « Double lecture ») ; chaque note de borne est dérivée exclusivement des lectures suspectes déjà instruites dans la présente fiche (§ 5.a, § 6), sans réanalyse du texte conciliaire.
+
+**Plancher charitable : 0/90** — le score du § 2 (lecture catholique naturelle retenue partout, règle 5.2).
+
+**Borne de sévérité : 3/90.** Montées défendables, critère par critère :
+
+| Critère | Plancher | Borne | Points ajoutés | Motivation (renvois internes) |
+|---|---|---|---|---|
+| C9 (coef. 2) | 0 | 1 | +2 | § 5.a.3 / T3 : lecture suspecte des silences eucharistiques des art. 7 et 47 — « transsubstantiation », « vraiment, réellement et substantiellement » et « propitiatoire » absents de toute la constitution (contrôle lexical déjà consigné au § 5.a.3 : aucune occurrence de *propitiat-* ni de *transsubstant-*, latin et français), là même où le texte légifère sur la messe et où HG signalait la réduction de la transsubstantiation « à un certain symbolisme ». Au plancher, l'incorporation de Trente par référence (art. 55 ; notes 19, 20) et la règle 5.3 imposent 0 ; en lecture sévère, le silence qualifié se cote 1 (échelle, définition de la note 1). |
+| C14 (coef. 1) | 0 | 1 | +1 | § 5.a.1 / T1–T2 : registre de l'adaptation et du progrès omniprésent (art. 1, 4, 21, 23, 37–40, 62), recoupant Sy 80, L 59 et P §52. Au plancher, les trois clauses limitatives (art. 1, 21, 37) et le garde-fou du critère imposent 0 ; en lecture sévère, la constance du registre se cote 1 comme vocabulaire doctrinalement significatif (HG : « expressions flottantes et vagues »). Non-double comptage respecté : le fait lexical eucharistique (mémorial, banquet pascal) est porté par C9 et n'est pas recompté ici. |
+
+Calcul : 0 (plancher) + 1×2 (C9) + 1×1 (C14) = **3/90**.
+
+Restent à 0 même en lecture sévère, pour des motifs textuels ou de règle (non de simple charité) : **C3** — l'art. 43 est fixé à 0 par la règle d'harmonisation n° 2 de `00-METHODOLOGIE.md` (discernement ponctuel opéré par l'autorité sur une réalité qu'elle régit ; la lecture suspecte de § 5.a.6 reste consignée en T6) ; **C10 et C11** — la ratification romaine obligatoire (art. 36 §3 ; 40, 1) et le monopole de l'art. 22 excluent textuellement la mutabilité et l'insubordination (§ 5.a.5) ; **C13** — les jugements dépréciatifs portent sur des éléments rituels que l'autorité régit, et la vénération expresse de la Tradition, des Pères et du trésor reçu (art. 4, 50, 112, 116) contredit la « dévalorisation systématique » exigée par le critère (§ 5.a.4 / T5). Aucune note 2 n'est défendable nulle part : aucun sens condamné n'est le présupposé nécessaire d'une phrase du texte (§ 5.a).
+
+**Stabilité de la classification : stable.** Le plancher (0/90) et la borne de sévérité (3/90) tombent dans la même classe « aucun indice sérieux » (0–9). Sauf démonstration contraire conduite à partir de la présente fiche, les deux scores restent dans la classe 0–9.
+
 ## 5. Jugement motivé (rédigé)
 
 ### (a) Thèses relevées — points examinés avec les deux lectures
@@ -95,7 +116,7 @@ Aucune thèse condamnée par le corpus normatif n'est affirmée, ni explicitemen
 
 ### (d) Conclusion nuancée
 
-Confronté au corpus normatif 1864–1950, le texte ne présente **aucun indice sérieux** au sens de la matrice : score 0/90, aucun drapeau rouge. Ses énoncés doctrinaux, chaque fois qu'ils affleurent, reprennent ou citent le magistère antérieur (Trente en premier lieu) ; plusieurs propositions condamnées de Lamentabili y sont matériellement contredites. Ce que la constitution a de neuf est d'ordre disciplinaire — l'ampleur d'une « restauration générale » (art. 21) des rites, la décentralisation encadrée, la place élargie des langues vulgaires — et la matrice, par construction (garde-fou C14 ; règle 5.3), ne cote pas la discipline. Le constat chiffré doit cependant être accompagné de deux remarques que le score ne capture pas : d'une part, un *registre* (adaptation, progrès, nécessités de l'époque) et des *objets de réforme* (culte, décentralisation) qui recoupent matériellement le vocabulaire et le programme que le magistère antimoderniste avait flétris quand ils procédaient d'autres principes ; d'autre part, des *silences* eucharistiques (propitiation, transsubstantiation) compensés par renvoi exprès à Trente mais réels dans la lettre du texte. Ces points, qui ne constituent pas des thèses condamnées et n'autorisent aucune note ≥ 1 sous les règles 5.2–5.3, sont consignés ci-dessous comme tensions, signalées sans être tranchées. Enfin, la constitution est pour l'essentiel un mandat de réforme : au 8 décembre 1965, les livres qu'elle ordonne de réviser n'existent pas encore ; la présente cote porte sur le texte promulgué, non sur les usages qui en sortiront, lesquels échappent par définition à l'analyse.
+Confronté au corpus normatif 1864–1950, le texte ne présente **aucun indice sérieux** au sens de la matrice : score 0/90, aucun drapeau rouge. Ses énoncés doctrinaux, chaque fois qu'ils affleurent, reprennent ou citent le magistère antérieur (Trente en premier lieu) ; plusieurs propositions condamnées de Lamentabili y sont matériellement contredites. Ce que la constitution a de neuf est d'ordre disciplinaire — l'ampleur d'une « restauration générale » (art. 21) des rites, la décentralisation encadrée, la place élargie des langues vulgaires — et la matrice, par construction (garde-fou C14 ; règle 5.3), ne cote pas la discipline. Le constat chiffré doit cependant être accompagné de deux remarques que le score ne capture pas : d'une part, un *registre* (adaptation, progrès, nécessités de l'époque) et des *objets de réforme* (culte, décentralisation) qui recoupent matériellement le vocabulaire et le programme que le magistère antimoderniste avait flétris quand ils procédaient d'autres principes ; d'autre part, des *silences* eucharistiques (propitiation, transsubstantiation) compensés par renvoi exprès à Trente mais réels dans la lettre du texte. Ces points, qui ne constituent pas des thèses condamnées et n'autorisent aucune note ≥ 1 au plancher charitable (règles 5.2–5.3 ; borne de sévérité chiffrée au § 4bis), sont consignés ci-dessous comme tensions, signalées sans être tranchées. Enfin, la constitution est pour l'essentiel un mandat de réforme : au 8 décembre 1965, les livres qu'elle ordonne de réviser n'existent pas encore ; la présente cote porte sur le texte promulgué, non sur les usages qui en sortiront, lesquels échappent par définition à l'analyse.
 
 ## 6. Tensions avec le magistère antérieur, signalées sans être tranchées
 

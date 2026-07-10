@@ -37,3 +37,13 @@ Vérification des cinq autres bornes 1/90 de Pie XII (Mediator Dei, Evangelii Pr
 ## 5. Statut
 
 Les fiches et scores antérieurs au 2026-07-10 restent marqués « avant uniformisation 2026-07 » dans les index de modules (ADR-0004). Les constats § 2 ne sont pas des correctifs mécaniques : ils attendent une révision doctrinale explicite, à mener sous les skills uniformisés.
+
+## 6. Addendum — révisions exécutées le jour même
+
+Les constats du § 2 ont été traités le 2026-07-10 en fin de journée, sous les skills uniformisés (workflow « revisions-doctrinales ») ; les états décrits aux § 2-4 sont donc antérieurs à ces révisions :
+
+1. Les fiches 01, 02, 03 et 07 ont reçu leur double lecture chiffrée (§ 4bis : bornes 3, 3, 9 et 3/90, classification stable) et leurs en-têtes sont harmonisés sur ADR-0002 ; les deux décharges post-1962 de la fiche 07 sont requalifiées en faits de texte (le vocable « dialogue » monte en borne sous C14).
+2. Cascade : la borne sévère du 99D passe de 23 à 25/90 (intégration de C9 corpus, seuil exact de la classe « orientation caractérisée » — fragilité signalée dans le fichier) ; le 99C est resynchronisé (Vatican II seul : 9/90 ; borne cumulée 76/1440 ; corpus combiné reclassé « aucun indice sérieux » au plancher) et son § 6 refondé (le magistère postérieur ne peut jamais faire baisser une borne).
+3. Le 99E reçoit l'agrégation mécanique manquante et recote L1 et L3 en colonne A par récurrence (score corpus A : 13 → 19/90, classe inchangée ; fourchettes corrigées A « 8 à 30 », B « 5 à 13 »).
+4. Les bornes des fiches Paul VI 06 et 07 sont instruites à 1/90 chacune (agrégat de synthèse : 21 → 17/630) — la phrase du § 2.5 ci-dessus décrit l'état antérieur.
+5. La liste CEF est complétée (10 fiches ajoutées), la synthèse cycles 1-2 corrigée et datée comme état intermédiaire, le 99B néo-modernisme mis à niveau (4 classes, drapeaux contraignants, formule verbatim ; scores inchangés).

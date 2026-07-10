@@ -31,7 +31,7 @@
 | C13 | Tradition | 0 | 1 | 0 | Tradition morale et doctrine constante revendiquees. | P §58-59 |
 | C14 | Adaptation/nouveaute | 0 | 1 | 0 | Les "changements" et "questions nouvelles" motivent l'examen, mais ne deviennent pas norme doctrinale. | Sy80 ; P §73 |
 
-**Score total : 0 / 90**. Borne de severite : 3/90 (C14=1 possible par lecture severe de l'ouverture aux "questions nouvelles", mais les verrous excluent la cote au plancher).
+**Score total : 0 / 90**. Borne de severite : 1/90 (C14=1 possible par lecture severe de l'ouverture aux "questions nouvelles" — « Un tel état de chose fait naître de nouvelles questions [...] n'y aurait-il pas lieu de réviser les règles morales jusqu'ici en vigueur ? », § 3 ; C14 est de coefficient 1, soit 1 point ; les verrous excluent la cote au plancher).
 
 ## 3. Drapeaux rouges
 
@@ -55,5 +55,9 @@ Les questions de contraception, loi naturelle et competence du magistere moral d
 
 ## 7. Reserves
 
-Plancher 0/90 ; borne 3/90.
+Plancher 0/90 ; borne 1/90.
+
+---
+
+Révision du 2026-07-10 (suite à la revérification ADR-0004) : borne de sévérité ramenée de 3/90 à 1/90 — le § 5 de la fiche déclare lui-même que « la seule borne possible concerne C14 » ; C14=1 au coefficient 1 donne 1 point, et la valeur 3/90 ne correspondait à aucune combinaison de critères instruite par la fiche.
 

@@ -1,5 +1,8 @@
 # Manifest sources - corpus Mgr Marcel Lefebvre
 
+> Publication du 2026-07-10 : les fichiers sources listes ci-dessous sont conserves LOCALEMENT et ne figurent pas dans le depot public (ouvrages ou contenus sous droit ; voir docs/AVERTISSEMENT-SOURCES.md).
+
+
 Date de collecte : 2026-07-09.
 
 Statut : corpus local disponible, non exhaustif de toute l'oeuvre de Mgr Lefebvre. Les textes ci-dessous ont ete recuperes depuis les pages publiques d'ebooks de La Porte Latine, puis convertis en Markdown avec `pandoc` pour analyse interne. Les fichiers sources ne doivent pas etre republies integralement dans les livrables d'analyse.

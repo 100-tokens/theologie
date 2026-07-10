@@ -1,6 +1,8 @@
 # FICHE D'ANALYSE — DEI VERBUM (Constitution dogmatique sur la Révélation divine)
 
-> Analyse conduite selon `../../03-matrice/matrice-evaluation.md` (règles § 5 obligatoires) et `00-METHODOLOGIE.md` (corpus normatif clos au 8 décembre 1965 ; règle 5.4 suspendue : *Dei Verbum* ne peut se légitimer lui-même ; *Divino Afflante Spiritu* 1943 recevable ; tensions signalées, non tranchées). Textes cités intégralement dans `textes-sources/extraits-dei-verbum.md`.
+> Analyse conduite selon `../../03-matrice/matrice-evaluation.md` (règles § 5 obligatoires) et `00-METHODOLOGIE.md` (corpus normatif clos à 1950 : *Syllabus* 1864 → *Humani Generis* 1950, conformément à ADR-0002 ; position de lecture déclarée au 8 décembre 1965 — cadre d'analyse, non borne du corpus normatif ; *Dei Verbum* ne peut se légitimer lui-même, et ni Vatican II ni le magistère postérieur ne servent de norme à décharge ou de grief à charge ; *Divino Afflante Spiritu* 1943 recevable ; tensions signalées, non tranchées). Textes cités intégralement dans `textes-sources/extraits-dei-verbum.md`.
+>
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : en-tête et dernière réserve mis en conformité avec ADR-0002 (corpus normatif clos à 1950 ; la position de lecture au 8 décembre 1965 demeure un cadre d'analyse déclaré) ; ajout du § 4bis — double lecture chiffrée dérivée des lectures suspectes déjà instruites aux § 5–6 (plancher charitable 8/90 inchangé, borne de sévérité 9/90, classification stable). Aucune note du § 2 n'est modifiée.
 
 ## 1. Identification
 
@@ -53,6 +55,25 @@
 
 Score 8/90 : haut de la tranche 0–9, du fait de trois ambiguïtés cotées 1 concentrées sur les critères à fort coefficient (C3, C4) et sur l'Écriture (C5).
 
+## 4bis. Double lecture chiffrée : plancher charitable / borne de sévérité
+
+Dispositif exigé par la matrice (§ 4, « Double lecture ») ; les notes de borne sont dérivées exclusivement des lectures suspectes déjà instruites dans la présente fiche (§ 5.a, § 6), sans réanalyse du texte conciliaire.
+
+**Plancher charitable : 8/90** — le score du § 2 (C3 = 1 ; C4 = 1 ; C5 = 1).
+
+**Borne de sévérité : 9/90.** Montées et maintiens, critère par critère :
+
+| Critère | Plancher | Borne | Points ajoutés | Motivation (renvois internes) |
+|---|---|---|---|---|
+| C3 (coef. 3), C4 (coef. 3), C5 (coef. 2) | 1 | 1 | 0 | Les trois ambiguïtés (art. 8 ; art. 11) sont déjà cotées au maximum défendable : la note 2 exigerait que le sens condamné soit le présupposé nécessaire du propos, ce que le texte exclut textuellement — clôture de la Révélation affirmée en toutes lettres (art. 4), aucune affirmation d'un changement de sens des dogmes, prémisse universelle de l'art. 11 avec note 21 (Providentissimus). « Sens catholique naturel disponible → jamais 2 » (§ 2, C5). |
+| C14 (coef. 1) | 0 | 1 | +1 | § 6.5 : la formule inversée de l'art. 10 (« ce Magistère n'est pas au-dessus de la Parole de Dieu »), nouvelle par rapport au langage reçu sur un point central (L 4 et 6 en arrière-plan). Au plancher, l'explicitation immédiate du sens (ministre du dépôt, non auteur) et le garde-fou du critère imposent 0 ; en lecture sévère, la nouveauté de formule se cote 1 (P §73 ; HG « expressions flottantes et vagues »). Non-double comptage respecté : ce fait lexical n'est coté sous aucun critère doctrinal (C11 = 0) ; les reformulations des art. 8 et 11 restent portées par C3, C4 et C5. |
+
+Calcul : 8 (plancher) + 1×1 (C14) = **9/90**.
+
+Restent à 0 même en lecture sévère, pour des motifs textuels (non de simple charité) : **C6** — l'historicité des Évangiles est affirmée « sans hésiter » (*incunctanter*, art. 19) : le texte affirme explicitement le contraire de la thèse condamnée (échelle, note 0), le vocabulaire rédactionnel étant borné par « vera et sincera » (§ 6.4) ; **C11** — le monopole d'interprétation authentique du « seul Magistère vivant » (art. 10) contredit textuellement L 4 et 6 (§ 6.5) ; **C2** — la foi est définie avec DF ch. 3 (art. 5), et le vocabulaire de l'expérience de l'art. 8 (§ 6.3) est déjà porté par C3 (règle d'harmonisation n° 1 : un même fait lexical ne se compte pas deux fois) ; **C7** — la méthode des genres littéraires est expressément couverte par DAS 1943 (corpus clos) et la subordination affirmée (art. 12 in fine ; art. 23). Aucune note 2 n'est défendable nulle part.
+
+**Stabilité de la classification : stable.** Le plancher (8/90) et la borne de sévérité (9/90) tombent dans la même classe « aucun indice sérieux » (0–9), la borne au plafond exact de la classe : toute montée supplémentaire qui serait démontrée depuis la fiche ferait basculer la lecture sévère en « tendances modernistes » ; en l'état, aucune ne l'est. Sauf démonstration contraire conduite à partir de la présente fiche, les deux scores restent dans la classe 0–9.
+
 ## 5. Jugement motivé (rédigé)
 
 **(a) Thèses relevées.** Aucune thèse condamnée n'est affirmée, ni explicitement (note 3) ni comme présupposé nécessaire (note 2). Trois formulations cotées 1 :
@@ -90,4 +111,4 @@ Conformément à `00-METHODOLOGIE.md` (règle 5.4 in fine : signaler, ne pas tra
 - Le présent jugement porte sur des formulations objectivement présentes dans le texte, confrontées aux condamnations de 1864–1950 ; il ne juge ni intentions ni personnes et ne se substitue pas à l'autorité ecclésiastique, seule habilitée à qualifier canoniquement.
 - *Dei Verbum* est un **acte du magistère suprême** (concile œcuménique approuvé par le pape) : la matrice, conçue pour des textes d'auteurs privés, ne peut produire ici qu'un **constat textuel** de présence, d'absence ou d'ambiguïté. Les tensions relevées entre actes magistériels sont signalées, non tranchées (règle 5.4 in fine ; méthodologie du dossier).
 - La *Notificatio* du 15 novembre 1965 précise elle-même le régime d'autorité du texte ; son application relève de l'interprétation théologique autorisée, non de cet outil.
-- Corpus clos au 8 décembre 1965 : aucune réception, aucun commentaire, aucun acte postérieur n'a été utilisé, ni à charge ni à décharge.
+- Corpus normatif clos à 1950 (ADR-0002) ; position de lecture au 8 décembre 1965 : aucune réception, aucun commentaire, aucun acte postérieur n'a été utilisé, ni à charge ni à décharge.

@@ -1,5 +1,7 @@
 # Synthèse - Église catholique en France / CEF
 
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : la liste « Textes avec borne sévère la plus élevée » s'arrêtait à la fiche n° 254 et omettait les 10 fiches à borne ≥ 4/90 situées après (n° 255, 262, 269, 270, 272, 273, 274, 281, 287, 293) ; elles sont ajoutées, après vérification par script des 304 fiches du dossier, et le critère d'inclusion de la liste (borne ≥ 4/90) est rendu explicite. Les agrégats du corpus, recalculés par le même script, sont inchangés (plancher cumulé 0/27360 ; borne cumulée 707/27360 ; moyennes 0,00 et 2,33/90 ; 0,26/10 ; aucune fiche à borne ≥ 10/90).
+
 ## Corpus
 
 Corpus retenu : les **304 entrées** de la rubrique officielle `Textes et déclarations` de la Conférence des évêques de France.
@@ -23,7 +25,7 @@ Le corpus CEF est principalement constitué de déclarations, communiqués, hom�
 
 La borne sévère monte ponctuellement sur C2, C10 et C14 lorsque le texte emploie le vocabulaire de l'expérience, de la gouvernance, de l'adaptation au monde contemporain, du dialogue interreligieux ou de l'écologie. Ces marqueurs restent majoritairement rhétoriques, pastoraux ou prudentiels ; ils ne suffisent pas à établir une évolution du dogme, une révélation immanente ou une insubordination au magistère.
 
-## Textes avec borne sévère la plus élevée
+## Textes avec borne sévère la plus élevée (borne ≥ 4/90)
 
 - 002. À nos amis, frères et sœurs juifs | Tribune de la Conférence des évêques de France sur les 80 ans de la libération d’Auschwitz et des camps de la mort : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/560549-a-nos-amis-freres-et-soeurs-juifs-tribune-de-la-conference-des-eveques-de-france-sur-les-80-ans-de-la-liberation-dauschwitz-et-des-camps-de-la-mort/
 - 005. Plaidoyer de la Conférence des responsables de culte en France (CRCF) vers la COP28 : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/547002-plaidoyer-de-la-conference-des-responsables-de-culte-en-france-vers-la-cop28/
@@ -65,6 +67,16 @@ La borne sévère monte ponctuellement sur C2, C10 et C14 lorsque le texte emplo
 - 243. Discours de clôture de l’Assemblée plénière d’avril 2009 : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/367695-discours-de-cloture-de-lassemblee-pleniere-davril-2009/
 - 250. Discours d’ouverture de l’Assemblée plénière de novembre 2008 : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/367851-discours-douverture-de-lassemblee-pleniere-de-novembre-2008/
 - 254. Lettre des Conférences nationales des Évêques catholiques aux responsables des États membres du G8 : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368139-lettre-des-conferences-nationales-des-eveques-catholiques-aux-responsables-des-etats-membres-du-g8/
+- 255. Comment chrétiens et musulmans parlent-ils de Dieu ? : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368157-comment-chretiens-et-musulmans-parlent-ils-de-dieu-2/
+- 262. Repères dans une économie mondialisée : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368463-reperes-dans-une-economie-mondialisee/
+- 269. Allocution à la séance d’ouverture de l’Assemblée de l’ACEAC : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368571-allocution-a-la-seance-douverture-de-lassemblee-de-laceac/
+- 270. Repères dans une économie mondialisée : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368589-reperes-dans-une-economie-mondialisee-2/
+- 272. Rapports de l’Eglise catholique avec les Etats. Principes et modalités : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368623-rapports-de-leglise-catholique-avec-les-etats-principes-et-modalites/
+- 273. L’Eglise catholique dans la France d’aujourd’hui : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368625-leglise-catholique-dans-la-france-daujourdhui/
+- 274. Responsabilité de l’État et exercice des cultes en France : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368627-responsabilite-de-letat-et-exercice-des-cultes-en-france/
+- 281. La France et l’Allemagne prennent ensemble leurs responsabilités : 0/90, borne 4/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368715-la-france-et-lallemagne-prennent-ensemble-leurs-responsabilites/
+- 287. Poursuivre la construction européenne : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/368755-poursuivre-la-construction-europeenne/
+- 293. Le travail est-il bon pour l’homme ? : 0/90, borne 5/90 - https://eglise.catholique.fr/conference-des-eveques-de-france/textes-et-declarations/369055-le-travail-est-il-bon-pour-lhomme/
 
 ## Tableau
 

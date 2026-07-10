@@ -2,7 +2,7 @@
 
 Date : 2026-07-09. Mise à jour : 2026-07-10 (création de `01-magistere/` et `03-matrice/`).
 
-> Note 2026-07-10 : les analyses produites avant l'uniformisation (dont `04-analyses/vatican2/99B-SCORE-CORPUS-NEO-MODERNISME-VATICAN-II.md`, cotée sous les 5 anciennes classes et les drapeaux « signal ») sont dites « avant uniformisation 2026-07 » (ADR-0004).
+> Note 2026-07-10 : les analyses produites avant l'uniformisation sont dites « avant uniformisation 2026-07 » (ADR-0004). Le `04-analyses/vatican2/99B-SCORE-CORPUS-NEO-MODERNISME-VATICAN-II.md` a été mis à niveau le jour même (4 classes canoniques, drapeaux contraignants, formule anti-biais verbatim ; scores inchangés : 12,5/90 et 19,2/90).
 
 ## Structure du module
 

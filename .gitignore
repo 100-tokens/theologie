@@ -1,4 +1,6 @@
-# Artefacts systeme
+# ---------------------------------------------------------------------------
+# Artefacts systeme et outillage
+# ---------------------------------------------------------------------------
 .DS_Store
 
 # Python
@@ -6,10 +8,44 @@
 __pycache__/
 *.pyc
 
-# Obsidian : etat de session local (la config partagee reste versionnee)
-.obsidian/workspace*.json
-.obsidian/cache
+# Obsidian : configuration et etat de session locaux (jamais publies)
+.obsidian/
 
 # Fichiers temporaires
 tmp/
 tmp-*.json
+
+# ---------------------------------------------------------------------------
+# Sources sous droit, conservees LOCALEMENT et jamais publiees
+# (AGENTS.md, Fichiers et hygiene n°4 : citer sobrement, ne pas republier ;
+#  detail : docs/AVERTISSEMENT-SOURCES.md)
+# ---------------------------------------------------------------------------
+# A. Gesche, Dieu pour penser III — scans et OCR du chapitre etudie
+modernisme/04-analyses/ponctuelles/gesche-texte-a/pages/
+modernisme/04-analyses/ponctuelles/gesche-texte-a/half-pages/
+modernisme/04-analyses/ponctuelles/gesche-texte-a/ocr/
+modernisme/04-analyses/ponctuelles/gesche-texte-a/textes-sources/
+
+# B. Sesboue, Croire — extraits etendus (snapshots archive.org)
+modernisme/04-analyses/ponctuelles/sesboue-croire/sesboue-snapshot-*.txt
+modernisme/04-analyses/ponctuelles/sesboue-croire/sesboue-croire-snippets.json
+modernisme/04-analyses/ponctuelles/sesboue-croire/sesboue-croire-search-map.json
+
+# Mgr Lefebvre — ebooks La Porte Latine et conversions integrales
+modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/ebooks/
+modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/textes-sources/
+modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/sources-html/
+
+# G. Weigel — extrait officiel Hachette et conference EPPC
+sources/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub
+sources/weigel-pour-la-sanctification-du-monde/the-catholic-journey-to-religious-freedom-eppc-2017.html
+
+# Blog Regard theologique — captures integrales des articles
+sources/regard-theologique-blog/raw/
+sources/regard-theologique-blog/textes/
+
+# Debat YouTube — transcriptions
+sources/youtube/syT5fE2BY5s/transcript-*
+
+# Dossier FSSPX/Vatican II — captures de sites tiers
+dossiers/fsspx-vatican2/documents/

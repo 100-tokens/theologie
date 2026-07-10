@@ -5,21 +5,21 @@ Corpus analysé : les seize textes promulgués du concile Vatican II.
 Langue de référence : latin promulgué.  
 Statut : analyse de corpus par codeur unique ; fiabilité inter-codeurs non calculée.[^m1]
 
-## 1. Principe probatoire
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : ajout du `Syllabus` (1864) à l'énumération du corpus normatif (§ 1) ; dénomination du score clarifiée — « score corpus » désigne la cotation des seize documents promulgués traités comme un seul macro-texte, non une agrégation des seize fiches individuelles (§ 2) ; borne de sévérité portée de 23/90 à 25/90 par intégration de C9 = 1 (silences eucharistiques, lecture suspecte chiffrée par la fiche 01 § 4bis et vérifiée sur les seize textes latins — seul critère où le chiffrage des fiches 01, 02, 03 et 07 dépassait la borne par critère du 99D ; contrôle lexical § 3 complété) ; conclusion § 7 corrigée : la borne sévère comprend une note 2 sur C14, elle ne procède pas d'une simple accumulation de niveau 1. Plancher 9/90 revérifié et inchangé.
 
 Cette analyse est reconstruite depuis les textes primaires, leur langue de référence, la matrice locale du modernisme et le corpus conciliaire antérieur disponible localement. Les connaissances générales du modèle, la réception historique du concile et les lectures apologétiques ou polémiques ne sont pas utilisées comme preuves.[^m2]
 
-La matrice mesure uniquement le modernisme au sens du corpus normatif retenu dans le dossier : `Lamentabili sane exitu`, `Pascendi dominici gregis`, le serment antimoderniste, `Dei Filius`, `Providentissimus Deus`, `Divino afflante Spiritu` et `Humani generis`. Elle ne mesure pas directement la liberté religieuse, le droit public chrétien, l'indifférentisme libéral, la validité du concile, la prudence pastorale ni les intentions des Pères conciliaires.[^m3]
+La matrice mesure uniquement le modernisme au sens du corpus normatif retenu dans le dossier : le `Syllabus` de 1864, `Lamentabili sane exitu`, `Pascendi dominici gregis`, le serment antimoderniste, `Dei Filius`, `Providentissimus Deus`, `Divino afflante Spiritu` et `Humani generis`. Elle ne mesure pas directement la liberté religieuse, le droit public chrétien, l'indifférentisme libéral, la validité du concile, la prudence pastorale ni les intentions des Pères conciliaires.[^m3]
 
 Le corpus latin des conciles antérieurs à Vatican II a été consulté pour éviter les jugements de nouveauté fondés sur impression. Une présence ou une absence lexicale ne suffit jamais à prouver une erreur moderniste. Elle sert seulement à qualifier le type de difficulté : nouveauté de mot, changement possible de sens, tension doctrinale ou simple variation pastorale.[^m4]
 
 ## 2. Résultat
 
-Le score corpus doctrinal au plancher est de **9 / 90**. Il relève donc de la classe **aucun indice moderniste sérieux**, mais se situe au bord supérieur de cette classe.
+Le score corpus au plancher est de **9 / 90**. « Score corpus » désigne ici la cotation des seize documents promulgués traités comme un seul macro-texte ; il ne s'agit pas d'une agrégation des scores des seize fiches individuelles. Il relève donc de la classe **aucun indice moderniste sérieux**, mais se situe au bord supérieur de cette classe.
 
-La borne sévère est de **23 / 90**. Elle relève de la classe **tendances modernistes**. La classification est donc **non stable** dans l'intervalle compris entre le plancher et la borne sévère.
+La borne sévère est de **25 / 90**. Elle atteint, au sens purement matériel du score, le seuil exact de la classe **orientation moderniste caractérisée** ; sa composition — neuf critères à la note 1, un seul critère (C14) à la note 2, aucune note 3, aucun drapeau rouge — doit être lue avec cette réserve. La classification est donc **non stable** dans l'intervalle compris entre le plancher et la borne sévère.
 
-Ce résultat signifie que les textes de Vatican II présentent des ambiguïtés modernistes faibles, mais réelles, principalement autour de la Tradition, de l'inerrance biblique, du vocabulaire de l'expérience, des signes des temps et de l'adaptation pastorale. Il ne signifie pas que le corpus affirme le système moderniste condamné par saint Pie X. Aucune thèse moderniste de niveau 2 ou 3 n'est établie au plancher.[^m5]
+Ce résultat signifie que les textes de Vatican II présentent des ambiguïtés modernistes faibles, mais réelles, principalement autour de la Tradition, de l'inerrance biblique, du vocabulaire de l'expérience, des signes des temps et de l'adaptation pastorale, ainsi que, en lecture sévère seulement, des silences eucharistiques. Il ne signifie pas que le corpus affirme le système moderniste condamné par saint Pie X. Aucune thèse moderniste de niveau 2 ou 3 n'est établie au plancher.[^m5]
 
 ## 3. Contrôle lexical conciliaire
 
@@ -36,6 +36,8 @@ Le contrôle lexical a porté sur les seize textes latins de Vatican II et sur l
 | `conscientia` | 73 | 132 | Le mot est ancien ; la question décisive est le rôle doctrinal donné à la conscience. |
 | `proficit` | 2 | 5 | Le vocabulaire du progrès n'est pas inédit ; son application à la Tradition doit être jugée en contexte. |
 | `experiuntur` | 7 | 0 | Marqueur possible d'une langue d'expérience ; il ne devient probant qu'avec le contexte doctrinal. |
+| `transsubstant*` | 0 | 14 | Silence, dans les seize textes, sur un vocable reçu des conciles antérieurs (Latran IV, Florence, Trente) ; porté à la borne de sévérité sous C9, non coté au plancher (Trente incorporé par référence, `Sacrosanctum concilium` 55).[^m20] |
+| `propitiat*` | 0 | 14 | Même statut : le caractère propitiatoire du sacrifice (Trente) n'apparaît nulle part dans le corpus ; silence porté à la borne de sévérité sous C9.[^m20] |
 
 Pour les premiers conciles, souvent grecs dans leur langue d'origine, le latin disponible localement doit être traité comme un contrôle de travail. Une conclusion philologique définitive demanderait le contrôle du grec ou d'une édition critique.[^m7]
 
@@ -51,7 +53,7 @@ Pour les premiers conciles, souvent grecs dans leur langue d'origine, le latin d
 | C6. Dissolution de l'historicité des Évangiles | 0 | 0 | R0 | T0 | D3 | 0 | `Dei verbum` affirme explicitement l'historicité des Évangiles. |
 | C7. Critique érigée en règle souveraine | 0 | 1 | R1 | T2 | D3 | 0 | Les méthodes et les sciences sont admises, mais sous la règle de la Tradition, de l'analogie de la foi et du Magistère. |
 | C8. Dissociation du Christ de l'histoire et du Christ de la foi | 0 | 1 | R1 | T3 | D3 | 0 | Le Christ historique, Verbe incarné, mort et ressuscité, est affirmé. |
-| C9. Genèse communautaire des sacrements | 0 | 0 | R0 | T0 | D3 | 0 | Les sacrements sont présentés comme dons du Christ et de l'Église, non comme produits communautaires. |
+| C9. Genèse communautaire des sacrements | 0 | 1 | R1 | T3 | D3 | 0 | Les sacrements sont présentés comme dons du Christ et de l'Église, non comme produits communautaires. La borne sévère ne vient que du silence, dans les seize textes, sur le vocabulaire eucharistique reçu (transsubstantiation, propitiation), là où `Sacrosanctum concilium` 7 et 47 légifèrent sur la messe ; l'incorporation de Trente par référence (SC 55) impose 0 au plancher. |
 | C10. Église non instituée par le Christ ou constitution mutable | 0 | 1 | R2 | T3 | D3 | 0 | `subsistit in` et la collégialité sont sensibles, mais l'institution divine, la hiérarchie, la primauté et la note explicative préalable empêchent de coter au plancher. |
 | C11. Insubordination au Magistère | 0 | 0 | R0 | T0 | D3 | 0 | Le Magistère vivant, l'assentiment et l'autorité enseignante sont affirmés. |
 | C12. Double vérité | 0 | 0 | R0 | T0 | D2 | 0 | Aucun dualisme entre foi et histoire, ou entre foi et science, n'est établi. |
@@ -76,9 +78,10 @@ Critère 1 : 0 → 1 = +3
 Critère 2 : 0 → 1 = +3
 Critère 7 : 0 → 1 = +2
 Critère 8 : 0 → 1 = +3
+Critère 9 : 0 → 1 = +2
 Critère 10 : 0 → 1 = +2
 Critère 14 : 1 → 2 = +1
-Total = 23 / 90
+Total = 25 / 90
 ```
 
 ## 5. Points sensibles instruits
@@ -117,6 +120,14 @@ Or `Lumen gentium` affirme l'institution divine, la succession apostolique, la h
 
 Le critère reçoit donc 0 au plancher et 1 seulement dans la borne sévère.
 
+### Silences eucharistiques
+
+`Sacrosanctum concilium` légifère sur la messe et la présente comme le sacrifice qui perpétue celui de la croix : `Sacrificium Crucis in saecula ... perpetuaret` (SC 47 ; voir aussi SC 7). Or le vocabulaire eucharistique reçu des conciles antérieurs — `transsubstantiatio` (Latran IV, Florence, Trente) et le caractère propitiatoire du sacrifice (Trente) — n'apparaît nulle part, ni dans la constitution ni dans les quinze autres textes : le contrôle lexical donne zéro occurrence des familles `transsubstant*` et `propitiat*` dans les seize textes latins de Vatican II, contre quatorze occurrences de chacune dans le corpus conciliaire antérieur local.[^m20]
+
+Dans une lecture catholique, ce silence est couvert par l'incorporation de Trente par référence (SC 55 : `firmis principiis dogmaticis a Concilio Tridentino statutis`) et par la doctrine sacramentaire affirmée dans tout le corpus : les sacrements demeurent des dons du Christ et de l'Église. Dans une lecture suspecte, il s'agit d'un silence qualifié là où le sujet exigeait le verrou reçu, sur le point même où `Humani generis` signalait la réduction de la transsubstantiation à un certain symbolisme. Cette lecture suspecte, instruite et chiffrée dans la fiche de `Sacrosanctum concilium` (§ 5.a.3 et § 4bis), vaut pour le macro-texte, puisqu'aucun autre document du corpus ne fournit les vocables manquants.
+
+Le critère de la genèse communautaire des sacrements reste donc coté 0 au plancher et reçoit la note 1 dans la borne sévère. Le fait lexical eucharistique est porté par ce seul critère et n'est pas recompté sous la rhétorique de la nouveauté (règle de non-double comptage).
+
 ### Adaptation et rénovation
 
 Le vocabulaire de l'adaptation et de la rénovation est très fréquent dans le corpus. Le contrôle lexical donne quarante-six occurrences de la famille `accommodat*` et cinquante-cinq occurrences de la famille `renovat*` dans les textes latins de Vatican II.[^m17]
@@ -139,7 +150,7 @@ Aucun drapeau rouge moderniste n'est activé.
 
 Vatican II, traité comme macro-texte, présente des ambiguïtés modernistes faibles et localisées. Elles portent principalement sur la Tradition, l'inerrance, le vocabulaire de l'expérience, les signes des temps et l'adaptation. Les décharges structurelles sont toutefois fortes : clôture de la Révélation, historicité évangélique, institution divine de l'Église, autorité du Magistère, doctrine sacramentaire, respect de la Tradition et clause `eodem sensu`.[^m19]
 
-Le score probatoire reste donc **9 / 90** au plancher. La borne sévère atteint **23 / 90**, ce qui montre qu'une lecture plus stricte peut classer le corpus dans les tendances modernistes. Cette montée se fait toutefois par accumulation d'ambiguïtés de niveau 1, non par présence d'une thèse moderniste implicite nécessaire ou explicitement affirmée.
+Le score probatoire reste donc **9 / 90** au plancher. La borne sévère atteint **25 / 90**, au seuil matériel de la classe de l'orientation moderniste caractérisée : une lecture plus stricte peut donc classer le corpus au-delà des simples tendances modernistes. Cette montée se fait par accumulation d'ambiguïtés et de silences qualifiés de niveau 1 et par le passage du critère de la rhétorique de l'adaptation à la note 2 — niveau qui, au sens de l'échelle, tient la thèse condamnée pour présupposé nécessaire du propos dans la lecture sévère — sans qu'aucune thèse moderniste soit explicitement affirmée ni qu'aucun drapeau rouge soit activé.
 
 Cette conclusion ne qualifie pas canoniquement le concile et ne juge pas les intentions de ses auteurs. Elle indique seulement ce que la matrice locale du modernisme permet d'établir à partir des textes latins disponibles.
 
@@ -154,7 +165,7 @@ Cette réanalyse est une analyse de corpus par codeur unique. Elle n'a pas fait 
 [^m3]: Matrice utilisée : `modernisme/03-matrice/matrice-evaluation.md`. Sources normatives : `sources/magistere/preconciliaire/traduction-travail-fr/lamentabili-1907-texte-integral.md`, `modernisme/01-magistere/01-pascendi-1907.md`, `modernisme/01-magistere/03-serment-antimoderniste-1910.md`, `modernisme/01-magistere/04-contexte-anterieur.md`, `modernisme/01-magistere/05-posterite-confirmations.md`.
 [^m4]: Règle locale sur la nouveauté conciliaire : `skills/references/corpus-conciliaire-pre-vatican2.md`. Manifest du corpus latin conciliaire : `sources/conciles-oecumeniques/00-MANIFEST-CONCILES-LATIN.md`.
 [^m5]: Échelle et drapeaux rouges : `modernisme/03-matrice/matrice-evaluation.md`, sections "Échelle de cotation", "Classification" et "Drapeaux rouges".
-[^m6]: Comptage effectué par recherche plein texte locale sur `sources/magistere/vatican2/langue-reference-latin/` et `sources/conciles-oecumeniques/latin-text/`. Les motifs recherchés sont ceux du tableau : `signa temporum`, `eodem sensu`, `nostrae salutis causa`, `subsistit in`, `accommodat`, `renovat`, `conscientia`, `proficit`, `experiuntur`.
+[^m6]: Comptage effectué par recherche plein texte locale sur `sources/magistere/vatican2/langue-reference-latin/` et `sources/conciles-oecumeniques/latin-text/`. Les motifs recherchés sont ceux du tableau : `signa temporum`, `eodem sensu`, `nostrae salutis causa`, `subsistit in`, `accommodat`, `renovat`, `conscientia`, `proficit`, `experiuntur` ; motifs ajoutés lors de la révision du 2026-07-10 : `transsubstant`, `propitiat` (voir [^m20]).
 [^m7]: Statut du corpus conciliaire latin : `skills/references/corpus-conciliaire-pre-vatican2.md`, sections "Réserve" et "Sources à privilégier".
 [^m8]: Concile Vatican II, constitution dogmatique `Dei verbum`, paragraphe 8 : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md`. Concile Vatican II, constitution pastorale `Gaudium et spes`, paragraphe 4 : `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`. Traductions françaises de travail dans les fichiers correspondants du dossier `traduction-travail-fr/`.
 [^m9]: Concile Vatican II, `Dei verbum`, paragraphe 4 ; Concile Vatican II, constitution dogmatique `Lumen gentium`, paragraphe 25. Sources latines : `sources/magistere/vatican2/langue-reference-latin/11-dei-verbum_lt.md` et `sources/magistere/vatican2/langue-reference-latin/03-lumen-gentium_lt.md`. Propositions condamnées : `Lamentabili sane exitu`, propositions 20 à 22, dans `sources/magistere/preconciliaire/traduction-travail-fr/lamentabili-1907-texte-integral.md`.
@@ -168,3 +179,4 @@ Cette réanalyse est une analyse de corpus par codeur unique. Elle n'a pas fait 
 [^m17]: Contrôle lexical local sur les seize fichiers latins de Vatican II, dossier `sources/magistere/vatican2/langue-reference-latin/`.
 [^m18]: Contrôle lexical local sur `sources/conciles-oecumeniques/latin-text/`. Voir aussi le manifeste `sources/conciles-oecumeniques/00-MANIFEST-CONCILES-LATIN.md`.
 [^m19]: Synthèse des verrous établie depuis `Dei verbum`, `Lumen gentium`, `Gaudium et spes` et les autres textes latins du corpus Vatican II, tous listés dans `sources/magistere/vatican2/LANGUES-REFERENCE-VATICAN2.md`.
+[^m20]: Contrôle lexical du 2026-07-10 (latin, insensible à la casse) : motifs `transsubstant` et `propitiat` recherchés sur les seize fichiers de `sources/magistere/vatican2/langue-reference-latin/` (0 occurrence chacun) et sur `sources/conciles-oecumeniques/latin-text/` (14 occurrences chacun, notamment Latran IV, Bâle-Ferrare-Florence et Trente). Lieux du corpus : `Sacrosanctum concilium` 7, 47 et 55, latin : `sources/magistere/vatican2/langue-reference-latin/01-sacrosanctum-concilium_lt.md`. Lecture suspecte instruite et chiffrée : `fiche-01-sacrosanctum-concilium.md`, § 5.a.3 et § 4bis. Garde normative : `Humani generis` sur la réduction de la transsubstantiation à un symbolisme.

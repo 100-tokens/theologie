@@ -11,12 +11,12 @@
 | 3 | *Mysterium Fidei* | 0/90 | 0/90 | Stable | aucune | Texte fortement anti-relativiste : transsubstantiation, formule dogmatique, meme sens, magistere, rejet de transsignification/transfinalisation comme substituts. |
 | 4 | *Christi Matri* | 0/90 | 0/90 | Stable | aucune | Appel au Rosaire pour la paix ; quasiment aucune matiere cotable. |
 | 5 | *Populorum Progressio* | 1/90 | 4/90 | Stable | C14=1 | Lexique de developpement, nouveaute sociale, "nouveau nom de la paix" ; verrous theocentriques et christologiques nets. |
-| 6 | *Sacerdotalis Caelibatus* | 0/90 | 3/90 | Stable | aucune | Reponse aux objections modernes contre le celibat ; la discipline est confirmee, non soumise au monde moderne. |
-| 7 | *Humanae Vitae* | 0/90 | 3/90 | Stable | aucune | Refus d'adapter la norme morale aux changements et aux avis d'experts ; conscience soumise a la loi morale et au magistere. |
+| 6 | *Sacerdotalis Caelibatus* | 0/90 | 1/90 | Stable | aucune | Reponse aux objections modernes contre le celibat ; la discipline est confirmee, non soumise au monde moderne. |
+| 7 | *Humanae Vitae* | 0/90 | 1/90 | Stable | aucune | Refus d'adapter la norme morale aux changements et aux avis d'experts ; conscience soumise a la loi morale et au magistere. |
 
 ## Score de corpus
 
-Somme des planchers : **3/630**. Somme des bornes : **21/630**. Aucun texte ne franchit le seuil de 10/90 ; aucune classification n'est instable.
+Somme des planchers : **3/630** (1+1+0+0+1+0+0). Somme des bornes : **17/630** (7+4+0+0+4+1+1). Aucun texte ne franchit le seuil de 10/90 ; aucune classification n'est instable.
 
 ## Drapeaux rouges
 
@@ -44,4 +44,8 @@ La zone sensible est methodologique : vocabulaire de dialogue, adaptation, devel
 - Le rapport au monde moderne dans *Ecclesiam Suam* et *Populorum Progressio* releve d'une option pastorale et sociale ; la matrice ne juge pas directement le liberalisme, l'ordre politique international ou les politiques economiques.
 - Les tensions eventuelles entre *Humanae Vitae* et des receptions posterieures sont exclues par l'agnosticisme critique : seules les phrases du texte sont cotees.
 - Les deux textes de priere (*Mense Maio*, *Christi Matri*) sont trop brefs et trop peu doctrinaux pour soutenir une cotation substantielle.
+
+---
+
+Révision du 2026-07-10 (suite à la revérification ADR-0004) : les bornes de *Sacerdotalis Caelibatus* et *Humanae Vitae* sont ramenées de 3/90 à 1/90 chacune, seule la cote hypothétique C14=1 (coefficient 1, soit 1 point) y étant motivée. Somme des bornes recalculée : 7+4+0+0+4+1+1 = 17/630 (au lieu de 21/630). Somme des planchers (3/630), seuils et classifications inchangés.
 

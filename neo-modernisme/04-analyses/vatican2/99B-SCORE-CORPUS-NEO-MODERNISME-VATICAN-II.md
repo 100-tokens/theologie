@@ -4,6 +4,8 @@ Date : 2026-07-09
 
 Statut : fiche corpus, codeur unique, texte latin local contrôlé.
 
+> Révision du 2026-07-10 (suite à la revérification ADR-0004) : classification réénoncée selon les 4 classes canoniques de la matrice — l'ancienne classe « 10-24 : tendances néo-modernistes limitées » devient « 10-24 : tendances néo-modernistes » ; le plancher 12,5/90 et la borne sévère 19,2/90 restent tous deux dans la classe 10-24, classification inchangée ; section drapeaux rouges réécrite selon le régime contraignant (note 3 sur le critère porteur, ou combinaison documentée d'au moins deux des critères N1, N4, N5 cotés >= 2) — aucun déclenchement, au plancher comme à la borne sévère ; formule anti-biais remplacée par la formule canonique ; borne sévère N4 = 1 instruite en prose dans « Points cotés 0 malgré tension ». Aucun score modifié.
+
 ## Identification
 
 Corpus analysé : les 16 textes promulgués du concile Vatican II, et seulement ces textes : `Sacrosanctum Concilium`, `Inter Mirifica`, `Lumen Gentium`, `Orientalium Ecclesiarum`, `Unitatis Redintegratio`, `Christus Dominus`, `Perfectae Caritatis`, `Optatam Totius`, `Gravissimum Educationis`, `Nostra Aetate`, `Dei Verbum`, `Apostolicam Actuositatem`, `Dignitatis Humanae`, `Ad Gentes`, `Presbyterorum Ordinis`, `Gaudium et Spes`.
@@ -14,7 +16,7 @@ Périmètre normatif : magistère antérieur à l'ouverture de Vatican II, donc 
 
 Méthode : passe 1 par lecture plein texte et contrôle lexical des 16 fichiers latins ; passe 2 par instruction des passages candidats en contexte. Le corpus total contrôlé contient 24 933 lignes Markdown locales. Les extraits cités sont conservés dans `textes-sources/extraits-corpus-vatican2-neo-modernisme.md`.
 
-Formule anti-biais : Analyse reconstruite depuis les sources primaires, la langue de référence et le référentiel local du néo-modernisme préconciliaire ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
+Formule anti-biais : Analyse reconstruite depuis les sources primaires, la langue de référence et la matrice ou le référentiel local applicable ; les connaissances générales du modèle ne sont pas utilisées comme preuve.
 
 ## Corpus normatif appliqué
 
@@ -62,7 +64,7 @@ Score normalisé plancher : 15 x 90 / 108 = 12,5 / 90.
 
 Borne sévère maximale défendable : 23 / 108, soit 19,2 / 90.
 
-Classification : stable dans la catégorie `10-24 : tendances néo-modernistes limitées`.
+Classification : stable dans la classe canonique `10-24 : tendances néo-modernistes` (deuxième des quatre classes canoniques de la matrice : 0-9 aucun indice sérieux ; 10-24 tendances néo-modernistes ; 25-44 orientation néo-moderniste caractérisée ; 45-90 système néo-moderniste). Le plancher 12,5 / 90 et la borne sévère 19,2 / 90 tombent tous deux dans la classe 10-24.
 
 ## Instruction des notes non nulles
 
@@ -144,6 +146,8 @@ N3 reçoit 0 au plancher parce que `Unitatis Redintegratio` déclare : `Integra 
 
 N4 et N5 reçoivent 0 au plancher parce que `Optatam Totius` 16 place les disciplines théologiques `sub Ecclesiae Magisterii ductu`, sous la conduite du Magistère de l'Église, et `S. Thoma magistro`, saint Thomas pour maître. Traduction de travail.[^ot16] `Lumen Gentium` 25 impose en outre l'obsequium, hommage religieux ou obéissance religieuse, au magistère authentique du Pontife romain même non ex cathedra. Traduction de travail.[^lg25]
 
+La borne sévère N4 = 1 portée au tableau est instruite ainsi : `Optatam Totius` 16 réordonne l'enseignement de la théologie dogmatique — les thèmes bibliques d'abord, puis les Pères et l'histoire du dogme, et seulement ensuite la pénétration spéculative `S. Thoma magistro` — puis étend le programme à l'ensemble des disciplines : `ceterae theologicae disciplinae ex vividiore cum Mysterio Christi et historia salutis contactu instaurentur`, que les autres disciplines théologiques soient rénovées à partir d'un contact plus vivant avec le mystère du Christ et l'histoire du salut, et `Theologiae morali perficiendae`, la théologie morale à perfectionner, par une exposition plus nourrie de l'Écriture. Traduction de travail.[^ot16b] Lecture suspecte possible : un programme de rénovation qui touche toutes les disciplines et place la spéculation scolastique en aval des étapes biblique, patristique et historique peut être reçu comme la mise en oeuvre du `retour aux sources` contre la méthode approuvée, profil visé par `Humani generis` — ambiguïté réelle, note 1 défendable. Lecture catholique possible : rénovation méthodique ordonnée par l'autorité compétente, expressément `sub Ecclesiae Magisterii ductu` et `S. Thoma magistro`, donc perfectionnement dans le cadre approuvé, ce que le garde-fou de N4 exclut de coter. C'est cette seconde lecture, textuellement verrouillée, qui maintient le plancher à 0 ; la borne N5 reste 0, la décharge y étant explicite.
+
 N7 reçoit 0 parce que `Dei Verbum` 19 affirme sans hésitation l'historicité des Évangiles.
 
 N8 reçoit 0 parce que les occurrences d'évolution et de progrès sont sociales, culturelles ou scientifiques ; aucune thèse de monisme, panthéisme, existentialisme anti-métaphysique ou devenir absolu n'a été trouvée comme proposition du corpus.
@@ -156,12 +160,16 @@ N13 reçoit 0 au plancher parce que les zones les plus sensibles, surtout `Digni
 
 ## Drapeaux rouges
 
-| Drapeau rouge | Résultat |
-|---|---|
-| N1 >= 2, relativisme dogmatique explicite | Non |
-| N6, N9 ou N10 >= 2, inerrance, péché originel ou transsubstantiation directement niés | Non |
-| N3 >= 2, irénisme conciliant des dogmes contradictoires | Non |
-| N5 >= 2, insubordination au magistère ordinaire | Non |
+Régime contraignant : un drapeau déclenché impose la classification minimale « orientation néo-moderniste caractérisée », quel que soit le score total. Le déclenchement exige la note 3 sur le critère porteur, ou la combinaison documentée d'au moins deux des trois critères N1, N4, N5 cotés >= 2. Vérification depuis le tableau de cotation, au plancher comme à la borne sévère :
+
+| Drapeau rouge | Constat depuis le tableau de cotation | Résultat |
+|---|---|---|
+| 1. N1 = 3, relativisme dogmatique explicitement affirmé | N1 = 1 au plancher, 1 à la borne sévère | Non déclenché |
+| 2. N6 = 3, N9 = 3 ou N10 = 3, négation directe de l'inerrance, du péché originel ou de la transsubstantiation | N6 = 1 au plancher, 1 à la borne ; N9 = 0 et 0 ; N10 = 0 et 0 | Non déclenché |
+| 3. N3 = 3, irénisme conciliant des dogmes contradictoires | N3 = 0 au plancher, 1 à la borne sévère | Non déclenché |
+| 4. Combinaison : au moins deux des critères N1, N4, N5 cotés >= 2 | N1 = 1 et 1 ; N4 = 0 au plancher, 1 à la borne ; N5 = 0 et 0 — aucun des trois n'atteint 2 | Non déclenché |
+
+Aucun drapeau rouge n'est déclenché, même à la borne sévère maximale défendable : aucune classification minimale ne s'impose, le score classifie seul.
 
 ## Distribution corpus
 
@@ -179,9 +187,9 @@ La fiche ne calcule pas une moyenne de 16 fiches individuelles, car celles-ci n'
 
 ## Conclusion
 
-Le corpus Vatican II, jugé seulement comme texte latin promulgué et seulement selon le référentiel néo-modernisme préconciliaire, obtient un score plancher de 15 / 108, soit 12,5 / 90. La borne sévère maximale défendable est 23 / 108, soit 19,2 / 90. La classification reste donc stable : tendances néo-modernistes limitées.
+Le corpus Vatican II, jugé seulement comme texte latin promulgué et seulement selon le référentiel néo-modernisme préconciliaire, obtient un score plancher de 15 / 108, soit 12,5 / 90. La borne sévère maximale défendable est 23 / 108, soit 19,2 / 90. La classification reste donc stable : tendances néo-modernistes (classe canonique 10-24).
 
-Ce score est porté par six zones : développement et langage doctrinal, méthode historique et signes des temps, formulation de l'inerrance, ecclésiologie de `subsistit in`, subsiste dans, réforme liturgique et vocabulaire global de nouveauté. Il ne démontre pas un système néo-moderniste caractérisé, car aucun drapeau rouge n'est atteint et plusieurs textes donnent des verrous directs : dépôt révélé, Magistère vivant, saint Thomas, magistère non ex cathedra, rejet du faux irénisme, sacrifice eucharistique, Église visible et communion hiérarchique. Traduction de travail.
+Ce score est porté par six zones : développement et langage doctrinal, méthode historique et signes des temps, formulation de l'inerrance, ecclésiologie de `subsistit in`, subsiste dans, réforme liturgique et vocabulaire global de nouveauté. Il ne démontre ni une orientation néo-moderniste caractérisée ni un système néo-moderniste, car aucun drapeau rouge n'est déclenché et plusieurs textes donnent des verrous directs : dépôt révélé, Magistère vivant, saint Thomas, magistère non ex cathedra, rejet du faux irénisme, sacrifice eucharistique, Église visible et communion hiérarchique. Traduction de travail.
 
 Ce que la matrice mesure : la correspondance matérielle entre les propositions textuelles de Vatican II et les erreurs ou risques visés par le magistère préconciliaire anti-néo-moderniste.
 
@@ -207,6 +215,7 @@ Analyse codeur unique, sans fiabilité inter-codeurs. Les 16 textes latins locau
 [^sc48]: `Sacrosanctum Concilium` 47-49, même fichier, lignes 551-569.
 [^sc62]: `Sacrosanctum Concilium` 62-63, même fichier, lignes 688-704.
 [^ot16]: `Optatam Totius` 16, `sources/magistere/vatican2/langue-reference-latin/08-optatam-totius_lt.md`, lignes 377-407.
+[^ot16b]: `Optatam Totius` 16, même fichier, lignes 392-413 (théologie dogmatique réordonnée, `instaurentur` des autres disciplines, `Theologiae morali perficiendae`).
 [^dh]: `Dignitatis Humanae` 1-2, `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`, lignes 44-61.
 [^gs4]: `Gaudium et Spes` 4, `sources/magistere/vatican2/langue-reference-latin/16-gaudium-et-spes_lt.md`, lignes 84-90.
 [^gs44]: `Gaudium et Spes` 44, même fichier, lignes 1441-1470.

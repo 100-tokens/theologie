@@ -1,4 +1,6 @@
 # ANALYSE DES TEXTES DE VATICAN II SELON LA MATRICE DU MODERNISME
+
+> Harmonisation du 2026-07-10 (ADR-0002) : le corpus normatif est clos à 1950 (Syllabus 1864 → Humani Generis 1950). La « position de l'analyste au 8 décembre 1965 » décrite ci-dessous demeure le cadre de lecture de ce cycle (aucune source postérieure au concile, ni à charge ni à décharge), mais elle n'est pas une borne du corpus normatif : aucun document de 1950-1965 ne peut servir de norme. La suspension de l'ancienne règle 5.4 est devenue sans objet : la règle a été refondée sur le corpus clos (Divino Afflante Spiritu 1943, Providentissimus Deus 1893).
 ## Note méthodologique — à lire avant toute fiche
 
 **Position de l'analyste.** L'exercice se place au 8 décembre 1965, jour de la clôture du concile. L'analyste dispose des seize textes promulgués et du magistère antérieur au concile ; il ignore tout de la réception, des controverses et du magistère postérieurs. Aucune source postérieure au 8 décembre 1965 n'est retenue, ni à charge ni à décharge. Aucune critique formulée par des tiers n'est reprise : l'analyse procède de la seule confrontation des textes conciliaires avec le corpus normatif.

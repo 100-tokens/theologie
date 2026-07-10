@@ -1,6 +1,6 @@
 # tools/ — scripts de constitution de corpus
 
-Scripts Python one-shot (déjà exécutés pour la plupart) qui téléchargent des textes depuis leurs sources officielles et génèrent fichiers locaux, fiches et manifests. **Tous s'exécutent depuis la racine du projet** (`la racine du projet`) : les chemins sont relatifs à la racine.
+Scripts Python one-shot (déjà exécutés pour la plupart) qui téléchargent des textes depuis leurs sources officielles et génèrent fichiers locaux, fiches et manifests. **Tous s'exécutent depuis la racine du projet** : les chemins sont relatifs à la racine.
 
 > Migration du 2026-07-10 (ADR-0003) : les constantes de chemins ont été repointées vers la nouvelle arborescence (`modernisme/04-analyses/`, `sources/magistere/`). Avant toute ré-exécution, vérifier les chemins cibles et le manifest concerné.
 
