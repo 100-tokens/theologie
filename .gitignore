@@ -36,16 +36,10 @@ modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/ebooks/
 modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/textes-sources/
 modernisme/04-analyses/ponctuelles/mgr-lefebvre-corpus/sources-html/
 
-# G. Weigel — extrait officiel Hachette et conference EPPC
-dossiers/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub
-dossiers/weigel-pour-la-sanctification-du-monde/the-catholic-journey-to-religious-freedom-eppc-2017.html
-
-# Blog Regard theologique — captures integrales des articles
-dossiers/regard-theologique-blog/raw/
-dossiers/regard-theologique-blog/textes/
-
-# Debat YouTube — transcriptions
-dossiers/fsspx-vatican2/debat-youtube/transcript-*
+# Corpus d'etude non magisteriels — retires du depot le 2026-07-10, conserves localement
+dossiers/weigel-pour-la-sanctification-du-monde/
+dossiers/regard-theologique-blog/
+dossiers/fsspx-vatican2/debat-youtube/
 
 # Dossier FSSPX/Vatican II — captures de sites tiers
 dossiers/fsspx-vatican2/documents/
