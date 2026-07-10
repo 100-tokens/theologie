@@ -58,3 +58,7 @@ Règle actée : `sources/` est réservé au magistère. Corpus d'étude non magi
 | `sources/regard-theologique-blog/` | `dossiers/regard-theologique-blog/` |
 | `sources/weigel-pour-la-sanctification-du-monde/` | `dossiers/weigel-pour-la-sanctification-du-monde/` |
 | `sources/youtube/syT5fE2BY5s/` | `dossiers/fsspx-vatican2/debat-youtube/` |
+
+## Recentrage académique (2026-07-10, troisième vague)
+
+`communication/` (ex-tiktok + vulgarisation) et `dossiers/` (chantier du débat FSSPX, corpus blog, Weigel) ont été **retirés du projet** — dépôt, historique et disque — le périmètre étant restreint aux seuls sujets académiques (analyses doctrinales par matrices, tensions, corpus magistériel). Les chemins `tiktok/`, `communication/`, `modernisme/04-vulgarisation/`, `dossiers/`, `sources/youtube/`, `sources/regard-theologique-blog/`, `sources/weigel-pour-la-sanctification-du-monde/` et `critique-fsspx-vatican2/` mentionnés plus haut n'existent plus ; les archives privées antérieures à la publication en conservent trace localement.

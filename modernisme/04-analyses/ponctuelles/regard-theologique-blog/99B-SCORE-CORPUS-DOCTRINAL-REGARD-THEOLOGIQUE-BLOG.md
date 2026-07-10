@@ -4,9 +4,9 @@
 
 Source examinée : https://sites.google.com/view/regardtheologique/publications?authuser=0.
 
-Extraction locale : `dossiers/regard-theologique-blog/textes/articles/`.
+Extraction locale : `regard-theologique-blog/textes/articles/` (corpus source supprime du projet le 2026-07-10 ; les articles restent accessibles a leurs URL d'origine, consignees dans le manifest de l'epoque).
 
-Manifest : `dossiers/regard-theologique-blog/MANIFEST-PUBLICATIONS.md`.
+Manifest : `regard-theologique-blog/MANIFEST-PUBLICATIONS.md` (supprime du projet le 2026-07-10).
 
 Le corpus détecté comprend vingt-cinq articles, pour 49 527 mots extraits. Tous les articles du manifest ont été pris en compte. La langue analysée est le français publié sur le site. Lorsque les articles citent ou intègrent des textes ecclésiastiques, l’analyse demeure fondée sur la version française présente dans le corpus, sauf mention contraire. Il ne faut donc pas assimiler cette fiche à une vérification philologique des langues de référence des documents cités.
 
@@ -89,14 +89,14 @@ La conclusion probatoire est donc la suivante : corpus globalement orthodoxe dan
 
 ## Notes
 
-[^1]: `dossiers/regard-theologique-blog/textes/articles/07-la-notion-de-revelation-aujourdhui-entre-dei-verbum-et-culture-numerique.md`, lignes 13-24.
+[^1]: `[archive supprimee] regard-theologique-blog/textes/articles/07-la-notion-de-revelation-aujourdhui-entre-dei-verbum-et-culture-numerique.md`, lignes 13-24.
 [^2]: Même article, lignes 31-37 et 61-68.
 [^3]: Même article, lignes 39-45.
-[^4]: `dossiers/regard-theologique-blog/textes/articles/15-synode-sur-la-synodalite-la-guerre-des-christologies-qui-enterre-leglise.md`, lignes 27-34.
+[^4]: `[archive supprimee] regard-theologique-blog/textes/articles/15-synode-sur-la-synodalite-la-guerre-des-christologies-qui-enterre-leglise.md`, lignes 27-34.
 [^5]: Même article, lignes 11-21 et 81-83.
 [^6]: Même article, lignes 43-58.
 [^7]: Même article, lignes 55-58 et 95-99.
-[^8]: `dossiers/regard-theologique-blog/textes/articles/24-quel-impact-a-la-christologie-dans-l-action-pastorale.md`, lignes 17-29 et 35-38.
-[^9]: `dossiers/regard-theologique-blog/textes/articles/05-la-liturgie-dans-le-mystere-de-l-eglise.md`, lignes 23-39, 43-63 et 111-129.
-[^10]: `dossiers/regard-theologique-blog/textes/articles/11-24-heures-apres-la-publication-de-magnifica-humanitas.md`, lignes 43-51.
-[^11]: `dossiers/regard-theologique-blog/textes/articles/21-mater-populi-fidelis.md`, lignes 11-19, 29-39 et 55-67.
+[^8]: `[archive supprimee] regard-theologique-blog/textes/articles/24-quel-impact-a-la-christologie-dans-l-action-pastorale.md`, lignes 17-29 et 35-38.
+[^9]: `[archive supprimee] regard-theologique-blog/textes/articles/05-la-liturgie-dans-le-mystere-de-l-eglise.md`, lignes 23-39, 43-63 et 111-129.
+[^10]: `[archive supprimee] regard-theologique-blog/textes/articles/11-24-heures-apres-la-publication-de-magnifica-humanitas.md`, lignes 43-51.
+[^11]: `[archive supprimee] regard-theologique-blog/textes/articles/21-mater-populi-fidelis.md`, lignes 11-19, 29-39 et 55-67.

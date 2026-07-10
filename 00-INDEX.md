@@ -17,13 +17,11 @@ Rangs communs : `01-magistere/` (base normative), `02-doctrine/` (synthèses), `
 - `sources/magistere/` — **corpus magistériel central** : textes de référence (latin) et traductions de travail. Manifest : `sources/magistere/00-MANIFEST-MAGISTERE.md`.
 - `sources/conciles-oecumeniques/` — les 20 conciles pré-Vatican II en latin (DCO), manifest SHA256.
 
-Règle (2026-07-10) : `sources/` ne contient que du magistère. Les corpus d'étude non magistériels (blog, ouvrages, débats) vivent sous `dossiers/`.
+Règle (2026-07-10) : `sources/` ne contient que du magistère. Les corpus d'étude non magistériels et les supports de diffusion ont été retirés du projet le 2026-07-10 (périmètre strictement académique).
 
 ## Autres chantiers
 
 - `theologie-tensions/` — fiches de tensions doctrinales (protocole `developper-tension-theologique`).
-- `dossiers/` — chantiers et corpus d'étude par objet (`fsspx-vatican2/` avec le débat YouTube, `regard-theologique-blog/`, `weigel-pour-la-sanctification-du-monde/`).
-- `communication/` — préparation de contenus courts (TikTok, live) ; jamais de sources primaires.
 - `skills/` — protocoles d'analyse locaux (analyse-modernisme, analyse-liberalisme, analyse-neo-modernisme, developper-tension-theologique).
 - `tools/` — scripts Python de constitution de corpus (`tools/README.md`).
 - `docs/adr/` — décisions d'architecture ; `docs/migrations/` — tables de correspondance des migrations.

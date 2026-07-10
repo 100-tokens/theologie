@@ -5,7 +5,7 @@
 
 > Note 2026-07-09 : pour le corpus Vatican II, la decision corpus courante est `04-analyses/vatican2/99D-REANALYSE-CORPUS-VATICAN-II-MODERNISME-V2-CONCILES.md`. Les anciennes decisions corpus divergentes ont ete supprimees pour eviter la pollution du dossier.
 >
-> Note 2026-07-10 : migration d'arborescence (ADR-0003). Les anciens rangs 06 a 10 vivent desormais sous `04-analyses/` (`vatican2/`, `magistere-post-vatican2/`, `ponctuelles/`, `trente/`, `vatican1/`) ; les textes sources Vatican II et les textes integraux normatifs ont demenage vers le corpus central `sources/magistere/` ; la vulgarisation a rejoint `communication/vulgarisation/`. Table de correspondance : `docs/migrations/2026-07-10-table-correspondance.md`. Les analyses produites avant cette date sont dites « avant uniformisation 2026-07 » (ADR-0004).
+> Note 2026-07-10 : migration d'arborescence (ADR-0003). Les anciens rangs 06 a 10 vivent desormais sous `04-analyses/` (`vatican2/`, `magistere-post-vatican2/`, `ponctuelles/`, `trente/`, `vatican1/`) ; les textes sources Vatican II et les textes integraux normatifs ont demenage vers le corpus central `sources/magistere/` ; la vulgarisation a rejoint `communication/vulgarisation/` (dossier retire du projet plus tard le meme jour, perimetre strictement academique). Table de correspondance : `docs/migrations/2026-07-10-table-correspondance.md`. Les analyses produites avant cette date sont dites « avant uniformisation 2026-07 » (ADR-0004).
 
 **Objet du dossier.** Constituer la référence doctrinale permettant d'analyser tout texte soumis à examen quant à son caractère moderniste, sur la base des textes du magistère, hiérarchisés selon leur autorité.
 
