@@ -4,9 +4,9 @@
 
 Source examinée : https://sites.google.com/view/regardtheologique/publications?authuser=0.
 
-Extraction locale : `sources/regard-theologique-blog/textes/articles/`.
+Extraction locale : `dossiers/regard-theologique-blog/textes/articles/`.
 
-Manifest : `sources/regard-theologique-blog/MANIFEST-PUBLICATIONS.md`.
+Manifest : `dossiers/regard-theologique-blog/MANIFEST-PUBLICATIONS.md`.
 
 Le corpus détecté comprend vingt-cinq articles, tous pris en compte. La langue analysée est le français publié sur le blog. Les citations de documents ecclésiastiques intégrées dans le blog n’ont pas été contrôlées ici dans leur langue officielle ; l’analyse porte donc sur le corpus français publié.
 
@@ -92,14 +92,14 @@ La conclusion probatoire est donc la suivante : corpus non libéral au sens doct
 
 ## Notes
 
-[^1]: `sources/regard-theologique-blog/textes/articles/08-le-secret-de-la-confession-une-liberte-sacree-que-nul-ne-peut-abolir.md`, lignes 113-118.
+[^1]: `dossiers/regard-theologique-blog/textes/articles/08-le-secret-de-la-confession-une-liberte-sacree-que-nul-ne-peut-abolir.md`, lignes 113-118.
 [^2]: Même article, lignes 15-22, 37-49 et 119-137.
-[^3]: `sources/regard-theologique-blog/textes/articles/16-la-venue-du-pape-en-france-histoire-dune-presence-qui-parle-a-leglise-et-au-pays.md`, lignes 9-19 et 31-35.
+[^3]: `dossiers/regard-theologique-blog/textes/articles/16-la-venue-du-pape-en-france-histoire-dune-presence-qui-parle-a-leglise-et-au-pays.md`, lignes 9-19 et 31-35.
 [^4]: Même article, lignes 23-28 et 39-43.
 [^5]: Même article, lignes 43-49.
-[^6]: `sources/regard-theologique-blog/textes/articles/15-synode-sur-la-synodalite-la-guerre-des-christologies-qui-enterre-leglise.md`, lignes 11-21.
+[^6]: `dossiers/regard-theologique-blog/textes/articles/15-synode-sur-la-synodalite-la-guerre-des-christologies-qui-enterre-leglise.md`, lignes 11-21.
 [^7]: Même article, lignes 27-34 et 81-85.
-[^8]: `sources/regard-theologique-blog/textes/articles/12-presentation-theologique-de-la-lettre-encyclique.md`, lignes 21-31.
+[^8]: `dossiers/regard-theologique-blog/textes/articles/12-presentation-theologique-de-la-lettre-encyclique.md`, lignes 21-31.
 [^9]: Même article, lignes 33-49 et 57-67.
-[^10]: `sources/regard-theologique-blog/textes/articles/11-24-heures-apres-la-publication-de-magnifica-humanitas.md`, lignes 21-31 et 43-51.
-[^11]: `sources/regard-theologique-blog/textes/articles/21-mater-populi-fidelis.md`, lignes 17-19, 29-39 et 55-67.
+[^10]: `dossiers/regard-theologique-blog/textes/articles/11-24-heures-apres-la-publication-de-magnifica-humanitas.md`, lignes 21-31 et 43-51.
+[^11]: `dossiers/regard-theologique-blog/textes/articles/21-mater-populi-fidelis.md`, lignes 17-19, 29-39 et 55-67.

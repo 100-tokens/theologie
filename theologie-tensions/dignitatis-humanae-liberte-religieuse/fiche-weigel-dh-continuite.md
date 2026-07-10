@@ -8,8 +8,8 @@ Cette fiche ne cote pas *Dignitatis humanae* une seconde fois. Elle examine seul
 
 Sources utilisees :
 
-1. George Weigel, *Pour la sanctification du monde. L'heritage de Vatican II*, extrait officiel Hachette/Artege, conserve localement dans `sources/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub`.
-2. George Weigel, "The Catholic Journey to Religious Freedom", conference publiee par l'Ethics and Public Policy Center, 20 decembre 2017, conservee localement dans `sources/weigel-pour-la-sanctification-du-monde/the-catholic-journey-to-religious-freedom-eppc-2017.html`.
+1. George Weigel, *Pour la sanctification du monde. L'heritage de Vatican II*, extrait officiel Hachette/Artege, conserve localement dans `dossiers/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub`.
+2. George Weigel, "The Catholic Journey to Religious Freedom", conference publiee par l'Ethics and Public Policy Center, 20 decembre 2017, conservee localement dans `dossiers/weigel-pour-la-sanctification-du-monde/the-catholic-journey-to-religious-freedom-eppc-2017.html`.
 3. Page editeur Artege de l'ouvrage, pour l'identification bibliographique.
 
 Limite majeure : l'ouvrage complet de Weigel n'est pas disponible localement. L'extrait officiel contient les pages liminaires, l'introduction, le debut de la premiere partie et le chapitre 1. Il ne contient pas, en l'etat verifie, un traitement complet de *Dignitatis humanae*. La conference de 2017 devient donc la source weigelienne principale pour la question precise de la liberte religieuse.
@@ -68,7 +68,7 @@ Si quelqu'un dit que Weigel, le Catechisme et *Veritatis splendor* ont leve tout
 
 ## Notes
 
-[^1]: George Weigel, *Pour la sanctification du monde*, extrait officiel Hachette/Artege, introduction "Repenser Vatican II", fichier local `sources/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub`. Voir aussi le manifest local `sources/weigel-pour-la-sanctification-du-monde/MANIFEST.md`.
+[^1]: George Weigel, *Pour la sanctification du monde*, extrait officiel Hachette/Artege, introduction "Repenser Vatican II", fichier local `dossiers/weigel-pour-la-sanctification-du-monde/extrait-officiel-hachette-9791033613817.epub`. Voir aussi le manifest local `dossiers/weigel-pour-la-sanctification-du-monde/MANIFEST.md`.
 [^2]: George Weigel, "The Catholic Journey to Religious Freedom", Ethics and Public Policy Center, 20 decembre 2017, lignes 31-37 et 47-62 de la version consultee par navigateur : https://eppc.org/publication/the-catholic-journey-to-religious-freedom/.
 [^3]: Ibid., lignes 61-64.
 [^4]: Ibid., lignes 58-64.

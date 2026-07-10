@@ -48,3 +48,13 @@ Décision : ADR-0003. Exécutée sous git (commits « Phase 1 » et « Phase 3 �
 | Fichier supprimé | Référence conservée |
 |---|---|
 | `modernisme/09-analyse-concile-trente/textes-sources/latin-{canones-et-decreta,documenta}-dco.{txt,pdf,doc}` | `sources/conciles-oecumeniques/` (voir `modernisme/04-analyses/trente/textes-sources/00-RENVOI-LATIN-DCO.md`) |
+
+## Purification de sources/ (2026-07-10, seconde vague)
+
+Règle actée : `sources/` est réservé au magistère. Corpus d'étude non magistériels déplacés vers `dossiers/` :
+
+| Ancien chemin | Nouveau chemin |
+|---|---|
+| `sources/regard-theologique-blog/` | `dossiers/regard-theologique-blog/` |
+| `sources/weigel-pour-la-sanctification-du-monde/` | `dossiers/weigel-pour-la-sanctification-du-monde/` |
+| `sources/youtube/syT5fE2BY5s/` | `dossiers/fsspx-vatican2/debat-youtube/` |
