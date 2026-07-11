@@ -6,7 +6,7 @@
 
 **Question de recherche.** La declaration *Dignitatis humanae* affirme-t-elle seulement une immunite civile contre la coercition injuste, ou introduit-elle un droit civil public des cultes faux difficilement conciliable avec le magistere preconciliaire contre le liberalisme religieux ?
 
-**Textes concernes.** Le texte en tension est la declaration conciliaire *Dignitatis humanae*, analysee dans son latin promulgue. Les sources anterieures principales sont *Quanta cura*, le *Syllabus errorum*, *Immortale Dei* et *Libertas praestantissimum*, telles qu'elles sont synthetisees dans la base normative locale du liberalisme. Les sources postconciliaires deja integrees au dossier sont le Catechisme de l'Eglise catholique, le discours de Benoit XVI du 22 decembre 2005, la Commission theologique internationale de 2019, ainsi que les lectures secondaires d'Adeodat et de Weigel.[^1]
+**Textes concernes.** Le texte en tension est la declaration conciliaire *Dignitatis humanae*, analysee dans son latin promulgue. Les sources anterieures principales sont *Quanta cura*, le *Syllabus errorum*, *Immortale Dei* et *Libertas praestantissimum*, telles qu'elles sont synthetisees dans la base normative locale du liberalisme. Les sources postconciliaires deja integrees au dossier sont le Catechisme de l'Eglise catholique, le discours de Benoit XVI du 22 decembre 2005, la Commission theologique internationale de 2019, ainsi que la lecture secondaire de Weigel.[^1]
 
 **Statut.** Fiche de developpement, non nouvelle cotation. Elle reprend les resultats deja etablis par la fiche liberalisme de *Dignitatis humanae* et par la fiche principale de tension.[^2]
 
@@ -40,7 +40,7 @@ Le verrou oppose est le meme paragraphe : les hommes sont moralement tenus de ch
 
 La tension s'aggrave parce que *Dignitatis humanae* etend l'immunite aux communautes religieuses. Le texte affirme que la liberte ou immunite de coercition qui revient aux personnes doit aussi leur etre reconnue lorsqu'elles agissent en communaute. Il enumere ensuite des droits concrets : gouvernement interne, culte public, choix des ministres, communication avec d'autres autorites religieuses, edifices, biens, enseignement public oral et ecrit.[^8]
 
-L'objection est nette : une communaute religieuse fausse n'est pas seulement une personne qui se trompe interieurement. Elle est un corps social qui manifeste, organise et propage publiquement une doctrine fausse. C'est pourquoi l'argument d'Adeodat est probatoirement utile : il oblige a traiter le for externe, public et communautaire, non seulement la non-conversion forcee.[^9]
+L'objection est nette : une communaute religieuse fausse n'est pas seulement une personne qui se trompe interieurement. Elle est un corps social qui manifeste, organise et propage publiquement une doctrine fausse. Il faut donc traiter le for externe, public et communautaire, non seulement la non-conversion forcee.
 
 Le verrou conciliaire est double. D'abord, le texte soumet les communautes aux exigences de l'ordre public. Ensuite, il interdit les formes de diffusion qui sentiraient la coercition, la persuasion malhonnete ou l'abus envers les personnes simples ou pauvres. Ces limites ne suppriment pas la difficulte, mais elles empechent de lire le texte comme licence illimitee de propagande religieuse.[^10]
 
@@ -105,7 +105,6 @@ Cette fiche utilise l'audit deja constitue dans la fiche principale de tension :
 |---|---|---|
 | *Dignitatis humanae*, latin officiel local | Texte principal en tension | Pas d'apparat historico-redactionnel complet dans cette fiche |
 | Base normative liberalisme | Position preconciliaire synthetisee | Les textes latins complets de certaines sources doivent encore etre controles pour un apparat maximal |
-| Fiche Adeodat | Objection forte | Source secondaire polemique, non normative |
 | Fiche Weigel | Lecture de continuite | Sources accessibles incompletes pour l'ouvrage complet |
 | Fiche principale de tension | Audit academique et statut global | Analyse codeur unique |
 
@@ -113,7 +112,7 @@ Cette fiche utilise l'audit deja constitue dans la fiche principale de tension :
 
 Cette fiche ne remplace pas une edition critique des actes redactionnels de *Dignitatis humanae*. Elle ne conclut pas sur la validite canonique du concile, sur les intentions des Peres conciliaires, ni sur une strategie ecclesiale. Elle developpe seulement la tension deja reperee selon le protocole local : meme sujet, meme objet, memes limites, verrous textuels et reste non resolu.
 
-[^1]: Dossier local : `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-dignitatis-humanae-liberte-religieuse.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-adeodat-impossible-continuite.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/reponse-critique-adeodat-verrous-dh.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-weigel-dh-continuite.md`.
+[^1]: Dossier local : `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-dignitatis-humanae-liberte-religieuse.md`; `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-weigel-dh-continuite.md`.
 [^2]: Fiche de cotation : `liberalisme/04-analyses/vatican2/textes-individuels/fiche-05-dignitatis-humanae.md`. Reanalyse de corpus : `liberalisme/04-analyses/vatican2/99E-REANALYSE-CORPUS-VATICAN-II-LIBERALISME-V2-CONCILES.md`.
 [^3]: Concile Vatican II, declaration *Dignitatis humanae*, paragraphe 2, latin officiel local : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`.
 [^4]: `liberalisme/01-magistere/base-normative-liberalisme.md`, sections sur *Quanta cura*, *Syllabus errorum*, *Immortale Dei* et *Libertas praestantissimum* ; matrice : `liberalisme/03-matrice/matrice-evaluation-liberalisme.md`, criteres L4, L5 et L12.
@@ -121,7 +120,6 @@ Cette fiche ne remplace pas une edition critique des actes redactionnels de *Dig
 [^6]: *Dignitatis humanae*, paragraphe 2, latin officiel local : `sources/magistere/vatican2/langue-reference-latin/13-dignitatis-humanae_lt.md`.
 [^7]: Ibid., paragraphe 2.
 [^8]: Ibid., paragraphes 4-5.
-[^9]: `theologie-tensions/dignitatis-humanae-liberte-religieuse/fiche-adeodat-impossible-continuite.md`, sections 3.1-3.4.
 [^10]: *Dignitatis humanae*, paragraphe 4, latin officiel local.
 [^11]: *Dignitatis humanae*, paragraphe 1, latin officiel local.
 [^12]: *Dignitatis humanae*, paragraphes 2 et 7, latin officiel local.

@@ -4,6 +4,6 @@ Fiches de tensions doctrinales produites selon le protocole `skills/developper-t
 
 | Chantier | Objet | Statut |
 |---|---|---|
-| `dignitatis-humanae-liberte-religieuse/` | *Dignitatis humanae* et la liberté religieuse face au magistère préconciliaire (4 fiches : fiche principale, nœuds critiques, thèse Weigel-continuité, thèse Adéodat « impossible continuité » + réponse) | Ouvert |
+| `dignitatis-humanae-liberte-religieuse/` | *Dignitatis humanae* et la liberté religieuse face au magistère préconciliaire (fiche version 3 de référence + fiche principale antérieure, nœuds critiques, thèse Weigel-continuité) | Ouvert — conclusion courante : tension non résolue |
 
 Convention : `theologie-tensions/<slug>/fiche-<slug>.md` + `00-INDEX.md` local par chantier.
